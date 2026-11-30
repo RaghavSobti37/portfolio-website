@@ -25,7 +25,7 @@
       "destination": "/services/:slug/index.html"
     },
     {
-      "source": "/((?!api/|services|work$|loops/|assets/|resumes/|sitemap\\.xml|robots\\.txt|manifest\\.json|favicon\\.jpg|project-frames/|gallery/|thumbnails/|hero/|reels/).*)",
+      "source": "/((?!api/|services|work$|loops/|assets/|resumes/|sitemap\\.xml|robots\\.txt|manifest\\.json|favicon\\.jpg|project-frames/|gallery/|thumbnails/|hero/|reels/|signature/).*)",
       "destination": "/index.html"
     }
   ],
