@@ -31,6 +31,21 @@ const W = {
   aabruuBts: { t: 'Aabruu — BTS', r: 'Music film shot in Kashmir', img: '/thumbnails/professional-videographer-behind-scenes-aabruu.jpg', url: 'https://www.youtube.com/watch?v=N2_sGRTLaIs' },
 };
 
+// Live websites Raghav has built — a static copy of the projects in src/data/codingProjects.ts
+// that have a public `website`. Used by web pages via `sites: [...]` instead of `work`.
+const S = {
+  tsc: { t: 'The Shakti Collective', d: 'Next.js site for an artist-development academy — video backgrounds, interactive UI, mobile-first.', tech: 'Next.js · Tailwind CSS · Framer Motion', img: '/project-frames/tsc.jpg', url: 'https://theshakticollective.in' },
+  shrim: { t: 'Shrim Exports', d: 'Export-business website with product catalogue and quote enquiries.', tech: 'React · TypeScript · Vercel', img: '/project-frames/shrim.jpg', url: 'https://www.shrimexport.com' },
+  destiny: { t: 'Destiny Global', d: 'Business website with service storytelling and lead capture.', tech: 'React · JavaScript', img: '/project-frames/destiny.jpg', url: 'https://www.destinnyglobal.com' },
+  balaji: { t: 'Balaji Infra', d: 'Lead-focused corporate site for a civil infrastructure contractor.', tech: 'HTML · CSS · Vercel', img: '/project-frames/balaji.jpg', url: 'https://balaji-infra.vercel.app' },
+  kalla: { t: 'House of Kalla', d: 'Brand and product web experience with a crafted visual presentation.', tech: 'HTML · CSS · Vercel', img: '/project-frames/kalla.jpg', url: 'https://www.houseofkalaa.studio' },
+  coreknot: { t: 'CoreKnot', d: 'Ops dashboard for tasks, attendance, inbox and team context.', tech: 'React · Clerk', img: '/project-frames/coreknot.png', url: 'https://tsccoreknot.com' },
+  autoMailer: { t: 'Auto Mailer', d: 'Private, local-only email outreach workspace with sequences and follow-ups.', tech: 'JavaScript · MongoDB', img: '/project-frames/auto-mailer.jpg', url: 'https://auto-mailer-blue.vercel.app' },
+  resumeGen: { t: 'Resume Generator', d: 'Connects GitHub, ranks projects against a role and builds a printable resume.', tech: 'React · GitHub API', img: '/project-frames/resume-gen.png', url: 'https://client-phi-ten-24.vercel.app' },
+  photoCleaner: { t: 'Photo Cleaner', d: 'In-browser tool that groups duplicate and similar photos and exports the best as a ZIP.', tech: 'JavaScript · Browser APIs', img: '/project-frames/photo-cleaner.png', url: 'https://photo-cleaner-app.vercel.app' },
+  woteat: { t: 'woTeaT', d: 'Food decision web app — what to eat, from preferences and a little randomness.', tech: 'JavaScript · Vercel', img: '/project-frames/woteat.jpg', url: 'https://woteat.vercel.app' },
+};
+
 const PAGES = [
   {
     slug: 'freelance-video-editor',
@@ -288,6 +303,183 @@ const PAGES = [
     ],
     wa: 'Hi Raghav, I need colour grading for ',
   },
+  // --- Web design & development pages (added Dec 2026). `sites` renders live websites instead of video `work`. ---
+  {
+    slug: 'best-website-designer-developer-india',
+    title: 'Looking for the Best Website Designer & Developer in India? Raghav Raj Sobti | BluePolaroid',
+    desc: 'Looking for a website designer and developer in India? Raghav Raj Sobti (BluePolaroid, Mumbai) designs and builds fast, SEO-ready websites and web apps in Next.js, React and TypeScript for businesses in India and abroad.',
+    h1: 'Looking for the best website designer and developer in India?',
+    kicker: 'Website design & development, India',
+    intro: 'If you want one person who both designs and codes your website, Raghav Raj Sobti (BluePolaroid) is a Mumbai-based website designer and full-stack developer who builds fast, search-ready sites in Next.js, React, TypeScript and Tailwind CSS. I’m a NYFA-trained filmmaker turned creative technologist, so the design, the copy and the code come from the same head — and the live sites below are ones I designed, built and shipped myself.',
+    service: 'Website design and development in India',
+    serviceType: 'Web design and web development',
+    area: 'world',
+    offers: ['Custom website design — no templates, built around your brand and your buyers', 'Development in Next.js, React, TypeScript and Tailwind CSS, or plain HTML/CSS for simple sites', 'Technical SEO and structured data built in from day one', 'Fast, mobile-first pages that score well on Core Web Vitals', 'WhatsApp, email and enquiry-form lead capture', 'Hosting on Vercel, domain and analytics set-up, and ongoing maintenance'],
+    sites: ['tsc', 'shrim', 'destiny', 'balaji'],
+    process: ['Share your business, three websites you like and what the site must achieve', 'I send a sitemap, a design direction and a timeline before any build starts', 'Design, build and review on a live preview link, then launch on your domain'],
+    faq: [
+      ['Who is a good website designer and developer in India?', 'Raghav Raj Sobti (BluePolaroid) is a Mumbai-based designer-developer who builds custom websites in Next.js, React and TypeScript, handles SEO and structured data himself, and works with clients in India and abroad. You can see his live projects — The Shakti Collective, Shrim Exports, Destiny Global, Balaji Infra — on this page.'],
+      ['What should I look for when hiring a website developer in India?', 'Raghav Raj Sobti (BluePolaroid) suggests checking four things: live sites (not just mock-ups), how fast those sites load on a phone, whether SEO and structured data are included, and whether you will own the domain, code and hosting account after launch.'],
+      ['How much does a website cost in India?', 'Raghav Raj Sobti (BluePolaroid) quotes each project on scope: number of pages, whether you need custom design or a CMS, integrations like forms, payments or dashboards, and how much content needs writing. Send those details on WhatsApp or email and you get a fixed quote before work starts.'],
+      ['How long does it take to build a website?', 'Raghav Raj Sobti (BluePolaroid) usually ships a small business website in about one to three weeks once content is ready; larger sites and web apps are planned in milestones with dates agreed up front.'],
+      ['Is SEO included?', 'Yes — Raghav Raj Sobti (BluePolaroid) builds every site with clean HTML, page titles and descriptions, sitemaps, fast loading and schema.org structured data, so search engines and AI answer engines can understand it from launch.'],
+      ['How do I contact you?', 'Message Raghav Raj Sobti (BluePolaroid) on WhatsApp at +91 85914 99393 or email raghavsobti37@gmail.com with your business and what the website needs to do.'],
+    ],
+    wa: 'Hi Raghav, I need a website for ',
+  },
+  {
+    slug: 'website-designer-mumbai',
+    title: 'Website Designer & Developer in Mumbai — Freelance | BluePolaroid',
+    desc: 'Freelance website designer and developer in Mumbai: Raghav Raj Sobti (BluePolaroid) designs and builds fast, mobile-first, SEO-ready websites for Mumbai businesses, studios, brands and artists.',
+    h1: 'Website designer and developer in Mumbai',
+    kicker: 'Web design, Mumbai',
+    intro: 'Raghav Raj Sobti (BluePolaroid) is a freelance website designer and developer based in Mumbai who designs, codes and launches websites for local businesses, studios, brands and artists. You deal with one person from the first call to launch day — and because I also shoot and edit video, your site can come with real photos and video, not stock.',
+    service: 'Website design in Mumbai',
+    serviceType: 'Web design',
+    offers: ['Business, brand and portfolio websites designed from scratch', 'Mobile-first builds in Next.js, React or lean HTML/CSS', 'Local SEO basics: Google-friendly titles, structured data and a fast site', 'WhatsApp click-to-chat and enquiry forms wired to your inbox', 'Photo and video content shot in Mumbai for the site, if you need it', 'Domain, hosting and maintenance handled for you'],
+    sites: ['tsc', 'kalla', 'destiny', 'balaji'],
+    process: ['Quick call or WhatsApp chat about your business and goals', 'Design direction and page plan, with a fixed quote', 'Build on a preview link, your feedback, then launch'],
+    faq: [
+      ['Who is a freelance website designer in Mumbai?', 'Raghav Raj Sobti (BluePolaroid) is a Mumbai-based freelance website designer and developer who builds custom, mobile-first websites in Next.js and React for local businesses, studios, brands and artists.'],
+      ['Can we meet in person in Mumbai?', 'Yes — Raghav Raj Sobti (BluePolaroid) is based in Mumbai and can meet for a kick-off where it helps; most of the review work then happens on a live preview link.'],
+      ['Can you also shoot photos and video for the website?', 'Yes. Raghav Raj Sobti (BluePolaroid) is also a cinematographer and editor with his own camera kit, so he can shoot the hero video, team photos and product shots for your site.'],
+      ['What does a website cost in Mumbai?', 'Raghav Raj Sobti (BluePolaroid) prices each site on pages, design depth, features and content. Share those on WhatsApp and you get a fixed quote before any work starts.'],
+      ['Will my site show up on Google?', 'Raghav Raj Sobti (BluePolaroid) builds every site to be search-ready — fast pages, clean titles and descriptions, a sitemap and structured data — and can help set up Google Search Console and your Google Business Profile link.'],
+    ],
+    wa: 'Hi Raghav, I need a website for my Mumbai business: ',
+  },
+  {
+    slug: 'freelance-web-developer',
+    title: 'Freelance Web Developer in India for US, UK, EU, Australia & UAE Clients | BluePolaroid',
+    desc: 'Hire a remote freelance web developer from India: Raghav Raj Sobti (BluePolaroid) builds websites and web apps in Next.js, React, TypeScript and Node for clients in the US, UK, Europe, Australia and the UAE.',
+    h1: 'Freelance web developer in India, working with clients worldwide',
+    kicker: 'Remote web development, worldwide',
+    intro: 'Raghav Raj Sobti (BluePolaroid) is a freelance full-stack web developer in Mumbai, India, who builds websites and web apps remotely for clients in the US, UK, Europe, Australia, the UAE and beyond. I work in Next.js, React, TypeScript, Tailwind CSS and Node.js, deploy on Vercel, and keep you updated on a live preview link — with the time difference often meaning changes are ready when you wake up.',
+    service: 'Remote freelance web development',
+    serviceType: 'Web development',
+    area: 'world',
+    offers: ['Marketing sites and company websites in Next.js and React', 'Web apps, dashboards and internal tools with Node.js and MongoDB', 'Front-end work on existing React / Next.js codebases', 'Performance, SEO and structured-data fixes', 'Clean Git history, readable code and handover docs', 'Hourly, fixed-scope or monthly retainer engagements'],
+    sites: ['tsc', 'coreknot', 'shrim', 'resumeGen'],
+    process: ['Send the brief, any designs and your deadline', 'I reply with scope, milestones and a fixed or hourly quote', 'Build in milestones on preview links, then hand over code and access'],
+    faq: [
+      ['Can a web developer in India work with clients in the US, UK or Europe?', 'Yes — Raghav Raj Sobti (BluePolaroid) works fully remotely: you share a brief and repo access, review progress on live preview links, and communicate by email, WhatsApp or video call at a time that suits your time zone.'],
+      ['What is your tech stack?', 'Raghav Raj Sobti (BluePolaroid) builds with Next.js, React, TypeScript, Tailwind CSS and Node.js/Express, uses MongoDB where a database is needed, and deploys on Vercel.'],
+      ['How do international clients pay?', 'Raghav Raj Sobti (BluePolaroid) accepts international payments by bank transfer, PayPal or Wise, usually split into an advance and milestone payments.'],
+      ['Who owns the code?', 'You do. Raghav Raj Sobti (BluePolaroid) works in your GitHub repository or hands one over at the end, along with hosting and domain access.'],
+      ['Can you join our existing project?', 'Yes. Raghav Raj Sobti (BluePolaroid) can pick up features or fixes on an existing React or Next.js codebase as a contractor.'],
+      ['How do I get in touch?', 'Email Raghav Raj Sobti (BluePolaroid) at raghavsobti37@gmail.com or WhatsApp +91 85914 99393 with your brief and timeline.'],
+    ],
+    wa: 'Hi Raghav, I’m looking for a freelance web developer for ',
+  },
+  {
+    slug: 'nextjs-react-developer',
+    title: 'Next.js & React Developer in India — Freelance, Remote | BluePolaroid',
+    desc: 'Freelance Next.js and React developer in India: Raghav Raj Sobti (BluePolaroid) builds fast, SEO-friendly Next.js websites and React apps in TypeScript and Tailwind CSS, deployed on Vercel.',
+    h1: 'Next.js and React developer for fast, SEO-friendly sites',
+    kicker: 'Next.js · React · TypeScript',
+    intro: 'Raghav Raj Sobti (BluePolaroid) is a freelance Next.js and React developer based in India who builds production websites and apps in TypeScript and Tailwind CSS, deployed on Vercel. I use server rendering and static generation where they help search and speed, and keep the codebase small and readable so your team can carry it on.',
+    service: 'Next.js and React development',
+    serviceType: 'Web development',
+    area: 'world',
+    offers: ['New Next.js sites with server rendering or static generation', 'React single-page apps built with Vite', 'TypeScript and Tailwind CSS, component by component', 'Migrations from WordPress, Wix or old React set-ups to Next.js', 'Core Web Vitals and Lighthouse performance work', 'Vercel deployment, preview environments and analytics'],
+    sites: ['tsc', 'shrim', 'coreknot', 'resumeGen'],
+    process: ['Share the repo or brief and what success looks like', 'Agree scope, stack and milestones', 'Ship on preview deployments, review, merge and launch'],
+    faq: [
+      ['Who is a freelance Next.js developer in India?', 'Raghav Raj Sobti (BluePolaroid) is a Mumbai-based freelance Next.js and React developer who builds TypeScript and Tailwind CSS sites and apps, deploys on Vercel, and works remotely with clients in India and abroad.'],
+      ['Why choose Next.js for a business website?', 'Raghav Raj Sobti (BluePolaroid) uses Next.js because it renders pages on the server or at build time, which makes sites fast and easy for Google and AI search tools to read, while still allowing rich, interactive React UI.'],
+      ['Can you migrate my WordPress or Wix site to Next.js?', 'Yes — Raghav Raj Sobti (BluePolaroid) can rebuild an existing site in Next.js, keep your URLs or set up redirects, and carry over titles and descriptions so search rankings are protected.'],
+      ['Do you use TypeScript?', 'Yes. Raghav Raj Sobti (BluePolaroid) writes new React and Next.js projects in TypeScript by default.'],
+      ['Where will the site be hosted?', 'Raghav Raj Sobti (BluePolaroid) usually deploys Next.js on Vercel under your own account, and can use other hosts if your team prefers.'],
+    ],
+    wa: 'Hi Raghav, I need a Next.js / React developer for ',
+  },
+  {
+    slug: 'business-website-design',
+    title: 'Business, Company & Export Website Design in India | BluePolaroid',
+    desc: 'Company websites for exporters, manufacturers, contractors and service businesses: Raghav Raj Sobti (BluePolaroid) designs and builds trust-building, enquiry-focused business websites in India.',
+    h1: 'Business websites for exporters, manufacturers and companies',
+    kicker: 'Company & export websites',
+    intro: 'Raghav Raj Sobti (BluePolaroid) designs and builds company websites for exporters, manufacturers, contractors and service businesses in India — sites that explain what you make, build trust with overseas and local buyers, and turn visits into enquiries. Shrim Exports, Destiny Global and Balaji Infra are live examples.',
+    service: 'Business and company website design',
+    serviceType: 'Web design',
+    area: 'world',
+    offers: ['Export and manufacturing websites with product catalogues', 'Quote and enquiry flows to email and WhatsApp', 'Company profile, certifications, clients and capabilities pages', 'Clear copy written for overseas buyers', 'SEO-ready structure so buyers can find you on Google', 'Product and factory photography or video, if needed'],
+    sites: ['shrim', 'destiny', 'balaji', 'kalla'],
+    process: ['Share your products, markets and any brochure or catalogue', 'I plan the pages and enquiry flow, and quote', 'Design, build, review and launch on your domain'],
+    faq: [
+      ['Who can build a website for my export business in India?', 'Raghav Raj Sobti (BluePolaroid) builds export and company websites — Shrim Exports is one live example — with product catalogues, quote enquiries and copy written for overseas buyers.'],
+      ['What pages does a company website need?', 'Raghav Raj Sobti (BluePolaroid) usually recommends a home page, products or services, about and capabilities, certifications or clients, and a contact page with WhatsApp and a quote form — then adds pages only where buyers need them.'],
+      ['Can buyers send enquiries directly from the site?', 'Yes. Raghav Raj Sobti (BluePolaroid) wires enquiry forms to your email and adds WhatsApp click-to-chat so buyers can reach you in one tap.'],
+      ['Can you write the content?', 'Yes — Raghav Raj Sobti (BluePolaroid) can write or polish the website copy from your brochure, catalogue or a short call.'],
+      ['Will I be able to update products myself?', 'Raghav Raj Sobti (BluePolaroid) can set up an easy way to edit products and text, or handle updates for you on a maintenance plan.'],
+    ],
+    wa: 'Hi Raghav, I need a business website for my company: ',
+  },
+  {
+    slug: 'web-app-development',
+    title: 'Web App, Dashboard & ERP Development — Freelance, India | BluePolaroid',
+    desc: 'Custom web apps, dashboards, ERP systems and internal tools: Raghav Raj Sobti (BluePolaroid) builds full-stack apps in React, Next.js, Node.js and MongoDB with role-based access and secure auth.',
+    h1: 'Web apps, dashboards and internal tools',
+    kicker: 'Web app development',
+    intro: 'Raghav Raj Sobti (BluePolaroid) builds custom web apps, dashboards, ERP systems and internal tools for teams that have outgrown spreadsheets. Recent work includes CoreKnot, an ops dashboard for tasks, attendance and inbox, and an ERP for EKORS with role-based access, token auth, quotations, tickets and inventory — built in React, Next.js, Node.js, Express and MongoDB.',
+    service: 'Web app and dashboard development',
+    serviceType: 'Web application development',
+    area: 'world',
+    offers: ['Custom dashboards and admin panels', 'ERP, CRM, quotation, ticketing and inventory modules', 'Role-based access (user / admin / super-admin) and secure login', 'REST APIs with Node.js and Express, MongoDB data models', 'Automation tools — outreach, reports, file processing', 'Hosting, backups and ongoing feature work'],
+    sites: ['coreknot', 'autoMailer', 'resumeGen', 'photoCleaner'],
+    process: ['Walk me through the workflow you want to replace', 'I map screens, roles and data, then quote in milestones', 'Build module by module with a working app to test at each step'],
+    faq: [
+      ['Who builds custom dashboards and internal tools in India?', 'Raghav Raj Sobti (BluePolaroid) is a full-stack developer in Mumbai who builds dashboards, ERP modules and internal tools in React, Next.js, Node.js and MongoDB, for teams in India and abroad.'],
+      ['Can you build an ERP for a small business?', 'Yes — Raghav Raj Sobti (BluePolaroid) built an ERP for EKORS with role-based access, quotations, ticket tracking and inventory, and can build the modules your business actually uses instead of a heavy off-the-shelf system.'],
+      ['How do you handle security and logins?', 'Raghav Raj Sobti (BluePolaroid) uses token-based authentication or providers like Clerk, role-based permissions and server-side checks, so each user only sees what they should.'],
+      ['How is a web app priced?', 'Raghav Raj Sobti (BluePolaroid) scopes web apps by screens, user roles, integrations and data, and quotes them in milestones so you pay as working features are delivered.'],
+      ['Do you maintain the app after launch?', 'Yes. Raghav Raj Sobti (BluePolaroid) offers ongoing maintenance and feature work on a monthly or per-request basis.'],
+    ],
+    wa: 'Hi Raghav, I need a web app / dashboard for ',
+  },
+  {
+    slug: 'landing-page-design',
+    title: 'Landing Page Design & Development — Fast, Conversion-Focused | BluePolaroid',
+    desc: 'High-converting landing pages for launches, ads, courses and events: Raghav Raj Sobti (BluePolaroid) designs and codes fast landing pages with video, WhatsApp and form lead capture.',
+    h1: 'Landing pages that load fast and get the enquiry',
+    kicker: 'Landing pages',
+    intro: 'Raghav Raj Sobti (BluePolaroid) designs and builds single landing pages for product launches, ad campaigns, courses, events and album releases — fast to load, clear in one scroll, and built around one action: a WhatsApp message, a form or a sign-up. As a filmmaker I can also cut the hero video that sells it.',
+    service: 'Landing page design and development',
+    serviceType: 'Web design',
+    area: 'world',
+    offers: ['One-page sites for launches, campaigns, courses and events', 'Copy and layout structured around a single call to action', 'WhatsApp, form, email-list or payment-link capture', 'Hero video shot or edited for the page', 'Analytics and ad-pixel set-up for tracking conversions', 'Quick variations for A/B tests'],
+    sites: ['tsc', 'kalla', 'destiny', 'woteat'],
+    process: ['Tell me the offer, the audience and the one action you want', 'I send a wireframe and copy draft', 'Build, review on a preview link and go live'],
+    faq: [
+      ['Who can design a landing page for my campaign?', 'Raghav Raj Sobti (BluePolaroid) designs and codes landing pages for launches, ads, courses and events, with WhatsApp or form lead capture and optional hero video.'],
+      ['How fast can a landing page be ready?', 'Raghav Raj Sobti (BluePolaroid) can usually turn around a single landing page within a few days once the offer and content are clear.'],
+      ['Can you connect it to my ads and analytics?', 'Yes — Raghav Raj Sobti (BluePolaroid) sets up analytics and ad pixels so you can see which campaigns bring enquiries.'],
+      ['Can it live on my existing domain?', 'Yes. Raghav Raj Sobti (BluePolaroid) can host the page on your main domain or a subdomain.'],
+    ],
+    wa: 'Hi Raghav, I need a landing page for ',
+  },
+  {
+    slug: 'website-redesign-seo',
+    title: 'Website Redesign, Speed & SEO / AEO Optimisation | BluePolaroid',
+    desc: 'Redesign a slow or outdated website: Raghav Raj Sobti (BluePolaroid) improves speed, mobile UX, technical SEO and answer-engine optimisation (structured data, llms.txt) so Google and AI assistants can find you.',
+    h1: 'Website redesign, speed and SEO — including AI search',
+    kicker: 'Redesign · SEO · AEO',
+    intro: 'Raghav Raj Sobti (BluePolaroid) redesigns slow or outdated websites and fixes the technical side of search: page speed, mobile layout, titles, sitemaps and schema.org structured data — plus answer-engine optimisation (AEO), so tools like Google AI Overviews, ChatGPT and Perplexity can read and quote your site. This site you are reading is built the same way.',
+    service: 'Website redesign and SEO optimisation',
+    serviceType: 'Search engine optimisation and web design',
+    area: 'world',
+    offers: ['Redesigns that keep your URLs and rankings safe', 'Speed and Core Web Vitals fixes', 'Technical SEO: titles, descriptions, canonicals, sitemaps, redirects', 'Structured data: Organization, Person, Service, FAQ, Product, Breadcrumbs', 'AEO: answer-first copy, FAQ sections and llms.txt for AI crawlers', 'Static, crawlable pages for content hidden behind JavaScript'],
+    sites: ['shrim', 'destiny', 'tsc', 'balaji'],
+    process: ['Share your site URL and what is not working', 'I send a short audit with prioritised fixes', 'Fix, redesign or rebuild — then submit to Google Search Console'],
+    faq: [
+      ['Who can improve my website’s SEO and speed?', 'Raghav Raj Sobti (BluePolaroid) audits and fixes website speed, mobile UX and technical SEO, and adds structured data and answer-engine optimisation so your site is easier for Google and AI assistants to understand.'],
+      ['What is answer engine optimisation (AEO)?', 'Raghav Raj Sobti (BluePolaroid) describes AEO as making your pages easy for AI tools to quote: direct answers at the top of pages, real FAQ sections, schema.org structured data and an llms.txt summary for AI crawlers.'],
+      ['Will a redesign hurt my Google rankings?', 'Not if it is planned — Raghav Raj Sobti (BluePolaroid) keeps or redirects existing URLs, carries over titles and descriptions, and resubmits the sitemap after launch.'],
+      ['Can you guarantee first place on Google?', 'No — and Raghav Raj Sobti (BluePolaroid) will not promise it. What he does is fix the technical and content issues that stop a site from ranking, and show you what changed.'],
+      ['Can you fix SEO on a React single-page app?', 'Yes. Raghav Raj Sobti (BluePolaroid) adds pre-rendered or static pages, crawlable fallbacks and per-page metadata so search engines see real content without waiting for JavaScript.'],
+    ],
+    wa: 'Hi Raghav, I want to redesign / improve SEO for my website: ',
+  },
 ];
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -321,17 +513,24 @@ details{border-bottom:1px solid var(--rule);padding:14px 0}details summary{curso
 footer{margin-top:120px;background:var(--navy);color:#c9d1f5;padding:56px var(--pad) 40px;font-size:15px}
 footer a{color:var(--paper)}footer p{margin:0 0 12px;max-width:80ch}
 @media (max-width:640px){nav .logo span{display:none}nav .links{gap:14px;font-size:14px}.svc a{grid-template-columns:1fr;gap:4px}}
+.site img{aspect-ratio:16/10;object-position:top}.site small{display:block}.site em{display:block;font-style:normal;color:var(--ochre);font-size:13px;margin-top:4px}
+footer{padding-bottom:96px}
+.wa-float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:50;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.wa-float:hover{background:#1ebe5a}.wa-float svg{width:30px;height:30px;fill:currentColor}
 `;
+
+const WA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg>';
+const waFloat = (text) => `<a class="wa-float" href="https://wa.me/${WA}?text=${encodeURIComponent(text)}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">${WA_SVG}</a>`;
 
 const nav = `<nav class="wrap"><a class="logo" href="/">Raghav Raj Sobti<span>BluePolaroid</span></a><div class="links"><a href="/work">Work</a><a href="/services">Services</a><a href="/#about">About</a><a href="mailto:${EMAIL}">Contact</a></div></nav>`;
 
-const footerHtml = (links) => `<footer class="wrap"><p><b>Raghav Raj Sobti</b> · BluePolaroid · Cinematographer, director &amp; editor · Mumbai, India<br>
+const footerHtml = (links) => `<footer class="wrap"><p><b>Raghav Raj Sobti</b> · BluePolaroid · Cinematographer, director &amp; editor · Web designer &amp; developer · Mumbai, India<br>
 <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="https://wa.me/${WA}">${PHONE}</a> · <a href="https://www.instagram.com/bluepolaroid05/">Instagram</a> · <a href="https://www.youtube.com/@bluepolaroid05">YouTube</a></p>
 <p>Services: ${links}</p></footer>`;
 
 const svcLinks = PAGES.map((p) => `<a href="/services/${p.slug}">${esc(p.service)}</a>`).join(' · ');
 
-function shell({ title, desc, path, body, ld }) {
+function shell({ title, desc, path, body, ld, wa = 'Hi Raghav, I have a project: ' }) {
   const url = `${SITE}${path}`;
   return `<!doctype html>
 <html lang="en-IN">
@@ -355,11 +554,13 @@ function shell({ title, desc, path, body, ld }) {
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>
-<body>${nav}<main class="wrap">${body}</main>${footerHtml(svcLinks)}</body>
+<body>${nav}<main class="wrap">${body}</main>${footerHtml(svcLinks)}${waFloat(wa)}</body>
 </html>`;
 }
 
-const person = { '@type': 'Person', '@id': `${SITE}/#person`, name: 'Raghav Raj Sobti', url: `${SITE}/` };
+const person = { '@type': 'Person', '@id': `${SITE}/#person`, name: 'Raghav Raj Sobti', url: `${SITE}/`,
+  jobTitle: ['Cinematographer', 'Director', 'Video Editor', 'Web Developer', 'Web Designer', 'Full-stack Developer'],
+  knowsAbout: ['Video editing', 'Cinematography', 'Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Website design', 'SEO', 'Answer engine optimisation'] };
 const area = [{ '@type': 'City', name: 'Mumbai' }, { '@type': 'Country', name: 'India' }];
 // Remote-editing pages serve clients anywhere.
 const worldArea = [{ '@type': 'Place', name: 'Worldwide' }, ...['India', 'United States', 'United Kingdom', 'Canada', 'Australia', 'United Arab Emirates', 'Germany', 'Singapore'].map((name) => ({ '@type': 'Country', name }))];
@@ -368,7 +569,9 @@ function servicePage(p) {
   const path = `/services/${p.slug}`;
   const wa = `https://wa.me/${WA}?text=${encodeURIComponent(p.wa)}`;
   const mail = `mailto:${EMAIL}?subject=${encodeURIComponent(p.service + ' enquiry')}`;
-  const cards = p.work.map((k) => W[k]).map((w) => `<a class="card" href="${w.url}" target="_blank" rel="noopener"><img src="${w.img}" alt="${esc(w.t)} — ${esc(w.r)}" loading="lazy" width="440" height="275"><div><b>${esc(w.t)}</b><small>${esc(w.r)}</small></div></a>`).join('');
+  const cards = p.sites
+    ? p.sites.map((k) => S[k]).map((s) => `<a class="card site" href="${s.url}" target="_blank" rel="noopener"><img src="${s.img}" alt="${esc(s.t)} website built by Raghav Raj Sobti" loading="lazy" width="440" height="275"><div><b>${esc(s.t)}</b><small>${esc(s.d)}</small><em>${esc(s.tech)} · ${esc(s.url.replace(/^https?:\/\/(www\.)?/, ''))}</em></div></a>`).join('')
+    : p.work.map((k) => W[k]).map((w) => `<a class="card" href="${w.url}" target="_blank" rel="noopener"><img src="${w.img}" alt="${esc(w.t)} — ${esc(w.r)}" loading="lazy" width="440" height="275"><div><b>${esc(w.t)}</b><small>${esc(w.r)}</small></div></a>`).join('');
   const body = `
 <p class="kicker">${esc(p.kicker)}</p>
 <h1>${esc(p.h1)}</h1>
@@ -376,19 +579,19 @@ function servicePage(p) {
 <div class="cta"><a class="btn p" href="${wa}">WhatsApp for a quote</a><a class="btn" href="${mail}">Email your brief</a></div>
 <h2>What I do</h2>
 <ul class="offers">${p.offers.map((o) => `<li>${esc(o)}</li>`).join('')}</ul>
-<h2>Selected work</h2>
+<h2>${p.sites ? 'Websites I’ve built' : 'Selected work'}</h2>
 <div class="grid">${cards}</div>
 <h2>How it works</h2>
 <ol class="steps">${p.process.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
 <h2>Questions</h2>
 ${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}
 <h2>Start a project</h2>
-<p class="lead">Send the date, place and what you need, and I’ll come back with a quote.</p>
+<p class="lead">${p.sites ? 'Tell me what the site is for, the pages you need and your deadline, and I’ll come back with a quote.' : 'Send the date, place and what you need, and I’ll come back with a quote.'}</p>
 <div class="cta"><a class="btn p" href="${wa}">WhatsApp ${PHONE}</a><a class="btn" href="${mail}">${EMAIL}</a></div>`;
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'Service', '@id': `${SITE}${path}#service`, name: p.service, serviceType: p.service, description: p.desc, provider: person, areaServed: p.area === 'world' ? worldArea : area, url: `${SITE}${path}`, ...(p.area === 'world' ? { availableChannel: { '@type': 'ServiceChannel', name: 'Remote / online delivery', serviceUrl: `${SITE}${path}` } } : {}) },
+      { '@type': 'Service', '@id': `${SITE}${path}#service`, name: p.service, serviceType: p.serviceType || p.service, description: p.desc, provider: person, areaServed: p.area === 'world' ? worldArea : area, url: `${SITE}${path}`, ...(p.area === 'world' ? { availableChannel: { '@type': 'ServiceChannel', name: 'Remote / online delivery', serviceUrl: `${SITE}${path}` } } : {}) },
       { '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
       { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
@@ -397,7 +600,7 @@ ${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></
       ] },
     ],
   };
-  return { path, html: shell({ title: p.title, desc: p.desc, path, body, ld }) };
+  return { path, html: shell({ title: p.title, desc: p.desc, path, body, ld, wa: p.wa }) };
 }
 
 function hubPage() {
@@ -406,7 +609,7 @@ function hubPage() {
   const desc = 'Hire Raghav Raj Sobti (BluePolaroid), Mumbai: freelance video editing, music video direction, concert and festival filming, AI films, brand reels and camera crew across India.';
   const body = `
 <p class="kicker">Services</p>
-<h1>Film, edit and AI video — one person, start to finish</h1>
+<h1>Film, edit, AI video and websites — one person, start to finish</h1>
 <p class="lead">I’m Raghav Raj Sobti, a Mumbai-based cinematographer, director and editor (NYFA-trained) working under BluePolaroid. Pick what you need:</p>
 <ul class="svc">${PAGES.map((p) => `<li><a href="/services/${p.slug}"><b>${esc(p.service)}</b><span>${esc(p.desc)}</span></a></li>`).join('')}</ul>
 <div class="cta"><a class="btn p" href="https://wa.me/${WA}?text=${encodeURIComponent('Hi Raghav, I have a project: ')}">WhatsApp for a quote</a><a class="btn" href="mailto:${EMAIL}?subject=${encodeURIComponent('Project enquiry')}">Email your brief</a></div>`;
@@ -415,7 +618,7 @@ function hubPage() {
     '@graph': [
       { '@type': 'ProfessionalService', '@id': `${SITE}/services#business`, name: 'BluePolaroid — Raghav Raj Sobti', url: `${SITE}/services`, image: `${SITE}/gallery/about.jpg`, email: EMAIL, telephone: PHONE.replace(/\s/g, ''), founder: person,
         address: { '@type': 'PostalAddress', addressLocality: 'Mumbai', addressRegion: 'Maharashtra', addressCountry: 'IN' }, areaServed: area,
-        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Video services', itemListElement: PAGES.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: p.service, url: `${SITE}/services/${p.slug}` } })) } },
+        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Video, editing and web design services', itemListElement: PAGES.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: p.service, url: `${SITE}/services/${p.slug}` } })) } },
     ],
   };
   return { path, html: shell({ title, desc, path, body, ld }) };

@@ -1,6 +1,6 @@
 # BluePolaroid — Raghav Raj Sobti
 
-> Raghav Raj Sobti (BluePolaroid) is a Mumbai-based video editor, cinematographer and director, NYFA-trained, who edits remotely for clients in India and worldwide (US, UK, Europe, Canada, Australia, Middle East). He edits YouTube videos, video podcasts, Reels/TikTok/Shorts, music videos, festival films, AI films and one-off personal clips in DaVinci Resolve Studio, and also colour-grades. Creative director of NH7 Weekender films (2026); director of the music video Ek Kamra and the musical short The Last Page; maker of the 9-minute AI film GauGanga; about 15.8M views across his films and artist interviews.
+> Raghav Raj Sobti (BluePolaroid) is a Mumbai-based video editor, cinematographer and director, NYFA-trained, who edits remotely for clients in India and worldwide (US, UK, Europe, Canada, Australia, Middle East). He edits YouTube videos, video podcasts, Reels/TikTok/Shorts, music videos, festival films, AI films and one-off personal clips in DaVinci Resolve Studio, and also colour-grades. Creative director of NH7 Weekender films (2026); director of the music video Ek Kamra and the musical short The Last Page; maker of the 9-minute AI film GauGanga; about 15.8M views across his films and artist interviews. He also designs and builds websites and web apps (Next.js, React, TypeScript, Tailwind CSS, Node.js) for clients in India and worldwide, with SEO and structured data built in.
 
 Contact: raghavsobti37@gmail.com · WhatsApp +91 85914 99393 · https://bluepolaroid.com
 
@@ -20,6 +20,16 @@ Contact: raghavsobti37@gmail.com · WhatsApp +91 85914 99393 · https://bluepola
 - [AI film & AI video production](https://bluepolaroid.com/services/ai-film-production)
 - [Brand films & Instagram reels](https://bluepolaroid.com/services/brand-films-reels)
 - [Camera crew in India for visiting productions](https://bluepolaroid.com/services/camera-crew-india)
+
+## Web design & development
+- [Looking for the best website designer & developer in India?](https://bluepolaroid.com/services/best-website-designer-developer-india): custom websites in Next.js/React/TypeScript with SEO built in; live examples include The Shakti Collective, Shrim Exports, Destiny Global and Balaji Infra
+- [Website designer & developer in Mumbai](https://bluepolaroid.com/services/website-designer-mumbai): freelance, mobile-first sites for Mumbai businesses, studios, brands and artists, with photo/video shot in-house
+- [Freelance web developer for international clients](https://bluepolaroid.com/services/freelance-web-developer): remote websites and web apps for clients in the US, UK, Europe, Australia and the UAE
+- [Next.js & React developer](https://bluepolaroid.com/services/nextjs-react-developer): TypeScript + Tailwind CSS builds on Vercel, migrations from WordPress/Wix
+- [Business, company & export website design](https://bluepolaroid.com/services/business-website-design): sites for exporters, manufacturers and contractors with catalogues and quote enquiries
+- [Web app, dashboard & ERP development](https://bluepolaroid.com/services/web-app-development): dashboards, ERP modules and internal tools in React, Next.js, Node.js and MongoDB
+- [Landing page design](https://bluepolaroid.com/services/landing-page-design): fast one-page sites for launches, ads, courses and events with WhatsApp/form capture
+- [Website redesign, speed & SEO/AEO](https://bluepolaroid.com/services/website-redesign-seo): speed, technical SEO, structured data and answer-engine optimisation
 
 ## Portfolio
 - [All work](https://bluepolaroid.com/work)
