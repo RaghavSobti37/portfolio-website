@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Index from "./pages/Index";
 import Coding from "./pages/Coding";
 import Work from "./pages/Work";
+import CodingWork from "./pages/CodingWork";
 import SpotifyCallback from "./pages/SpotifyCallback";
 import NotFound from "./pages/NotFound";
 import { NowPlayingDisc } from "@/components/NowPlayingDisc";
@@ -36,6 +37,8 @@ const App = () => (
           <Route path="/projects" element={<Work defaultTab="films" />} />
           <Route path="/gallery" element={<Work defaultTab="photos" />} />
           <Route path="/dev" element={<Coding />} />
+          <Route path="/coding/work" element={<CodingWork />} />
+          <Route path="/dev/work" element={<CodingWork />} />
           <Route path="/callback" element={<SpotifyCallback />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

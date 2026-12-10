@@ -1,6 +1,6 @@
 # BluePolaroid — Raghav Raj Sobti
 
-> Raghav Raj Sobti (BluePolaroid) is a Mumbai-based video editor, cinematographer and director, NYFA-trained, who edits remotely for clients in India and worldwide (US, UK, Europe, Canada, Australia, Middle East). He edits YouTube videos, video podcasts, Reels/TikTok/Shorts, music videos, festival films, AI films and one-off personal clips in DaVinci Resolve Studio, and also colour-grades. Creative director of NH7 Weekender films (2026); director of the music video Ek Kamra and the musical short The Last Page; maker of the 9-minute AI film GauGanga; about 15.8M views across his films and artist interviews. He also designs and builds websites and web apps (Next.js, React, TypeScript, Tailwind CSS, Node.js) for clients in India and worldwide, with SEO and structured data built in.
+> Raghav Raj Sobti (BluePolaroid) is a Mumbai-based video editor, cinematographer and director, NYFA-trained, who edits remotely for clients in India and worldwide (US, UK, Europe, Canada, Australia, Middle East). He edits YouTube videos, video podcasts, Reels/TikTok/Shorts, music videos, festival films, AI films and one-off personal clips in DaVinci Resolve Studio, and also colour-grades. Creative director of NH7 Weekender films (2026); director of the music video Ek Kamra and the musical short The Last Page; maker of the 9-minute AI film GauGanga; about 15.8M views across his films and artist interviews.
 
 Contact: raghavsobti37@gmail.com · WhatsApp +91 85914 99393 · https://bluepolaroid.com
 
@@ -21,16 +21,40 @@ Contact: raghavsobti37@gmail.com · WhatsApp +91 85914 99393 · https://bluepola
 - [Brand films & Instagram reels](https://bluepolaroid.com/services/brand-films-reels)
 - [Camera crew in India for visiting productions](https://bluepolaroid.com/services/camera-crew-india)
 
-## Web design & development
-- [Looking for the best website designer & developer in India?](https://bluepolaroid.com/services/best-website-designer-developer-india): custom websites in Next.js/React/TypeScript with SEO built in; live examples include The Shakti Collective, Shrim Exports, Destiny Global and Balaji Infra
-- [Website designer & developer in Mumbai](https://bluepolaroid.com/services/website-designer-mumbai): freelance, mobile-first sites for Mumbai businesses, studios, brands and artists, with photo/video shot in-house
-- [Freelance web developer for international clients](https://bluepolaroid.com/services/freelance-web-developer): remote websites and web apps for clients in the US, UK, Europe, Australia and the UAE
-- [Next.js & React developer](https://bluepolaroid.com/services/nextjs-react-developer): TypeScript + Tailwind CSS builds on Vercel, migrations from WordPress/Wix
-- [Business, company & export website design](https://bluepolaroid.com/services/business-website-design): sites for exporters, manufacturers and contractors with catalogues and quote enquiries
-- [Web app, dashboard & ERP development](https://bluepolaroid.com/services/web-app-development): dashboards, ERP modules and internal tools in React, Next.js, Node.js and MongoDB
-- [Landing page design](https://bluepolaroid.com/services/landing-page-design): fast one-page sites for launches, ads, courses and events with WhatsApp/form capture
-- [Website redesign, speed & SEO/AEO](https://bluepolaroid.com/services/website-redesign-seo): speed, technical SEO, structured data and answer-engine optimisation
-
-## Portfolio
+## Film & editing portfolio
 - [All work](https://bluepolaroid.com/work)
-- [All services](https://bluepolaroid.com/services)
+- [All film & editing services](https://bluepolaroid.com/services)
+
+## Web design & development (bluepolaroid.com/coding)
+
+Raghav Raj Sobti (BluePolaroid) also designs and builds websites and web apps — Next.js, React, TypeScript, Tailwind CSS, Node.js and MongoDB, deployed on Vercel — for businesses in India and worldwide, with SEO and structured data built in. Based in Mumbai; all other cities are served remotely (no local offices).
+
+- [Dev portfolio](https://bluepolaroid.com/coding)
+- [All projects — websites, web apps and tools, with stack and live links](https://bluepolaroid.com/coding/work)
+- [All web design & development services](https://bluepolaroid.com/coding/services)
+
+## Web design & development services
+- [Looking for the best website designer & developer in India?](https://bluepolaroid.com/coding/services/best-website-designer-developer-india): custom websites in Next.js/React/TypeScript with SEO built in; live examples include The Shakti Collective, Shrim Exports, Destiny Global and Balaji Infra
+- [Freelance web developer for international clients](https://bluepolaroid.com/coding/services/freelance-web-developer): remote websites and web apps for clients in the US, UK, Europe, Australia and the UAE
+- [Next.js & React developer](https://bluepolaroid.com/coding/services/nextjs-react-developer): TypeScript + Tailwind CSS builds on Vercel, migrations from WordPress/Wix
+- [Business, company & export website design](https://bluepolaroid.com/coding/services/business-website-design): sites for exporters, manufacturers and contractors with catalogues and quote enquiries
+- [Web app, dashboard & ERP development](https://bluepolaroid.com/coding/services/web-app-development): dashboards, ERP modules and internal tools in React, Next.js, Node.js and MongoDB
+- [Landing page design](https://bluepolaroid.com/coding/services/landing-page-design): fast one-page sites for launches, ads, courses and events with WhatsApp/form capture
+- [Website redesign, speed & SEO/AEO](https://bluepolaroid.com/coding/services/website-redesign-seo): speed, technical SEO, structured data and answer-engine optimisation
+
+## Web design & development by city
+- [Website designer & developer in Mumbai](https://bluepolaroid.com/coding/services/website-designer-mumbai): based in Mumbai; in-person kick-offs possible
+- [Website designer & developer for Delhi businesses](https://bluepolaroid.com/coding/services/website-designer-delhi): remote from Mumbai
+- [Website designer & developer for Bengaluru businesses](https://bluepolaroid.com/coding/services/website-designer-bengaluru): remote from Mumbai
+- [Website designer & developer for Pune businesses](https://bluepolaroid.com/coding/services/website-designer-pune): remote from Mumbai
+- [Website designer & developer for Hyderabad businesses](https://bluepolaroid.com/coding/services/website-designer-hyderabad): remote from Mumbai
+- [Website designer & developer for Chennai businesses](https://bluepolaroid.com/coding/services/website-designer-chennai): remote from Mumbai
+- [Website designer & developer for Kolkata businesses](https://bluepolaroid.com/coding/services/website-designer-kolkata): remote from Mumbai
+- [Website designer & developer for Ahmedabad businesses](https://bluepolaroid.com/coding/services/website-designer-ahmedabad): remote from Mumbai
+- [Website designer & developer for Jaipur businesses](https://bluepolaroid.com/coding/services/website-designer-jaipur): remote from Mumbai
+- [Website designer & developer for Surat businesses](https://bluepolaroid.com/coding/services/website-designer-surat): remote from Mumbai
+- [Website designer & developer for Lucknow businesses](https://bluepolaroid.com/coding/services/website-designer-lucknow): remote from Mumbai
+- [Website designer & developer for Indore businesses](https://bluepolaroid.com/coding/services/website-designer-indore): remote from Mumbai
+- [Website designer & developer for Chandigarh businesses](https://bluepolaroid.com/coding/services/website-designer-chandigarh): remote from Mumbai
+- [Website designer & developer for Kochi businesses](https://bluepolaroid.com/coding/services/website-designer-kochi): remote from Mumbai
+- [Website designer & developer for Bhubaneswar businesses](https://bluepolaroid.com/coding/services/website-designer-bhubaneswar): remote from Mumbai

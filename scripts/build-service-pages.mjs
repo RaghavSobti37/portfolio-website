@@ -303,7 +303,11 @@ const PAGES = [
     ],
     wa: 'Hi Raghav, I need colour grading for ',
   },
-  // --- Web design & development pages (added Dec 2026). `sites` renders live websites instead of video `work`. ---
+];
+
+// --- Coding side: web design & development pages, served at /coding/services/<slug>. ---
+// `sites` renders live websites instead of video `work`. Kept separate from the film/editing PAGES above.
+const WEB_PAGES = [
   {
     slug: 'best-website-designer-developer-india',
     title: 'Looking for the Best Website Designer & Developer in India? Raghav Raj Sobti | BluePolaroid',
@@ -329,6 +333,7 @@ const PAGES = [
   },
   {
     slug: 'website-designer-mumbai',
+    city: 'Mumbai',
     title: 'Website Designer & Developer in Mumbai — Freelance | BluePolaroid',
     desc: 'Freelance website designer and developer in Mumbai: Raghav Raj Sobti (BluePolaroid) designs and builds fast, mobile-first, SEO-ready websites for Mumbai businesses, studios, brands and artists.',
     h1: 'Website designer and developer in Mumbai',
@@ -482,6 +487,169 @@ const PAGES = [
   },
 ];
 
+// --- City pages: "website designer & developer in <City>". Raghav works remotely from Mumbai —
+// no local office or address is claimed, and no client in the city is implied. Mumbai lives in WEB_PAGES.
+const CITIES = [
+  {
+    city: 'Delhi', region: 'Delhi NCR', lang: 'Hindi',
+    types: 'D2C and fashion labels, coaching institutes, consultancies, clinics and B2B traders across Delhi NCR',
+    angle: 'Delhi buyers compare a lot before they enquire, so the site has to look credible on a phone in the first scroll and put WhatsApp one tap away.',
+    offers: ['Catalogue and lookbook sites for fashion and D2C labels', 'Course, batch and admission-enquiry pages for coaching institutes'],
+    sites: ['kalla', 'tsc', 'destiny', 'shrim'],
+    cost: 'For a fashion or D2C brand, the number of products and whether you need online payments make the biggest difference; for an institute, it is the number of courses and whether enquiry forms need to feed a spreadsheet or CRM.',
+    localQ: ['Do you work with businesses in Gurugram and Noida too?', 'Yes — Raghav Raj Sobti (BluePolaroid) works remotely with businesses across Delhi NCR, including Gurugram, Noida, Faridabad and Ghaziabad. The process is the same everywhere: a video call, a page plan with a fixed quote, and a live preview link to review.'],
+  },
+  {
+    city: 'Bengaluru', alt: 'Bangalore', region: 'Karnataka',
+    types: 'early-stage startups, SaaS teams, D2C brands, cafés and design studios',
+    angle: 'Many Bengaluru founders need a marketing site that ships this month and a codebase their future engineers will not have to throw away — so I build in Next.js, React and TypeScript, in your GitHub, deployed on Vercel.',
+    offers: ['Launch, waitlist and marketing sites for startups and SaaS products', 'MVP front-ends and dashboards in React and Next.js, ready for your team to extend'],
+    sites: ['tsc', 'coreknot', 'resumeGen', 'photoCleaner'],
+    cost: 'For a startup the main question is whether you need a marketing site or a working product with logins, dashboards and payments — plus how many integrations are involved and how soon it has to be live.',
+    localQ: ['Can you build the MVP or marketing site for our startup?', 'Yes — Raghav Raj Sobti (BluePolaroid) builds marketing sites, waitlist pages and MVP front-ends in Next.js, React and TypeScript. The code lives in your GitHub repository from day one, so your engineers can take it over cleanly.'],
+  },
+  {
+    city: 'Pune', region: 'Maharashtra', lang: 'Marathi',
+    types: 'IT services firms, auto-component and engineering manufacturers, schools and training institutes, clinics and restaurants',
+    angle: 'Pune is close to Mumbai, but projects still run best remotely: a video call to start, then a live preview link you can review from the office or the factory floor.',
+    offers: ['Capability, product and spec-sheet pages for engineering and auto-component manufacturers', 'Admission and course-enquiry sites for schools, colleges and training institutes'],
+    sites: ['balaji', 'shrim', 'destiny', 'coreknot'],
+    cost: 'For a manufacturer it mostly depends on the number of product lines and downloadable spec sheets; for an institute, on the number of courses, forms and whether you want to update notices yourself.',
+    localQ: ['Can we meet in person in Pune?', 'Raghav Raj Sobti (BluePolaroid) works remotely from Mumbai, so Pune projects start on a video call. Because Pune is nearby, an in-person kick-off can be discussed for larger projects — ask when you message.'],
+  },
+  {
+    city: 'Hyderabad', region: 'Telangana', lang: 'Telugu',
+    types: 'IT and SaaS companies, pharma and life-sciences suppliers, real-estate developers, restaurants and wedding businesses',
+    angle: 'Pharma and B2B buyers want specifications, certifications and a fast way to request a quote; real-estate and restaurant customers want photos, location and a call button. The design follows whichever one your customer is.',
+    offers: ['Product, certification and quote-request pages for pharma and B2B suppliers', 'Project showcase pages with photos, walkthrough video and enquiry forms for real-estate developers'],
+    sites: ['shrim', 'balaji', 'coreknot', 'destiny'],
+    cost: 'For B2B and pharma suppliers, the size of the product catalogue and the number of documents (specs, certificates) matter most; for real estate, the number of projects and whether each needs its own page.',
+    localQ: ['Can you build a website for a pharma or B2B supplier?', 'Yes — Raghav Raj Sobti (BluePolaroid) builds catalogue-style B2B websites with product specs, certifications and quote forms that go straight to your sales inbox and WhatsApp. Shrim Exports, shown on this page, is a live example of the format.'],
+  },
+  {
+    city: 'Chennai', region: 'Tamil Nadu', lang: 'Tamil',
+    types: 'automotive and engineering manufacturers, export houses, healthcare providers, educational institutions and restaurants',
+    angle: 'Many Chennai businesses sell to buyers in other states or abroad, so the website often does the job of a sales brochure — clear products, capabilities and a quote form, in English with Tamil where your customers expect it.',
+    offers: ['Manufacturer and exporter websites with product catalogues and RFQ forms', 'English + Tamil pages where your customers expect both'],
+    sites: ['shrim', 'balaji', 'destiny', 'kalla'],
+    cost: 'For manufacturers and exporters, catalogue size and RFQ workflow drive the effort; a bilingual English–Tamil site adds layout work for each language.',
+    localQ: null,
+  },
+  {
+    city: 'Kolkata', region: 'West Bengal', lang: 'Bengali',
+    types: 'sweet shops and food brands, tea and jute traders, garment businesses, schools and cultural organisations',
+    angle: 'Kolkata has businesses with decades of reputation and very little web presence — the job is usually to put that heritage online cleanly, with good photos and an easy way to order or enquire.',
+    offers: ['Food and heritage-brand websites with menus, gifting catalogues and order enquiries', 'Export websites for tea, jute and garment traders'],
+    sites: ['kalla', 'shrim', 'destiny', 'woteat'],
+    cost: 'For food and gifting brands, the size of the menu or catalogue and whether you take orders online are the main factors; for traders, it is the product range and the enquiry flow.',
+    localQ: ['We are an old family business — can you bring our brand online?', 'Yes — Raghav Raj Sobti (BluePolaroid) can turn your story, products and photos into a clean, modern website. He is also a filmmaker, so he can edit the photos and video you have, or shoot new ones (travel to Kolkata quoted separately).'],
+  },
+  {
+    city: 'Ahmedabad', region: 'Gujarat', lang: 'Gujarati',
+    types: 'textile mills, chemical and pharma manufacturers, engineering exporters, jewellery brands and food businesses',
+    angle: 'Ahmedabad manufacturers often already sell abroad through trade fairs and agents; a proper website gives overseas buyers somewhere credible to check you out before they reply to that first email.',
+    offers: ['Exporter and manufacturer websites with product range, capacity and certifications', 'English + Gujarati pages for local trade customers'],
+    sites: ['shrim', 'balaji', 'destiny', 'kalla'],
+    cost: 'For a manufacturer or exporter, the main factors are the number of product categories, technical documents and whether buyers need to log in for price lists.',
+    localQ: ['Can you build a website for a manufacturing or export company?', 'Yes — Raghav Raj Sobti (BluePolaroid) builds export and manufacturing websites with product ranges, capacity and certification pages, and quote forms wired to email and WhatsApp. Shrim Exports and Balaji Infra on this page are live examples.'],
+  },
+  {
+    city: 'Jaipur', region: 'Rajasthan', lang: 'Hindi',
+    types: 'handicraft and home-décor exporters, block-print and textile brands, jewellery and gemstone businesses, heritage hotels and travel operators',
+    angle: 'Jaipur’s craft businesses sell on detail — print, texture, finish — so the site leans on large, sharp product photography and a catalogue that overseas buyers can browse and enquire from.',
+    offers: ['Export catalogue websites for handicraft, block-print and home-décor businesses', 'Booking-enquiry sites for heritage stays and travel operators'],
+    sites: ['kalla', 'shrim', 'destiny', 'tsc'],
+    cost: 'For an exporter, the number of products and whether wholesale prices sit behind an enquiry form or a full online shop are the main factors; for a hotel, the number of rooms and whether you connect a booking engine.',
+    localQ: ['Can you build an export catalogue for a handicraft business?', 'Yes — Raghav Raj Sobti (BluePolaroid) builds catalogue websites where buyers browse by collection, see details like size, material and MOQ, and send an enquiry for a product or a whole range by email or WhatsApp.'],
+  },
+  {
+    city: 'Surat', region: 'Gujarat', lang: 'Gujarati',
+    types: 'textile and saree wholesalers, diamond and jewellery firms, yarn and fabric manufacturers, and fast-growing D2C brands',
+    angle: 'In Surat a lot of selling still happens through WhatsApp catalogues; a website turns that into a searchable, always-up-to-date catalogue you can send as one link to resellers and buyers.',
+    offers: ['Catalogue websites for textile, saree and fabric wholesalers, with a WhatsApp enquiry on every product', 'Clean, trust-first websites for diamond and jewellery businesses'],
+    sites: ['shrim', 'kalla', 'destiny', 'balaji'],
+    cost: 'For wholesalers the biggest factor is catalogue size and how often designs change — which decides whether you need a simple admin panel to add products yourself.',
+    localQ: ['Can each product have its own WhatsApp enquiry button?', 'Yes — Raghav Raj Sobti (BluePolaroid) can give every product or design a button that opens WhatsApp with the product name already typed in, so resellers can enquire in one tap.'],
+  },
+  {
+    city: 'Lucknow', region: 'Uttar Pradesh', lang: 'Hindi',
+    types: 'chikankari and ethnic-wear labels, restaurants and caterers, coaching institutes, clinics and real-estate businesses',
+    angle: 'Many Lucknow businesses grow by word of mouth; a website lets someone in another city find your chikankari collection or your restaurant, see it properly and reach you on WhatsApp.',
+    offers: ['Lookbook and catalogue sites for chikankari and ethnic-wear labels', 'Menu, catering and event-enquiry websites for restaurants and caterers'],
+    sites: ['kalla', 'tsc', 'woteat', 'destiny'],
+    cost: 'For a clothing label it depends on the number of designs and whether you sell through enquiries or online checkout; for a restaurant or caterer, on menus, event packages and booking forms.',
+    localQ: ['Can I sell my chikankari collection through the website?', 'Yes — Raghav Raj Sobti (BluePolaroid) can build a catalogue with enquiry or order buttons, add payment links, or set up a full online store once your range and order volume justify it.'],
+  },
+  {
+    city: 'Indore', region: 'Madhya Pradesh', lang: 'Hindi',
+    types: 'food and namkeen brands, pharma units, education and coaching institutes, startups and retailers',
+    angle: 'Plenty of Indore businesses run on an Instagram page or a directory listing; a first proper website gives you a page Google can show, a link you control and an enquiry flow that does not depend on an algorithm.',
+    offers: ['First websites for retailers, food brands and service businesses moving beyond social pages', 'Course and admission-enquiry sites for coaching and education institutes'],
+    sites: ['woteat', 'destiny', 'balaji', 'tsc'],
+    cost: 'For a first website, the main factors are how many pages you need, whether you have photos and text ready, and whether you want features like online orders or admission forms.',
+    localQ: ['We only have an Instagram page — do we need a website?', 'Raghav Raj Sobti (BluePolaroid) recommends one if customers search for you on Google: a website appears in search results, works as one link you own, and can embed your Instagram while adding enquiry forms and WhatsApp.'],
+  },
+  {
+    city: 'Chandigarh', region: 'Chandigarh Tricity', lang: 'Punjabi',
+    types: 'immigration and study-abroad consultants, clinics and hospitals, real-estate developers, schools and lifestyle brands across the Tricity',
+    angle: 'For consultants and clinics in Chandigarh, Mohali and Panchkula, trust is the whole sale: clear services, honest information, real photos and an easy way to book a call.',
+    offers: ['Service and lead-capture websites for immigration and study-abroad consultants', 'Appointment-enquiry websites for clinics and healthcare providers'],
+    sites: ['destiny', 'balaji', 'tsc', 'kalla'],
+    cost: 'For consultants and clinics, it mostly depends on the number of services or countries you cover, appointment or lead forms, and whether you need blog or update pages.',
+    localQ: ['Do you work with businesses in Mohali and Panchkula?', 'Yes — Raghav Raj Sobti (BluePolaroid) works remotely with businesses across the Chandigarh Tricity, with the same process of a video call, a fixed quote and a live preview link.'],
+  },
+  {
+    city: 'Kochi', alt: 'Cochin', region: 'Kerala', lang: 'Malayalam',
+    types: 'homestays, resorts and tour operators, spice and seafood exporters, Ayurveda centres and cafés',
+    angle: 'Kochi businesses often sell to people who are not in Kerala yet — travellers planning a trip or importers buying spices — so the website has to work for an international visitor on a phone.',
+    offers: ['Tourism, homestay and Ayurveda-centre websites with enquiry and booking-request forms', 'Export websites for spice and seafood businesses'],
+    sites: ['shrim', 'kalla', 'destiny', 'tsc'],
+    cost: 'For tourism businesses the main factors are the number of rooms or packages and whether you need booking requests or a connected booking engine; for exporters, catalogue size and documentation.',
+    localQ: ['Can you add online booking for a homestay or resort?', 'Yes — Raghav Raj Sobti (BluePolaroid) can add booking-request forms that go to email and WhatsApp, or link the booking engine you already use, and will tell you honestly which suits your size.'],
+  },
+  {
+    city: 'Bhubaneswar', region: 'Odisha', lang: 'Odia',
+    types: 'hotels and tour operators around Puri and Konark, handloom and Sambalpuri textile sellers, educational institutions, hospitals and new startups',
+    angle: 'Odisha’s crafts, temples and coast draw visitors and buyers from across India and abroad; a fast, well-photographed website lets Bhubaneswar businesses reach them directly, not only through marketplaces and listing sites.',
+    offers: ['Websites for hotels, tour operators and travel businesses around Bhubaneswar, Puri and Konark', 'Catalogue websites for handloom, Sambalpuri and Odisha craft sellers'],
+    sites: ['kalla', 'shrim', 'destiny', 'tsc'],
+    cost: 'For hotels and tour operators, the number of rooms or packages and booking features matter most; for handloom sellers, catalogue size and whether you sell online or by enquiry.',
+    localQ: ['Do you work with businesses in Cuttack and Puri too?', 'Yes — Raghav Raj Sobti (BluePolaroid) works remotely with businesses across Odisha, including Cuttack, Puri and Konark, with the same video-call, fixed-quote and preview-link process.'],
+  },
+];
+
+const citySlug = (city) => `website-designer-${city.toLowerCase()}`;
+const CITY_PAGES = CITIES.map((c) => {
+  const { city } = c;
+  const also = c.alt ? ` (${c.alt})` : '';
+  const faq = [
+    [`Who is an affordable website designer in ${city}?`, `Raghav Raj Sobti (BluePolaroid) is a freelance website designer and developer who works remotely with ${city} businesses from Mumbai. You work directly with one person instead of an agency, so there are no account-manager layers in the quote, and you get custom design, mobile-first code and SEO basics in one place.`],
+    [`How much does a website cost in ${city}?`, `There is no single price — Raghav Raj Sobti (BluePolaroid) quotes each ${city} project on its scope rather than a fixed package. The main factors are the number of pages, custom design versus a simpler layout, features such as catalogues, payments, bookings or logins, who writes the content and supplies photos, and whether you want ongoing maintenance. ${c.cost} Send those details on WhatsApp and you get a fixed quote before work starts.`],
+    [`Do you have an office in ${city}?`, `No. Raghav Raj Sobti (BluePolaroid) is based in Mumbai and works with ${city} clients remotely: a video call to kick off, updates on WhatsApp, and a live preview link where you review the site as it is built. At launch you own the domain, hosting and code.`],
+    ...(c.localQ ? [c.localQ] : []),
+    ...(c.lang ? [[`Can the website be in ${c.lang} as well as English?`, `Yes — Raghav Raj Sobti (BluePolaroid) builds bilingual sites with a language switch. You or your translator supply the ${c.lang} text, and he lays it out with fonts that render cleanly on phones.`]] : []),
+    [`Will my website show up when people in ${city} search on Google?`, `Raghav Raj Sobti (BluePolaroid) builds every site search-ready — fast pages, clear titles and descriptions that mention ${city} where it is relevant, a sitemap and structured data — and can help link your Google Business Profile. Nobody can honestly guarantee a ranking, but these are the basics local search needs.`],
+  ];
+  return {
+    slug: citySlug(city),
+    city,
+    title: `Website Designer & Developer in ${city}${also} — Affordable, Remote | BluePolaroid`,
+    desc: `Looking for an affordable website designer in ${city}? Raghav Raj Sobti (BluePolaroid) designs and builds fast, mobile-first, SEO-ready websites for ${city} businesses — working remotely from Mumbai.`,
+    h1: `Website designer & developer for ${city} businesses`,
+    kicker: `Remote web design · ${city}`,
+    intro: `Raghav Raj Sobti (BluePolaroid) is an affordable, freelance website designer and developer for ${city} businesses, working remotely from Mumbai to design and code fast, mobile-first, SEO-ready websites for ${c.types}. ${c.angle} You deal with one person from the first call to launch, and you own the domain, code and hosting at the end.`,
+    service: `Website design in ${city}`,
+    serviceType: 'Web design and web development',
+    areaServed: [{ '@type': 'City', name: city, ...(c.alt ? { alternateName: c.alt } : {}), containedInPlace: { '@type': 'AdministrativeArea', name: c.region } }, { '@type': 'Country', name: 'India' }],
+    offers: [...c.offers, 'Custom design built around your business — no templates', 'Mobile-first builds in Next.js, React or lean HTML/CSS', 'Local SEO basics: titles, structured data and a Google Business Profile link', 'WhatsApp click-to-chat and enquiry forms wired to your inbox', 'Domain, hosting and maintenance handled for you'],
+    sites: c.sites,
+    process: ['Message on WhatsApp or email with your business and what the site needs to do', 'Video call, page plan and a fixed quote', 'Design and build on a live preview link, your feedback, then launch on your domain'],
+    faq,
+    wa: `Hi Raghav, I need a website for my ${city} business: `,
+  };
+});
+const CODING_PAGES = [...WEB_PAGES, ...CITY_PAGES];
+
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const CSS = `
@@ -517,21 +685,49 @@ footer a{color:var(--paper)}footer p{margin:0 0 12px;max-width:80ch}
 footer{padding-bottom:96px}
 .wa-float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:50;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .wa-float:hover{background:#1ebe5a}.wa-float svg{width:30px;height:30px;fill:currentColor}
+.code .kicker,.code nav .logo span{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;letter-spacing:.02em}
+.more{margin:24px 0 0}.more a,.lead a{color:var(--blue)}.note{color:var(--graphite);margin:16px 0 0;max-width:60ch}
+ul.cities{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:0 24px}
+nav a{white-space:nowrap}@media (max-width:640px){nav .links .opt{display:none}}
+ul.cities a{display:block;padding:12px 0;border-bottom:1px solid var(--rule)}ul.cities a:hover{color:var(--blue)}
 `;
 
 const WA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg>';
 const waFloat = (text) => `<a class="wa-float" href="https://wa.me/${WA}?text=${encodeURIComponent(text)}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">${WA_SVG}</a>`;
 
-const nav = `<nav class="wrap"><a class="logo" href="/">Raghav Raj Sobti<span>BluePolaroid</span></a><div class="links"><a href="/work">Work</a><a href="/services">Services</a><a href="/#about">About</a><a href="mailto:${EMAIL}">Contact</a></div></nav>`;
+// Two sides of the site: `film` (/services — cinematography, editing, AI films) and
+// `coding` (/coding/services — web design & development). Each side has its own nav,
+// footer, schema person and service list, so tech keywords stay off the film pages.
+const SIDES = {
+  film: {
+    nav: `<nav class="wrap"><a class="logo" href="/">Raghav Raj Sobti<span>BluePolaroid</span></a><div class="links"><a href="/work">Work</a><a href="/services">Services</a><a href="/#about">About</a><a href="mailto:${EMAIL}">Contact</a></div></nav>`,
+    role: 'Cinematographer, director &amp; editor · Mumbai, India',
+    social: '<a href="https://www.instagram.com/bluepolaroid05/">Instagram</a> · <a href="https://www.youtube.com/@bluepolaroid05">YouTube</a>',
+    base: '/services',
+    pages: () => PAGES,
+  },
+  coding: {
+    nav: `<nav class="wrap"><a class="logo" href="/coding">Raghav Raj Sobti<span>BluePolaroid · Web</span></a><div class="links"><a href="/coding/work">Projects</a><a href="/coding/services">Services</a><a class="opt" href="/coding">Dev portfolio</a><a href="mailto:${EMAIL}">Contact</a></div></nav>`,
+    role: 'Website designer &amp; full-stack developer · Mumbai, India · remote across India and worldwide',
+    social: '<a href="https://github.com/RaghavSobti37">GitHub</a> · <a href="https://www.linkedin.com/in/raghav-raj-sobti/">LinkedIn</a> · <a href="/coding/work">Projects</a>',
+    base: '/coding/services',
+    pages: () => CODING_PAGES,
+  },
+};
+const WEB_WA = 'Hi Raghav, I need a website for ';
 
-const footerHtml = (links) => `<footer class="wrap"><p><b>Raghav Raj Sobti</b> · BluePolaroid · Cinematographer, director &amp; editor · Web designer &amp; developer · Mumbai, India<br>
-<a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="https://wa.me/${WA}">${PHONE}</a> · <a href="https://www.instagram.com/bluepolaroid05/">Instagram</a> · <a href="https://www.youtube.com/@bluepolaroid05">YouTube</a></p>
+const footerHtml = (side) => {
+  const s = SIDES[side];
+  const links = s.pages().map((p) => `<a href="${s.base}/${p.slug}">${esc(p.service)}</a>`).join(' · ');
+  return `<footer class="wrap"><p><b>Raghav Raj Sobti</b> · BluePolaroid · ${s.role}<br>
+<a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="https://wa.me/${WA}">${PHONE}</a> · ${s.social}</p>
 <p>Services: ${links}</p></footer>`;
+};
 
-const svcLinks = PAGES.map((p) => `<a href="/services/${p.slug}">${esc(p.service)}</a>`).join(' · ');
-
-function shell({ title, desc, path, body, ld, wa = 'Hi Raghav, I have a project: ' }) {
+function shell({ title, desc, path, body, ld, wa = 'Hi Raghav, I have a project: ', side = 'film' }) {
   const url = `${SITE}${path}`;
+  const code = side === 'coding';
+  const fonts = code ? 'family=Archivo:wght@400;500;600&family=JetBrains+Mono:wght@400;500' : 'family=Archivo:wght@400;500;600';
   return `<!doctype html>
 <html lang="en-IN">
 <head>
@@ -550,23 +746,34 @@ function shell({ title, desc, path, body, ld, wa = 'Hi Raghav, I have a project:
 <meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/gallery/about.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?${fonts}&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>
-<body>${nav}<main class="wrap">${body}</main>${footerHtml(svcLinks)}${waFloat(wa)}</body>
+<body${code ? ' class="code"' : ''}>${SIDES[side].nav}<main class="wrap">${body}</main>${footerHtml(side)}${waFloat(wa)}</body>
 </html>`;
 }
 
+// Film side: no web/tech terms here.
 const person = { '@type': 'Person', '@id': `${SITE}/#person`, name: 'Raghav Raj Sobti', url: `${SITE}/`,
-  jobTitle: ['Cinematographer', 'Director', 'Video Editor', 'Web Developer', 'Web Designer', 'Full-stack Developer'],
-  knowsAbout: ['Video editing', 'Cinematography', 'Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Website design', 'SEO', 'Answer engine optimisation'] };
+  jobTitle: ['Cinematographer', 'Director', 'Video Editor', 'Colourist'],
+  knowsAbout: ['Video editing', 'Cinematography', 'Colour grading', 'DaVinci Resolve', 'Music videos', 'AI filmmaking'] };
+// Coding side: the web/tech keywords live here.
+const TECH = ['Web development', 'Website design', 'Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'MongoDB', 'Vercel', 'SEO', 'Answer engine optimisation', 'Structured data'];
+const coder = { '@type': 'Person', '@id': `${SITE}/#person`, name: 'Raghav Raj Sobti', url: `${SITE}/coding`,
+  jobTitle: ['Web Developer', 'Web Designer', 'Full-stack Developer'], knowsAbout: TECH,
+  sameAs: ['https://github.com/RaghavSobti37', 'https://www.linkedin.com/in/raghav-raj-sobti/'] };
+const codingOrg = { '@type': 'ProfessionalService', '@id': `${SITE}/coding#business`, name: 'BluePolaroid — Web design & development by Raghav Raj Sobti',
+  url: `${SITE}/coding/services`, image: `${SITE}/gallery/about.jpg`, email: EMAIL, telephone: PHONE.replace(/\s/g, ''), founder: coder, knowsAbout: TECH,
+  address: { '@type': 'PostalAddress', addressLocality: 'Mumbai', addressRegion: 'Maharashtra', addressCountry: 'IN' } };
 const area = [{ '@type': 'City', name: 'Mumbai' }, { '@type': 'Country', name: 'India' }];
-// Remote-editing pages serve clients anywhere.
+// Remote pages serve clients anywhere.
 const worldArea = [{ '@type': 'Place', name: 'Worldwide' }, ...['India', 'United States', 'United Kingdom', 'Canada', 'Australia', 'United Arab Emirates', 'Germany', 'Singapore'].map((name) => ({ '@type': 'Country', name }))];
 
-function servicePage(p) {
-  const path = `/services/${p.slug}`;
+function servicePage(p, side = 'film') {
+  const code = side === 'coding';
+  const base = SIDES[side].base;
+  const path = `${base}/${p.slug}`;
   const wa = `https://wa.me/${WA}?text=${encodeURIComponent(p.wa)}`;
   const mail = `mailto:${EMAIL}?subject=${encodeURIComponent(p.service + ' enquiry')}`;
   const cards = p.sites
@@ -580,7 +787,7 @@ function servicePage(p) {
 <h2>What I do</h2>
 <ul class="offers">${p.offers.map((o) => `<li>${esc(o)}</li>`).join('')}</ul>
 <h2>${p.sites ? 'Websites I’ve built' : 'Selected work'}</h2>
-<div class="grid">${cards}</div>
+<div class="grid">${cards}</div>${code ? `<p class="more"><a href="/coding/work">See every project →</a></p>` : ''}
 <h2>How it works</h2>
 <ol class="steps">${p.process.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
 <h2>Questions</h2>
@@ -588,19 +795,19 @@ ${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></
 <h2>Start a project</h2>
 <p class="lead">${p.sites ? 'Tell me what the site is for, the pages you need and your deadline, and I’ll come back with a quote.' : 'Send the date, place and what you need, and I’ll come back with a quote.'}</p>
 <div class="cta"><a class="btn p" href="${wa}">WhatsApp ${PHONE}</a><a class="btn" href="${mail}">${EMAIL}</a></div>`;
+  const areaServed = p.areaServed || (p.area === 'world' ? worldArea : area);
+  const crumbs = code
+    ? [['Home', '/'], ['Web design & development', '/coding'], ['Services', '/coding/services'], [p.service, path]]
+    : [['Home', '/'], ['Services', '/services'], [p.service, path]];
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'Service', '@id': `${SITE}${path}#service`, name: p.service, serviceType: p.serviceType || p.service, description: p.desc, provider: person, areaServed: p.area === 'world' ? worldArea : area, url: `${SITE}${path}`, ...(p.area === 'world' ? { availableChannel: { '@type': 'ServiceChannel', name: 'Remote / online delivery', serviceUrl: `${SITE}${path}` } } : {}) },
+      { '@type': 'Service', '@id': `${SITE}${path}#service`, name: p.service, serviceType: p.serviceType || p.service, description: p.desc, provider: code ? codingOrg : person, areaServed, url: `${SITE}${path}`, ...(p.area === 'world' ? { availableChannel: { '@type': 'ServiceChannel', name: 'Remote / online delivery', serviceUrl: `${SITE}${path}` } } : {}) },
       { '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
-      { '@type': 'BreadcrumbList', itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
-        { '@type': 'ListItem', position: 2, name: 'Services', item: `${SITE}/services` },
-        { '@type': 'ListItem', position: 3, name: p.service, item: `${SITE}${path}` },
-      ] },
+      { '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${u}` })) },
     ],
   };
-  return { path, html: shell({ title: p.title, desc: p.desc, path, body, ld, wa: p.wa }) };
+  return { path, html: shell({ title: p.title, desc: p.desc, path, body, ld, wa: code ? WEB_WA : p.wa, side }) };
 }
 
 function hubPage() {
@@ -609,7 +816,7 @@ function hubPage() {
   const desc = 'Hire Raghav Raj Sobti (BluePolaroid), Mumbai: freelance video editing, music video direction, concert and festival filming, AI films, brand reels and camera crew across India.';
   const body = `
 <p class="kicker">Services</p>
-<h1>Film, edit, AI video and websites — one person, start to finish</h1>
+<h1>Film, edit and AI video — one person, start to finish</h1>
 <p class="lead">I’m Raghav Raj Sobti, a Mumbai-based cinematographer, director and editor (NYFA-trained) working under BluePolaroid. Pick what you need:</p>
 <ul class="svc">${PAGES.map((p) => `<li><a href="/services/${p.slug}"><b>${esc(p.service)}</b><span>${esc(p.desc)}</span></a></li>`).join('')}</ul>
 <div class="cta"><a class="btn p" href="https://wa.me/${WA}?text=${encodeURIComponent('Hi Raghav, I have a project: ')}">WhatsApp for a quote</a><a class="btn" href="mailto:${EMAIL}?subject=${encodeURIComponent('Project enquiry')}">Email your brief</a></div>`;
@@ -618,35 +825,53 @@ function hubPage() {
     '@graph': [
       { '@type': 'ProfessionalService', '@id': `${SITE}/services#business`, name: 'BluePolaroid — Raghav Raj Sobti', url: `${SITE}/services`, image: `${SITE}/gallery/about.jpg`, email: EMAIL, telephone: PHONE.replace(/\s/g, ''), founder: person,
         address: { '@type': 'PostalAddress', addressLocality: 'Mumbai', addressRegion: 'Maharashtra', addressCountry: 'IN' }, areaServed: area,
-        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Video, editing and web design services', itemListElement: PAGES.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: p.service, url: `${SITE}/services/${p.slug}` } })) } },
+        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Video, editing and AI film services', itemListElement: PAGES.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: p.service, url: `${SITE}/services/${p.slug}` } })) } },
     ],
   };
   return { path, html: shell({ title, desc, path, body, ld }) };
 }
 
+function codingHubPage() {
+  const path = '/coding/services';
+  const title = 'Website Design & Development Services — Raghav Raj Sobti | BluePolaroid';
+  const desc = 'Hire Raghav Raj Sobti (BluePolaroid), a Mumbai-based website designer and full-stack developer: custom websites, Next.js/React builds, web apps, landing pages and SEO — remote for businesses across India and worldwide.';
+  const services = WEB_PAGES.filter((p) => !p.city);
+  const cities = CODING_PAGES.filter((p) => p.city);
+  const row = (p) => `<li><a href="/coding/services/${p.slug}"><b>${esc(p.service)}</b><span>${esc(p.desc)}</span></a></li>`;
+  const body = `
+<p class="kicker">Web design &amp; development</p>
+<h1>Websites and web apps, designed and coded by one person</h1>
+<p class="lead">Raghav Raj Sobti (BluePolaroid) is a Mumbai-based website designer and full-stack developer who builds fast, SEO-ready websites and web apps in Next.js, React and TypeScript — remotely, for businesses across India and abroad. <a href="/coding/work">See the projects</a>.</p>
+<h2>Services</h2>
+<ul class="svc">${services.map(row).join('')}</ul>
+<h2>By city</h2>
+<p class="note">Based in Mumbai; every other city is served remotely by video call, WhatsApp and live preview links.</p>
+<ul class="cities">${cities.map((p) => `<li><a href="/coding/services/${p.slug}">Website designer in ${esc(p.city)}</a></li>`).join('')}</ul>
+<div class="cta"><a class="btn p" href="https://wa.me/${WA}?text=${encodeURIComponent(WEB_WA)}">WhatsApp for a quote</a><a class="btn" href="mailto:${EMAIL}?subject=${encodeURIComponent('Website enquiry')}">Email your brief</a></div>`;
+  const ld = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { ...codingOrg, areaServed: worldArea,
+        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Web design and development services', itemListElement: CODING_PAGES.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: p.service, url: `${SITE}/coding/services/${p.slug}` } })) } },
+      { '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Web design & development', '/coding'], ['Services', path]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${u}` })) },
+    ],
+  };
+  return { path, html: shell({ title, desc, path, body, ld, wa: WEB_WA, side: 'coding' }) };
+}
+
 if (!existsSync(OUT)) throw new Error('dist/ missing — run vite build first');
-const pages = [hubPage(), ...PAGES.map(servicePage)];
+const pages = [hubPage(), ...PAGES.map((p) => servicePage(p)), codingHubPage(), ...CODING_PAGES.map((p) => servicePage(p, 'coding'))];
 for (const { path, html } of pages) {
   const dir = join(OUT, path);
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, 'index.html'), html);
 }
+console.log(`service pages: ${pages.length} written (${PAGES.length} film, ${CODING_PAGES.length} coding + 2 hubs)`);
 
-// Add the pages to the sitemap copied into dist/.
-const smPath = join(OUT, 'sitemap.xml');
-let sm = readFileSync(smPath, 'utf8');
-const today = new Date().toISOString().slice(0, 10);
-const entries = pages
-  .filter(({ path }) => !sm.includes(`${SITE}${path}<`))
-  .map(({ path }) => `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${path === '/services' ? '0.9' : '0.8'}</priority>\n  </url>`)
-  .join('\n');
-if (entries) sm = sm.replace('</urlset>', `${entries}\n</urlset>`);
-writeFileSync(smPath, sm);
-console.log(`service pages: ${pages.length} written`);
 // ---------------------------------------------------------------------------
-// Crawlable fallbacks for the React routes "/" and "/work": the real content is
-// placed inside #root so search engines see text and links even before JS runs.
-// React replaces it on load, so visitors never see this markup.
+// Crawlable fallbacks for the React routes "/", "/work", "/coding" and "/coding/work":
+// the real content is placed inside #root so search engines see text and links even
+// before JS runs. React replaces it on load (createRoot), so visitors never see it.
 const projSrc = readFileSync(join(process.cwd(), 'src/data/projects.ts'), 'utf8');
 const works = [...projSrc.matchAll(/title: "([^"]+)",\s*role: "([^"]+)",\s*year: "(\d+)",\s*description: "([^"]*)",\s*image: "([^"]+)",\s*category: "([^"]+)",\s*videoUrl: "([^"]+)"/g)].map(
   ([, title, role, year, description, image, category, videoUrl]) => {
@@ -667,6 +892,10 @@ const workList = (list) =>
   `<ul>${list.map((w) => `<li><a href="${esc(w.url)}">${esc(w.title)}</a> — ${esc(w.role)}, ${w.year}. ${esc(w.description)}</li>`).join('')}</ul>`;
 const svcList = `<ul>${PAGES.map((p) => `<li><a href="/services/${p.slug}">${esc(p.service)}</a>: ${esc(p.desc)}</li>`).join('')}</ul>`;
 const fallback = (inner) => `<div id="root"><div class="seo-fallback">${inner}</div></div>`;
+const writeRoute = (path, html) => {
+  mkdirSync(join(OUT, path), { recursive: true });
+  writeFileSync(join(OUT, path, 'index.html'), html);
+};
 
 const homeInner = `<h1>Raghav Raj Sobti — music films, festivals and AI films</h1>
 <p>Cinematographer, director and video editor in Mumbai, working across India under BluePolaroid. Creative director of NH7 Weekender films (2026), director of Ek Kamra and The Last Page, maker of the AI film GauGanga, NYFA-trained, with about 15.8M views across films and artist interviews.</p>
@@ -691,10 +920,84 @@ const workLd = {
     })),
   },
 };
-const workHtml = setHead(tpl, { title: workTitle, desc: workDesc, path: '/work' })
+writeRoute('work', setHead(tpl, { title: workTitle, desc: workDesc, path: '/work' })
   .replace('</head>', `<script type="application/ld+json">${JSON.stringify(workLd)}</script>\n</head>`)
-  .replace('<div id="root"></div>', fallback(`<h1>Work — Raghav Raj Sobti</h1><p>${esc(workDesc)}</p>${workList(works)}`));
-mkdirSync(join(OUT, 'work'), { recursive: true });
-writeFileSync(join(OUT, 'work', 'index.html'), workHtml);
+  .replace('<div id="root"></div>', fallback(`<h1>Work — Raghav Raj Sobti</h1><p>${esc(workDesc)}</p>${workList(works)}`)));
 console.log(`seo fallbacks: home + work (${works.length} works)`);
 
+// --- Coding fallbacks. Projects come from src/data/codingProjects.ts, compiled with esbuild
+// (a Vite dependency) and imported, so new projects appear here without touching this script.
+async function loadCodingProjects() {
+  try {
+    const { build } = await import('esbuild');
+    const res = await build({
+      entryPoints: [join(process.cwd(), 'src/data/codingProjects.ts')],
+      bundle: true, write: false, format: 'esm', platform: 'node', logLevel: 'silent',
+      alias: { '@': join(process.cwd(), 'src') },
+      loader: Object.fromEntries(['.png', '.jpg', '.jpeg', '.webp', '.gif', '.svg', '.css', '.mp4'].map((e) => [e, 'empty'])),
+    });
+    const mod = await import(`data:text/javascript;base64,${Buffer.from(res.outputFiles[0].text).toString('base64')}`);
+    const list = mod.allCodingProjects ?? mod.codingProjects ?? mod.default ?? Object.values(mod).find((v) => Array.isArray(v) && v[0]?.title);
+    if (!Array.isArray(list)) throw new Error('no project array exported');
+    return list.filter((p) => p && p.title);
+  } catch (e) {
+    console.warn(`coding fallbacks: could not load codingProjects.ts (${e.message}) — writing pages without the project list`);
+    return [];
+  }
+}
+const isUrl = (u) => typeof u === 'string' && /^https?:\/\//.test(u);
+const projects = (await loadCodingProjects()).map((p) => ({
+  title: p.title,
+  description: p.description || p.impact || '',
+  stack: Array.isArray(p.tech) ? p.tech : Array.isArray(p.stack) ? p.stack : [],
+  kind: p.kind || '',
+  live: [p.live, p.website, p.url].find(isUrl) || '',
+  repo: [p.github, p.repo].find(isUrl) || '',
+  image: p.frame || p.image || '',
+}));
+const projList = `<ul>${projects.map((p) => `<li><b>${p.live ? `<a href="${esc(p.live)}">${esc(p.title)}</a>` : esc(p.title)}</b>${p.kind ? ` (${esc(p.kind)})` : ''} — ${esc(p.description)}${p.stack.length ? ` <i>Stack: ${esc(p.stack.join(', '))}.</i>` : ''}${p.live ? ` Live: <a href="${esc(p.live)}">${esc(p.live.replace(/^https?:\/\/(www\.)?/, ''))}</a>.` : ''}${p.repo ? ` Code: <a href="${esc(p.repo)}">GitHub</a>.` : ''}</li>`).join('')}</ul>`;
+const codingSvcList = `<ul>${CODING_PAGES.map((p) => `<li><a href="/coding/services/${p.slug}">${esc(p.service)}</a></li>`).join('')}</ul>`;
+// Swap the home page's film-side JSON-LD for coding-side JSON-LD.
+const withLd = (html, ld) => html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(ld)}</script>`);
+const projectLd = (p, i) => ({ '@type': 'ListItem', position: i + 1, item: {
+  '@type': 'CreativeWork', name: p.title, description: p.description, creator: { '@id': `${SITE}/#person` },
+  ...(p.stack.length ? { keywords: p.stack.join(', ') } : {}), ...(p.kind ? { genre: p.kind } : {}),
+  ...(p.live ? { url: p.live } : {}), ...(p.repo ? { sameAs: p.repo } : {}), ...(p.image ? { image: `${SITE}${p.image}` } : {}) } });
+
+const cwTitle = 'Projects | Raghav Raj Sobti — Websites, Web Apps & Dev Work | BluePolaroid';
+const cwDesc = `${projects.length} websites, web apps and tools designed and built by Raghav Raj Sobti (BluePolaroid), a Mumbai-based website designer and full-stack developer — with stack and live links.`;
+writeRoute('coding/work', withLd(setHead(tpl, { title: cwTitle, desc: cwDesc, path: '/coding/work' }), {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'CollectionPage', '@id': `${SITE}/coding/work#page`, name: cwTitle, url: `${SITE}/coding/work`, description: cwDesc, about: coder,
+      mainEntity: { '@type': 'ItemList', numberOfItems: projects.length, itemListElement: projects.map(projectLd) } },
+    { '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Web design & development', '/coding'], ['Projects', '/coding/work']].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${u}` })) },
+  ],
+}).replace('<div id="root"></div>', fallback(`<h1>Projects — websites and web apps by Raghav Raj Sobti</h1>
+<p>${esc(cwDesc)} Need one? <a href="/coding/services">Web design &amp; development services</a> · <a href="https://wa.me/${WA}?text=${encodeURIComponent(WEB_WA)}">WhatsApp ${PHONE}</a> · <a href="mailto:${EMAIL}">${EMAIL}</a></p>
+${projList}`)));
+
+const cTitle = 'Dev Portfolio | Raghav Raj Sobti — Website Designer & Full-stack Developer | BluePolaroid';
+const cDesc = 'Raghav Raj Sobti (BluePolaroid) designs and builds websites, web apps and dashboards in Next.js, React, TypeScript and Node.js — for businesses across India and abroad.';
+writeRoute('coding', withLd(setHead(tpl, { title: cTitle, desc: cDesc, path: '/coding' }), {
+  '@context': 'https://schema.org',
+  '@graph': [{ '@type': 'ProfilePage', '@id': `${SITE}/coding#webpage`, url: `${SITE}/coding`, name: cTitle, description: cDesc, mainEntity: coder }, codingOrg],
+}).replace('<div id="root"></div>', fallback(`<h1>Raghav Raj Sobti — website designer &amp; full-stack developer</h1>
+<p>${esc(cDesc)}</p>
+<h2>Services</h2>${codingSvcList}
+<h2>Projects</h2>${projList}
+<p><a href="/coding/work">All projects</a> · <a href="https://github.com/RaghavSobti37">GitHub</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="https://wa.me/${WA}?text=${encodeURIComponent(WEB_WA)}">WhatsApp ${PHONE}</a></p>`)));
+console.log(`seo fallbacks: coding + coding/work (${projects.length} projects)`);
+
+// ---------------------------------------------------------------------------
+// Sitemap: add every generated page and React route not already listed.
+const smPath = join(OUT, 'sitemap.xml');
+let sm = readFileSync(smPath, 'utf8');
+const today = new Date().toISOString().slice(0, 10);
+const smPaths = [...pages.map((p) => p.path), '/coding', '/coding/work'];
+const entries = smPaths
+  .filter((path) => !sm.includes(`<loc>${SITE}${path}</loc>`))
+  .map((path) => `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${['/services', '/coding/services', '/coding/work'].includes(path) ? '0.9' : '0.8'}</priority>\n  </url>`)
+  .join('\n');
+if (entries) sm = sm.replace('</urlset>', `${entries}\n</urlset>`);
+writeFileSync(smPath, sm);

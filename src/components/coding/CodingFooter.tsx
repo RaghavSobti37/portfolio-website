@@ -28,7 +28,7 @@ export const CodingFooter = () => (
           Hire me for a website
         </a>
         <a
-          href="/services"
+          href="/coding/services"
           className={`inline-flex items-center h-12 px-6 border border-border text-foreground font-display font-medium hover:border-foreground/60 active:translate-y-px transition-colors ${focusRing}`}
         >
           Website design &amp; development services

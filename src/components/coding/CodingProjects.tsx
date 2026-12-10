@@ -1,6 +1,8 @@
 import { codingProjects, type CodingProject } from '@/data/codingProjects';
 import { CommitSparkline } from '@/components/coding/CommitSparkline';
+import { Link } from 'react-router-dom';
 import { focusRing } from '@/components/coding/CodingHero';
+import { allCodingProjects } from '@/data/codingProjects';
 
 const FEATURED = ['coreknot', 'shrim', 'balaji'];
 const REST = ['tsc', 'ekors', 'destiny', 'kalla', 'auto-mailer', 'resume-gen', 'photo-cleaner', 'woteat'];
@@ -39,14 +41,27 @@ const Stack = ({ p }: { p: CodingProject }) => (
   <p className="font-mono-meta normal-case tracking-normal text-[13px] text-muted-foreground">{p.tech.join(', ')}</p>
 );
 
+const SeeAll = () => (
+  <Link
+    to="/coding/work"
+    className={`group inline-flex items-center gap-2 min-h-11 px-5 border border-accent text-accent font-display font-medium hover:bg-accent hover:text-accent-foreground transition-colors ${focusRing}`}
+  >
+    See all {allCodingProjects.length} projects
+    <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">→</span>
+  </Link>
+);
+
 export const CodingProjects = () => (
   <section id="projects" className="py-20 md:py-28 border-t border-border scroll-mt-16">
     <div className="max-w-6xl mx-auto px-6">
       <div className="mb-12 md:mb-16 grid gap-4 md:grid-cols-2 md:items-end">
         <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight">Selected builds</h2>
-        <p className="font-body text-muted-foreground max-w-md md:justify-self-end">
-          Screens are from the live products. Each links to the site and, where public, the code.
-        </p>
+        <div className="md:justify-self-end max-w-md space-y-4">
+          <p className="font-body text-muted-foreground">
+            Screens are from the live products. Each links to the site and, where public, the code.
+          </p>
+          <SeeAll />
+        </div>
       </div>
 
       <div className="space-y-16 md:space-y-24">
@@ -104,6 +119,9 @@ export const CodingProjects = () => (
           </li>
         ))}
       </ul>
+      <div className="mt-10">
+        <SeeAll />
+      </div>
     </div>
   </section>
 );

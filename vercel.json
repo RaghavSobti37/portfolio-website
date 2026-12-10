@@ -7,6 +7,48 @@
       "includeFiles": "public/resumes/**"
     }
   },
+  "redirects": [
+    {
+      "source": "/services/best-website-designer-developer-india",
+      "destination": "/coding/services/best-website-designer-developer-india",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/website-designer-mumbai",
+      "destination": "/coding/services/website-designer-mumbai",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/freelance-web-developer",
+      "destination": "/coding/services/freelance-web-developer",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/nextjs-react-developer",
+      "destination": "/coding/services/nextjs-react-developer",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/business-website-design",
+      "destination": "/coding/services/business-website-design",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/web-app-development",
+      "destination": "/coding/services/web-app-development",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/landing-page-design",
+      "destination": "/coding/services/landing-page-design",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/website-redesign-seo",
+      "destination": "/coding/services/website-redesign-seo",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/(.*)",
@@ -25,7 +67,23 @@
       "destination": "/services/:slug/index.html"
     },
     {
-      "source": "/((?!api/|services|work$|loops/|assets/|resumes/|sitemap\\.xml|robots\\.txt|llms\\.txt|manifest\\.json|favicon\\.jpg|project-frames/|gallery/|thumbnails/|hero/|reels/|signature/).*)",
+      "source": "/coding",
+      "destination": "/coding/index.html"
+    },
+    {
+      "source": "/coding/work",
+      "destination": "/coding/work/index.html"
+    },
+    {
+      "source": "/coding/services",
+      "destination": "/coding/services/index.html"
+    },
+    {
+      "source": "/coding/services/:slug",
+      "destination": "/coding/services/:slug/index.html"
+    },
+    {
+      "source": "/((?!api/|services|work$|coding$|coding/work$|coding/services|loops/|assets/|resumes/|sitemap\\.xml|robots\\.txt|llms\\.txt|manifest\\.json|favicon\\.jpg|project-frames/|gallery/|thumbnails/|hero/|reels/|signature/).*)",
       "destination": "/index.html"
     }
   ],
