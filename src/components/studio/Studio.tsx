@@ -2,9 +2,10 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import '@fontsource-variable/archivo/wdth.css';
 import '@/styles/studio.css';
+import { waLink } from '@/lib/whatsapp';
 
 export const EMAIL = 'raghavsobti37@gmail.com';
-export const WHATSAPP = 'https://wa.me/918591499393?text=' + encodeURIComponent('Hi Raghav, I have a project: ');
+export const WHATSAPP = waLink();
 
 /** Sticky header: name on the left, four places on the right (a full-screen menu on phones). */
 export function StudioHeader() {

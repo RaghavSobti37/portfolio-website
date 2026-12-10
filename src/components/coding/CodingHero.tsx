@@ -1,4 +1,6 @@
 import { codingProjects } from '@/data/codingProjects';
+import { waLink, WA_WEBSITE_TEXT } from '@/lib/whatsapp';
+import { WhatsAppGlyph } from '@/components/WhatsAppButton';
 
 export const focusRing =
   'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary';
@@ -23,6 +25,15 @@ export const CodingHero = () => (
             Full-stack developer. Ops dashboards, client websites and automation, shipped to real users.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
+            <a
+              href={waLink(WA_WEBSITE_TEXT)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`inline-flex items-center gap-2 h-12 px-6 bg-[#25D366] text-white font-display font-medium hover:bg-[#1ebe5b] active:translate-y-px transition-colors ${focusRing}`}
+            >
+              <WhatsAppGlyph className="w-5 h-5" />
+              Hire me for a website
+            </a>
             <a
               href="#projects"
               className={`inline-flex items-center h-12 px-6 bg-accent text-accent-foreground font-display font-medium hover:bg-accent/90 active:translate-y-px transition-colors ${focusRing}`}

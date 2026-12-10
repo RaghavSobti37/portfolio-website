@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { focusRing } from '@/components/coding/CodingHero';
+import { waLink, WA_WEBSITE_TEXT } from '@/lib/whatsapp';
 
 const navLinks = [
   { name: 'Builds', href: '#projects' },
@@ -27,6 +28,7 @@ export const CodingNavigation = () => {
             <a key={l.name} href={l.href} className={linkClass}>{l.name}</a>
           ))}
           <Link to="/" className={linkClass}>Film portfolio</Link>
+          <a href={waLink(WA_WEBSITE_TEXT)} target="_blank" rel="noopener noreferrer" className={linkClass}>WhatsApp</a>
           <a
             href="mailto:raghavsobti37@gmail.com"
             className={`inline-flex items-center h-9 px-4 bg-accent text-accent-foreground font-display text-sm font-medium hover:bg-accent/90 active:translate-y-px transition-colors ${focusRing}`}
@@ -54,6 +56,7 @@ export const CodingNavigation = () => {
             ))}
             <Link to="/" className="font-body text-base text-foreground">Film portfolio</Link>
             <a href="mailto:raghavsobti37@gmail.com" className="font-body text-base text-accent">Email me</a>
+            <a href={waLink(WA_WEBSITE_TEXT)} target="_blank" rel="noopener noreferrer" className="font-body text-base text-foreground">WhatsApp me</a>
           </div>
         </div>
       )}

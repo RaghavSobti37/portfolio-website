@@ -11,6 +11,7 @@ import NotFound from "./pages/NotFound";
 import { NowPlayingDisc } from "@/components/NowPlayingDisc";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { ClarityRouteTracker } from "@/components/ClarityRouteTracker";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const queryClient = new QueryClient();
 
@@ -27,6 +28,7 @@ const App = () => (
         <ScrollToTop />
         <ClarityRouteTracker />
         <Disc />
+        <WhatsAppButton />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/coding" element={<Coding />} />
