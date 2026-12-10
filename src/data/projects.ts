@@ -227,7 +227,7 @@ const projectsData: Project[] = [
     description: "A song that describes deep love. In this state of passionate love, you see your lover as perfect.",
     image: "/thumbnails/professional-cinematographer-music-video-rooh.jpg",
     category: "Music Video",
-    videoUrl: "https://www.youtube.com/embed/EWIay_vyFMk",
+    videoUrl: "https://www.youtube.com/embed/7mPGwqdqtvU",
     platform: "youtube",
     featured: true
   },
