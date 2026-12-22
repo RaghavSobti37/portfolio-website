@@ -355,9 +355,9 @@ const WEB_PAGES = [
   },
   {
     slug: 'freelance-web-developer',
-    title: 'Freelance Web Developer in India for US, UK, EU, Australia & UAE Clients | BluePolaroid',
-    desc: 'Hire a remote freelance web developer from India: Raghav Raj Sobti (BluePolaroid) builds websites and web apps in Next.js, React, TypeScript and Node for clients in the US, UK, Europe, Australia and the UAE.',
-    h1: 'Freelance web developer in India, working with clients worldwide',
+    title: 'Remote Freelance Web Developer for Hire | Raghav Raj Sobti',
+    desc: 'Hire a remote freelance web developer. Raghav Raj Sobti builds websites and web apps in Next.js, React and Node.js for clients in the US, UK, Europe, Australia and the UAE.',
+    h1: 'Remote freelance web developer for clients worldwide',
     kicker: 'Remote web development, worldwide',
     intro: 'Raghav Raj Sobti (BluePolaroid) is a freelance full-stack web developer in Mumbai, India, who builds websites and web apps remotely for clients in the US, UK, Europe, Australia, the UAE and beyond. I work in Next.js, React, TypeScript, Tailwind CSS and Node.js, deploy on Vercel, and keep you updated on a live preview link — with the time difference often meaning changes are ready when you wake up.',
     service: 'Remote freelance web development',
@@ -484,6 +484,73 @@ const WEB_PAGES = [
       ['Can you fix SEO on a React single-page app?', 'Yes. Raghav Raj Sobti (BluePolaroid) adds pre-rendered or static pages, crawlable fallbacks and per-page metadata so search engines see real content without waiting for JavaScript.'],
     ],
     wa: 'Hi Raghav, I want to redesign / improve SEO for my website: ',
+  },
+  // --- Remote pages for the businesses Raghav pitches to. No client in these trades is implied. ---
+  {
+    slug: 'small-business-website-design',
+    title: 'Small Business Website Design, Done Remotely | Raghav Raj Sobti',
+    desc: 'Small business website design by a remote web developer. One person designs, builds and launches your site, with a fixed quote and a live preview link to review.',
+    h1: 'Small business websites, designed and built remotely',
+    kicker: 'Small business web design',
+    intro: 'Raghav Raj Sobti (BluePolaroid) designs and builds websites for small businesses anywhere in the world. Whether you have no site yet, a page on a free builder or a site that has gone out of date, you get a fast website on your own domain that shows what you offer, what it costs and how to get in touch.',
+    service: 'Small business website design',
+    serviceType: 'Web design and web development',
+    area: 'world',
+    offers: ['A first website for a business that only has a social media page', 'Moves from Wix, Yola or another free builder to your own domain', 'Clear pages for services, prices, opening hours and location', 'Enquiry, booking-request or quote forms that go to your inbox', 'Page titles, descriptions, sitemap and structured data for search', 'Updates and maintenance after launch, if you want them'],
+    sites: ['kalla', 'shrim', 'destiny', 'balaji'],
+    process: ['Send your business name, any current site and what visitors should do', 'I reply with a page plan and a fixed quote', 'You review the site on a live preview link, then it launches on your domain'],
+    faq: [
+      ['Can you build my website without meeting in person?', 'Yes. Raghav Raj Sobti (BluePolaroid) works remotely. You share details by email or video call, review the site on a live preview link and approve it before launch.'],
+      ['How much does a small business website cost?', 'Raghav Raj Sobti (BluePolaroid) gives a fixed quote based on the number of pages, the features you need and how much text and photography is ready. Send your budget too, and the plan can be shaped around it.'],
+      ['How long does it take?', 'Raghav Raj Sobti (BluePolaroid) usually finishes a small business site in about one to three weeks once your text and photos are ready.'],
+      ['Can you move my site off a free website builder?', 'Yes. Raghav Raj Sobti (BluePolaroid) can rebuild it on your own domain, carry over the text and photos worth keeping, and redirect old addresses where the builder allows it.'],
+      ['Will I own the website?', 'Yes. The domain, hosting account and code are yours after launch.'],
+    ],
+    wa: 'Hi Raghav, I need a website for my small business: ',
+  },
+  {
+    slug: 'bed-and-breakfast-website-design',
+    title: 'B&B and Guest House Website Design | Remote Web Developer',
+    desc: 'Website design for B&Bs, guest houses and small hotels. Rooms, rates, photos, directions and direct booking enquiries, built remotely by one web developer.',
+    h1: 'Websites for B&Bs and guest houses',
+    kicker: 'B&B and guest house web design',
+    intro: 'Raghav Raj Sobti (BluePolaroid) designs and builds websites for bed and breakfasts, guest houses and small hotels, working remotely with owners in any country. The aim is simple: a guest on a phone should be able to see the rooms, check the rates and send you a booking enquiry without going through a listing site.',
+    service: 'B&B and guest house website design',
+    serviceType: 'Web design and web development',
+    area: 'world',
+    offers: ['A page for each room, with photos, beds, facilities and rates', 'Direct booking enquiries, or a link to the booking system you already use', 'Directions, parking, check-in times and what is nearby', 'Guest reviews and awards, shown with their dates', 'Structured data so search engines can read your address and contact details', 'Moves from Yola, Wix or an old site to your own domain'],
+    sites: ['kalla', 'tsc', 'destiny', 'shrim'],
+    process: ['Send your current site or listing, room details and photos', 'I plan the pages and give you a fixed quote', 'You review it on your phone through a preview link, then it goes live'],
+    faq: [
+      ['Can guests book directly on the website?', 'Yes. Raghav Raj Sobti (BluePolaroid) can add a booking-request form that comes to your email, or connect the page to the booking system you already use.'],
+      ['Do I still need to be on Booking.com or Airbnb?', 'That is up to you. Your own site works alongside them and gives guests who already know your name a way to contact you directly.'],
+      ['Can I change my rates myself?', 'Yes, if you ask for it in the plan. Raghav Raj Sobti (BluePolaroid) can set up simple editing for rates and text, or make the changes for you.'],
+      ['Have you built a B&B website before?', 'The live sites on this page are for other kinds of business. Raghav Raj Sobti (BluePolaroid) can show you a preview of your own site before anything goes live.'],
+      ['Can you use the photos I already have?', 'Yes. Clear, bright phone photos are usually enough to start with, and they can be replaced later.'],
+    ],
+    wa: 'Hi Raghav, I need a website for my B&B / guest house: ',
+  },
+  {
+    slug: 'musician-website-design',
+    title: 'Website Design for Musicians, Music Schools & Studios | Remote',
+    desc: 'Website design for musicians, music teachers, schools, studios and instrument makers. Built remotely by a web developer who works inside the music industry.',
+    h1: 'Websites for musicians, music schools and studios',
+    kicker: 'Music website design',
+    intro: 'Raghav Raj Sobti (BluePolaroid) builds websites for musicians, music teachers, schools, studios, labels and instrument makers, working remotely worldwide. He built the website for The Shakti Collective, an artist-development organisation with a music academy, and works with them as a technology consultant.',
+    service: 'Website design for musicians and music businesses',
+    serviceType: 'Web design and web development',
+    area: 'world',
+    offers: ['Artist sites with music, video, tour dates and booking contacts', 'Lesson, course and term-date pages for teachers and schools', 'Portfolio and enquiry pages for luthiers, tuners and repairers', 'Rates, equipment and booking requests for studios', 'Electronic press kits you can send as one link', 'Embedded Spotify, YouTube and Bandcamp players that do not slow the page'],
+    sites: ['tsc', 'kalla', 'coreknot', 'shrim'],
+    process: ['Send your links, photos and what you want people to do', 'I plan the pages and give you a fixed quote', 'You review it on a preview link, then it launches on your domain'],
+    faq: [
+      ['What should a musician website include?', 'Raghav Raj Sobti (BluePolaroid) usually starts with a short introduction, your best music or video, upcoming dates, a press section and one clear way to book or contact you.'],
+      ['Can you build a site for a music school or teacher?', 'Yes. Raghav Raj Sobti (BluePolaroid) can set out lessons, prices, teachers and term dates, with an enquiry form for trial lessons.'],
+      ['Can you make an electronic press kit?', 'Yes. Raghav Raj Sobti (BluePolaroid) can build one as a page on your site, so promoters get a single link that you can keep up to date.'],
+      ['Do I need a website if I have Instagram and Spotify?', 'A website gives you one address you control, where promoters, students and press can find everything and contact you directly.'],
+      ['Can I update tour dates myself?', 'Yes. Raghav Raj Sobti (BluePolaroid) can set up simple editing for dates and news.'],
+    ],
+    wa: 'Hi Raghav, I need a website for my music / studio / school: ',
   },
 ];
 
@@ -715,6 +782,7 @@ const SIDES = {
   },
 };
 const WEB_WA = 'Hi Raghav, I need a website for ';
+const CODING_OG = '/project-frames/tsc.jpg'; // a website, not a film still, when coding pages are shared
 
 const footerHtml = (side) => {
   const s = SIDES[side];
@@ -724,12 +792,12 @@ const footerHtml = (side) => {
 <p>Services: ${links}</p></footer>`;
 };
 
-function shell({ title, desc, path, body, ld, wa = 'Hi Raghav, I have a project: ', side = 'film' }) {
+function shell({ title, desc, path, body, ld, wa = 'Hi Raghav, I have a project: ', side = 'film', world = false }) {
   const url = `${SITE}${path}`;
   const code = side === 'coding';
   const fonts = code ? 'family=Archivo:wght@400;500;600&family=JetBrains+Mono:wght@400;500' : 'family=Archivo:wght@400;500;600';
   return `<!doctype html>
-<html lang="en-IN">
+<html lang="${world ? 'en' : 'en-IN'}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -739,11 +807,10 @@ function shell({ title, desc, path, body, ld, wa = 'Hi Raghav, I have a project:
 <link rel="canonical" href="${url}">
 <link rel="icon" href="/favicon.jpg" type="image/jpeg">
 <meta name="theme-color" content="#0B0B0D">
-<meta name="geo.region" content="IN-MH"><meta name="geo.placename" content="Mumbai">
-<meta property="og:type" content="website"><meta property="og:site_name" content="BluePolaroid">
-<meta property="og:locale" content="en_IN">
+${world ? '' : '<meta name="geo.region" content="IN-MH"><meta name="geo.placename" content="Mumbai">\n'}<meta property="og:type" content="website"><meta property="og:site_name" content="BluePolaroid">
+<meta property="og:locale" content="${world ? 'en_US' : 'en_IN'}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/gallery/about.jpg">
+<meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}${code ? CODING_OG : '/gallery/about.jpg'}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?${fonts}&display=swap" rel="stylesheet">
@@ -807,7 +874,7 @@ ${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></
       { '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${u}` })) },
     ],
   };
-  return { path, html: shell({ title: p.title, desc: p.desc, path, body, ld, wa: code ? WEB_WA : p.wa, side }) };
+  return { path, html: shell({ title: p.title, desc: p.desc, path, body, ld, wa: code ? WEB_WA : p.wa, side, world: code && p.area === 'world' }) };
 }
 
 function hubPage() {
@@ -833,8 +900,8 @@ function hubPage() {
 
 function codingHubPage() {
   const path = '/coding/services';
-  const title = 'Website Design & Development Services — Raghav Raj Sobti | BluePolaroid';
-  const desc = 'Hire Raghav Raj Sobti (BluePolaroid), a Mumbai-based website designer and full-stack developer: custom websites, Next.js/React builds, web apps, landing pages and SEO — remote for businesses across India and worldwide.';
+  const title = 'Web Design & Development Services, Worldwide | Raghav Raj Sobti';
+  const desc = 'Hire one remote developer to design and build your website: small business sites, Next.js and React builds, web apps, landing pages, redesigns and SEO.';
   const services = WEB_PAGES.filter((p) => !p.city);
   const cities = CODING_PAGES.filter((p) => p.city);
   const row = (p) => `<li><a href="/coding/services/${p.slug}"><b>${esc(p.service)}</b><span>${esc(p.desc)}</span></a></li>`;
@@ -856,7 +923,7 @@ function codingHubPage() {
       { '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Web design & development', '/coding'], ['Services', path]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${u}` })) },
     ],
   };
-  return { path, html: shell({ title, desc, path, body, ld, wa: WEB_WA, side: 'coding' }) };
+  return { path, html: shell({ title, desc, path, body, ld, wa: WEB_WA, side: 'coding', world: true }) };
 }
 
 if (!existsSync(OUT)) throw new Error('dist/ missing — run vite build first');
@@ -887,7 +954,21 @@ const setHead = (html, { title, desc, path }) =>
     .replace(/(<link rel="canonical" href=")[^"]*(")/, `$1${SITE}${path}$2`)
     .replace(/(<meta property="og:url" content=")[^"]*(")/, `$1${SITE}${path}$2`)
     .replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${esc(title)}$2`)
-    .replace(/(<meta\s+property="og:description"\s+content=")[^"]*(")/, `$1${esc(desc)}$2`);
+    .replace(/(<meta\s+property="og:description"\s+content=")[^"]*(")/, `$1${esc(desc)}$2`)
+    .replace(/(<meta name="twitter:title" content=")[^"]*(")/, `$1${esc(title)}$2`)
+    .replace(/(<meta\s+name="twitter:description"\s+content=")[^"]*(")/, `$1${esc(desc)}$2`);
+// Coding routes: no film keywords, film share image or Mumbai geo tags.
+const codingHead = (html, head) =>
+  setHead(html, head)
+    .replace(/<meta\s+name="keywords"[\s\S]*?\/>\s*/, '')
+    .replace(/<meta name="geo\.[^>]*>\s*/g, '')
+    .replace(/<meta property="profile:[^>]*>\s*/g, '')
+    .replace(/<meta property="og:image:(width|height)"[^>]*>\s*/g, '')
+    .replace(/(<meta property="og:type" content=")[^"]*(")/, '$1website$2')
+    .replace(/(<meta property="og:locale" content=")[^"]*(")/, '$1en_US$2')
+    .replace(/(<meta name="author" content=")[^"]*(")/, '$1Raghav Raj Sobti$2')
+    .replace(/(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*(")/g, `$1${SITE}${CODING_OG}$2`)
+    .replace(/(<meta (?:property="og:image:alt"|name="twitter:image:alt") content=")[^"]*(")/g, '$1Website built by Raghav Raj Sobti$2');
 const workList = (list) =>
   `<ul>${list.map((w) => `<li><a href="${esc(w.url)}">${esc(w.title)}</a> — ${esc(w.role)}, ${w.year}. ${esc(w.description)}</li>`).join('')}</ul>`;
 const svcList = `<ul>${PAGES.map((p) => `<li><a href="/services/${p.slug}">${esc(p.service)}</a>: ${esc(p.desc)}</li>`).join('')}</ul>`;
@@ -964,9 +1045,9 @@ const projectLd = (p, i) => ({ '@type': 'ListItem', position: i + 1, item: {
   ...(p.stack.length ? { keywords: p.stack.join(', ') } : {}), ...(p.kind ? { genre: p.kind } : {}),
   ...(p.live ? { url: p.live } : {}), ...(p.repo ? { sameAs: p.repo } : {}), ...(p.image ? { image: `${SITE}${p.image}` } : {}) } });
 
-const cwTitle = 'Projects | Raghav Raj Sobti — Websites, Web Apps & Dev Work | BluePolaroid';
-const cwDesc = `${projects.length} websites, web apps and tools designed and built by Raghav Raj Sobti (BluePolaroid), a Mumbai-based website designer and full-stack developer — with stack and live links.`;
-writeRoute('coding/work', withLd(setHead(tpl, { title: cwTitle, desc: cwDesc, path: '/coding/work' }), {
+const cwTitle = 'Website & Web App Portfolio | Raghav Raj Sobti, Web Developer';
+const cwDesc = `See ${projects.length} websites, web apps and tools designed and built by remote web developer Raghav Raj Sobti, with live links.`;
+writeRoute('coding/work', withLd(codingHead(tpl, { title: cwTitle, desc: cwDesc, path: '/coding/work' }), {
   '@context': 'https://schema.org',
   '@graph': [
     { '@type': 'CollectionPage', '@id': `${SITE}/coding/work#page`, name: cwTitle, url: `${SITE}/coding/work`, description: cwDesc, about: coder,
@@ -977,12 +1058,12 @@ writeRoute('coding/work', withLd(setHead(tpl, { title: cwTitle, desc: cwDesc, pa
 <p>${esc(cwDesc)} Need one? <a href="/coding/services">Web design &amp; development services</a> · <a href="https://wa.me/${WA}?text=${encodeURIComponent(WEB_WA)}">WhatsApp ${PHONE}</a> · <a href="mailto:${EMAIL}">${EMAIL}</a></p>
 ${projList}`)));
 
-const cTitle = 'Dev Portfolio | Raghav Raj Sobti — Website Designer & Full-stack Developer | BluePolaroid';
-const cDesc = 'Raghav Raj Sobti (BluePolaroid) designs and builds websites, web apps and dashboards in Next.js, React, TypeScript and Node.js — for businesses across India and abroad.';
-writeRoute('coding', withLd(setHead(tpl, { title: cTitle, desc: cDesc, path: '/coding' }), {
+const cTitle = 'Freelance Web Developer & Designer, Remote | Raghav Raj Sobti';
+const cDesc = 'Hire a remote web developer who designs and builds your whole website. Business sites, redesigns and web apps for clients worldwide. See live projects.';
+writeRoute('coding', withLd(codingHead(tpl, { title: cTitle, desc: cDesc, path: '/coding' }), {
   '@context': 'https://schema.org',
-  '@graph': [{ '@type': 'ProfilePage', '@id': `${SITE}/coding#webpage`, url: `${SITE}/coding`, name: cTitle, description: cDesc, mainEntity: coder }, codingOrg],
-}).replace('<div id="root"></div>', fallback(`<h1>Raghav Raj Sobti — website designer &amp; full-stack developer</h1>
+  '@graph': [{ '@type': 'ProfilePage', '@id': `${SITE}/coding#webpage`, url: `${SITE}/coding`, name: cTitle, description: cDesc, mainEntity: coder }, { ...codingOrg, areaServed: worldArea }],
+}).replace('<div id="root"></div>', fallback(`<h1>Websites for small businesses, designed and built remotely</h1>
 <p>${esc(cDesc)}</p>
 <h2>Services</h2>${codingSvcList}
 <h2>Projects</h2>${projList}
@@ -997,7 +1078,7 @@ const today = new Date().toISOString().slice(0, 10);
 const smPaths = [...pages.map((p) => p.path), '/coding', '/coding/work'];
 const entries = smPaths
   .filter((path) => !sm.includes(`<loc>${SITE}${path}</loc>`))
-  .map((path) => `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${['/services', '/coding/services', '/coding/work'].includes(path) ? '0.9' : '0.8'}</priority>\n  </url>`)
+  .map((path) => `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${['/services', '/coding', '/coding/services', '/coding/work'].includes(path) ? '0.9' : '0.8'}</priority>\n  </url>`)
   .join('\n');
 if (entries) sm = sm.replace('</urlset>', `${entries}\n</urlset>`);
 writeFileSync(smPath, sm);

@@ -34,6 +34,9 @@ Raghav Raj Sobti (BluePolaroid) also designs and builds websites and web apps â€
 - [All web design & development services](https://bluepolaroid.com/coding/services)
 
 ## Web design & development services
+- [Small business website design](https://bluepolaroid.com/coding/services/small-business-website-design): first websites and moves from free builders, built remotely
+- [B&B and guest house website design](https://bluepolaroid.com/coding/services/bed-and-breakfast-website-design): rooms, rates and direct booking enquiries
+- [Website design for musicians, music schools and studios](https://bluepolaroid.com/coding/services/musician-website-design): artist sites, lesson pages and press kits
 - [Looking for the best website designer & developer in India?](https://bluepolaroid.com/coding/services/best-website-designer-developer-india): custom websites in Next.js/React/TypeScript with SEO built in; live examples include The Shakti Collective, Shrim Exports, Destiny Global and Balaji Infra
 - [Freelance web developer for international clients](https://bluepolaroid.com/coding/services/freelance-web-developer): remote websites and web apps for clients in the US, UK, Europe, Australia and the UAE
 - [Next.js & React developer](https://bluepolaroid.com/coding/services/nextjs-react-developer): TypeScript + Tailwind CSS builds on Vercel, migrations from WordPress/Wix

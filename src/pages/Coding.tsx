@@ -1,5 +1,6 @@
 import { CodingNavigation } from '@/components/coding/CodingNavigation';
 import { CodingHero } from '@/components/coding/CodingHero';
+import { CodingServices } from '@/components/coding/CodingServices';
 import { CodingActivity } from '@/components/coding/CodingActivity';
 import { CodingProjects } from '@/components/coding/CodingProjects';
 import { CodingSkills } from '@/components/coding/CodingSkills';
@@ -21,17 +22,19 @@ const Coding = () => {
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
       <Seo
-        title="Dev Portfolio | Raghav Raj Sobti — CoreKnot, TSC & Builds | BluePolaroid"
-        description="Software and digital products by Raghav Raj Sobti — CoreKnot, The Shakti Collective website, Auto Mailer, and more creative-tech builds."
+        title="Freelance Web Developer & Designer, Remote | Raghav Raj Sobti"
+        description="Hire a remote web developer who designs and builds your whole website. Business sites, redesigns and web apps for clients worldwide. See live projects."
         path="/coding"
+        image="https://bluepolaroid.com/project-frames/tsc.jpg"
       />
       <CodingNavigation />
       <main id="top">
         <CodingHero />
-        <CodingActivity />
+        <CodingServices />
         <CodingProjects />
         <CodingSkills />
         <CodingExperience />
+        <CodingActivity />
         <CodingFooter />
       </main>
     </div>

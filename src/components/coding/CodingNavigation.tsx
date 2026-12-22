@@ -5,8 +5,8 @@ import { focusRing } from '@/components/coding/CodingHero';
 import { waLink, WA_WEBSITE_TEXT } from '@/lib/whatsapp';
 
 const navLinks = [
-  { name: 'Builds', href: '#projects' },
-  { name: 'Activity', href: '#activity' },
+  { name: 'Services', href: '#services' },
+  { name: 'Projects', href: '#projects' },
   { name: 'Stack', href: '#skills' },
   { name: 'Experience', href: '#experience' },
 ];

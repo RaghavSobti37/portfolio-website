@@ -33,6 +33,8 @@ const PROJECTS = [...allCodingProjects].sort(
 
 const SERVICE_LINKS = [
   { href: '/coding/services', label: 'Website design & development services' },
+  { href: '/coding/services/small-business-website-design', label: 'Small business website design' },
+  { href: '/coding/services/freelance-web-developer', label: 'Remote freelance web developer' },
   { href: '/coding/services/website-designer-mumbai', label: 'Website designer in Mumbai' },
   { href: '/coding/services/best-website-designer-developer-india', label: 'Website designer & developer in India' },
 ];
@@ -215,9 +217,10 @@ const CodingWork = () => {
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
       <Seo
-        title="Website Design & Development Work | Raghav Raj Sobti, Web Designer India"
-        description="Client websites, web apps and tools designed and built by Raghav Raj Sobti: The Shakti Collective, Shrim Exports, Destiny Global, Balaji Infra, CoreKnot and more. Live sites and source code."
+        title="Website & Web App Portfolio | Raghav Raj Sobti, Web Developer"
+        description="See websites, web apps and tools designed and built by remote web developer Raghav Raj Sobti, with live links."
         path="/coding/work"
+        image="https://bluepolaroid.com/project-frames/tsc.jpg"
       />
       <CodingNavigation />
       <main id="top">

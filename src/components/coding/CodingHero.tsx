@@ -19,10 +19,10 @@ export const CodingHero = () => (
       <div className="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-14 items-center">
         <div className="min-w-0">
           <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.05] [text-wrap:balance]">
-            I build the tools teams run on.
+            Websites for small businesses, designed and built remotely.
           </h1>
           <p className="mt-5 max-w-md font-body text-lg text-muted-foreground leading-relaxed">
-            Full-stack developer. Ops dashboards, client websites and automation, shipped to real users.
+            I’m Raghav, a freelance web developer. One person plans, designs and builds your site, and you review it on a live link before launch.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
@@ -38,7 +38,7 @@ export const CodingHero = () => (
               href="#projects"
               className={`inline-flex items-center h-12 px-6 bg-accent text-accent-foreground font-display font-medium hover:bg-accent/90 active:translate-y-px transition-colors ${focusRing}`}
             >
-              See the builds
+              See my websites
             </a>
             <a
               href="/resumes/raghav-creative-technologist-resume.pdf"

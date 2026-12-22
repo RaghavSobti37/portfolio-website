@@ -440,32 +440,6 @@ export const moreCodingProjects: CodingProject[] = [
     },
   },
   {
-    id: 'cold-email-outreach',
-    title: 'Cold Email Outreach',
-    repo: 'cold-email-outreach',
-    kind: 'product',
-    description:
-      'Daily, dedup-safe outreach system for finding jobs and freelance projects by email: link-rich HTML emails, a tracker that never emails anyone twice, bounce suppression and a local stats dashboard.',
-    tech: ['Python', 'Gmail', 'Scheduled tasks', 'CSV tracker'],
-    github: 'https://github.com/RaghavSobti37/cold-email-outreach',
-    language: 'Python',
-    highlights: [
-      'Never emails anyone twice: tracker, cool-down and sent-mail check',
-      'MX/DNS checks and a bounce sweep keep bounces near zero',
-      'Localhost dashboard: sends, replies and per-track performance',
-    ],
-    preview: {
-      bg: '#0d1117',
-      accent: '#f35f0e',
-      text: '#f2efe8',
-      muted: '#7d8590',
-      eyebrow: 'OUTREACH · 07:30 IST DAILY',
-      headline: 'Leads in,\nno repeats',
-      sub: 'Find · send · follow up',
-      layout: 'dashboard',
-    },
-  },
-  {
     id: 'cine-clock',
     title: 'Cine Clock',
     repo: 'cine_clock',
