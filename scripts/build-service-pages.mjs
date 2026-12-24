@@ -371,7 +371,10 @@ const CITY_PAGES = CITIES.map((c) => {
     wa: `Hi Raghav, I need a website for my ${city} business: `,
   };
 });
-const CODING_PAGES = [...WEB_PAGES, ...WORLDWIDE_PAGES, ...CITY_PAGES];
+// Payment answer for Indian clients; the international pages carry their own.
+const INDIA_PAY = ['How can I pay?', 'Raghav Raj Sobti (BluePolaroid) accepts bank transfer and UPI, usually as an advance followed by milestone payments.'];
+const CODING_PAGES = [...WEB_PAGES, ...WORLDWIDE_PAGES, ...CITY_PAGES].map((p) =>
+  p.city || ['best-website-designer-developer-india', 'business-website-design'].includes(p.slug) ? { ...p, faq: [...p.faq, INDIA_PAY] } : p);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 

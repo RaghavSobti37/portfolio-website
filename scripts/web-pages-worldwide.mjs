@@ -122,7 +122,7 @@ const ROLE_PAGES = [
     slug: 'small-business-website-designer',
     group: 'service',
     title: 'Small Business Website Designer: Fast, Simple, Yours to Own | BluePolaroid',
-    desc: 'Website design for small businesses: a clear site that loads fast, shows up for your name and services, and sends enquiries to WhatsApp or email. Designed and built by Raghav Raj Sobti (BluePolaroid), remotely.',
+    desc: 'Website design for owner-run businesses: a clear site that loads fast, shows up for your name and services, and sends enquiries to WhatsApp or email. Designed and built by Raghav Raj Sobti (BluePolaroid), remotely.',
     h1: 'Website designer for small businesses',
     kicker: 'Business websites',
     intro: 'Most businesses need five good pages, not fifty: what you do, proof that you do it well, where you work, what it costs or how to ask, and one obvious way to get in touch. I’m Raghav Raj Sobti, and I design and build that site for you, connect it to WhatsApp and email, and leave you owning all of it.',
