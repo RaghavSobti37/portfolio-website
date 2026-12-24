@@ -5,16 +5,22 @@ const REDIRECT_URI = 'https://bluepolaroid.com/callback';
  * POST { code: string }
  */
 export default async function handler(req, res) {
-  res.setHeader('Access-Control-Allow-Origin', '*');
-  if (req.method === 'OPTIONS') return res.status(200).end();
+  // One-time setup helper: it trades a code for tokens with the app's client secret and
+  // returns the refresh token. Keep it switched off unless SPOTIFY_AUTH_SETUP_ENABLED=1 is
+  // set while re-running setup (or use `npm run spotify:auth` locally instead).
+  if (process.env.SPOTIFY_AUTH_SETUP_ENABLED !== '1') {
+    return res.status(404).json({ error: 'Not found' });
+  }
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
 
   const clientId = process.env.SPOTIFY_CLIENT_ID;
   const clientSecret = process.env.SPOTIFY_CLIENT_SECRET;
-  const code =
-    typeof req.body === 'string'
-      ? JSON.parse(req.body).code
-      : req.body?.code;
+  let code;
+  try {
+    code = typeof req.body === 'string' ? JSON.parse(req.body).code : req.body?.code;
+  } catch {
+    return res.status(400).json({ error: 'Invalid JSON' });
+  }
 
   if (!clientId || !clientSecret) {
     return res.status(500).json({ error: 'Spotify client env not configured on server' });

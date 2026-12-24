@@ -136,6 +136,9 @@ async function commitsFallback(days = 28) {
 
   await Promise.all(
     REPOS.map(async (repo) => {
+      // With a token, private repos are readable too; never publish their commit messages.
+      const meta = await ghJson(`https://api.github.com/repos/${USER}/${repo}`);
+      if (!meta.ok || !meta.data || meta.data.private) return;
       const url = `https://api.github.com/repos/${USER}/${repo}/commits?since=${encodeURIComponent(since)}&per_page=40`;
       const { ok, data } = await ghJson(url);
       if (!ok || !Array.isArray(data)) return;

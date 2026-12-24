@@ -134,6 +134,12 @@ function escapeHtml(s) {
     .replace(/"/g, '&quot;');
 }
 
+/** USER_ENTERED evaluates formulas: make visitor text start as plain text. */
+function sheetSafe(value) {
+  const s = String(value ?? '');
+  return /^[=+\-@\t\r]/.test(s) ? `'${s}` : s;
+}
+
 function resolvePdfPath(filename) {
   const here = path.dirname(fileURLToPath(import.meta.url));
   const candidates = [
@@ -291,9 +297,9 @@ async function appendToSheet(env, { name, email, company, portfolio, resume }) {
 
   await writeLeadRow(sheets, spreadsheetId, [
     new Date().toISOString(),
-    name,
-    email,
-    company,
+    sheetSafe(name),
+    sheetSafe(email),
+    sheetSafe(company),
     portfolio,
     resume,
   ]);
@@ -354,6 +360,14 @@ export async function processResumeLead(body, env = process.env, deps = {}) {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return { ok: false, status: 400, error: 'Invalid email' };
   }
+  // Name and company go into an email sent from Raghav's Gmail to the address given,
+  // so keep them short, single-line and link-free (stops the form being used to spam others).
+  if (name.length > 80 || company.length > 120 || email.length > 254) {
+    return { ok: false, status: 400, error: 'Name, email or company is too long' };
+  }
+  if ([name, company].some((v) => /[\r\n<>]|:\/\/|www\./i.test(v))) {
+    return { ok: false, status: 400, error: 'Please enter a plain name and company' };
+  }
 
   const kind = resolveResumeKind({ portfolio: portfolioIn, resume: resumeIn });
   const { subject, text, html, variant } = buildResumeEmail({ kind, name, company });
@@ -387,7 +401,8 @@ export async function processResumeLead(body, env = process.env, deps = {}) {
     });
   } catch (err) {
     const msg = err instanceof Error ? err.message : String(err);
-    return { ok: false, status: 502, error: `Email send failed: ${msg}` };
+    console.error('[resume-lead] email send failed:', msg);
+    return { ok: false, status: 502, error: 'Email send failed. Please try again later.' };
   }
 
   return { ok: true, kind: variant.kind };
