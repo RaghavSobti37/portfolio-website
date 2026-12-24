@@ -25,6 +25,8 @@ Facts: based in Mumbai with no other offices; works directly with clients, no su
 - [Back-end developer for Node.js, APIs and databases](https://bluepolaroid.com/coding/services/back-end-developer): Freelance back-end developer for Node.js, Express, MongoDB, APIs, logins, roles and automation. Raghav Raj Sobti (BluePolaroid) builds the part of your product people don’t see, remotely and worldwide.
 - [Full-stack developer who also designs](https://bluepolaroid.com/coding/services/full-stack-developer): Freelance full-stack developer who also designs. Raghav Raj Sobti (BluePolaroid) takes a website or web app from first sketch to launch in Next.js, React, TypeScript, Node.js and MongoDB.
 - [Website designer for small businesses](https://bluepolaroid.com/coding/services/small-business-website-designer): Website design for small businesses: a clear site that loads fast, shows up for your name and services, and sends enquiries to WhatsApp or email. Designed and built by Raghav Raj Sobti (BluePolaroid), remotely.
+- [B&B and guest house website design](https://bluepolaroid.com/coding/services/bed-and-breakfast-website-design): rooms, rates and direct booking enquiries
+- [Website design for musicians, music schools and studios](https://bluepolaroid.com/coding/services/musician-website-design): artist sites, lesson pages and press kits
 
 ## By country (remote)
 - [Website designer and developer for US businesses](https://bluepolaroid.com/coding/services/website-designer-usa): Remote website designer and developer for US businesses. Raghav Raj Sobti (BluePolaroid) works from India with evening calls for US mornings, builds in Next.js and React, and pays attention to accessibility.

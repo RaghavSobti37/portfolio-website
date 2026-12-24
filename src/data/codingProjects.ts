@@ -571,7 +571,7 @@ export const moreCodingProjects: CodingProject[] = [
 ];
 
 /** Small or early builds kept in the data but not shown on the site. */
-const HIDDEN = new Set(['cine-clock', 'raghav-ide', 'file-convertor', 'huff-puff', 'chess-ai']);
+const HIDDEN = new Set(['cine-clock', 'raghav-ide', 'file-convertor', 'huff-puff', 'chess-ai', 'cold-email-outreach']);
 
 /** Every project shown on /coding/work, with its grouping resolved. */
 export const allCodingProjects: (CodingProject & { kind: WorkKind })[] = [...codingProjects, ...moreCodingProjects]

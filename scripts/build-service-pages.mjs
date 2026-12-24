@@ -433,10 +433,10 @@ const footerHtml = () => {
 <p>Where: ${list(CODING_PAGES.filter((p) => p.city || p.country))}</p></footer>`;
 };
 
-function shell({ title, desc, path, body, ld, wa = WEB_WA }) {
+function shell({ title, desc, path, body, ld, wa = WEB_WA, world = false }) {
   const url = `${SITE}${path}`;
   return `<!doctype html>
-<html lang="en-IN">
+<html lang="${world ? 'en' : 'en-IN'}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -446,11 +446,10 @@ function shell({ title, desc, path, body, ld, wa = WEB_WA }) {
 <link rel="canonical" href="${url}">
 <link rel="icon" href="/favicon.jpg" type="image/jpeg">
 <meta name="theme-color" content="#0B0B0D">
-<meta name="geo.region" content="IN-MH"><meta name="geo.placename" content="Mumbai">
-<meta property="og:type" content="website"><meta property="og:site_name" content="BluePolaroid">
-<meta property="og:locale" content="en_IN">
+${world ? '' : '<meta name="geo.region" content="IN-MH"><meta name="geo.placename" content="Mumbai">\n'}<meta property="og:type" content="website"><meta property="og:site_name" content="BluePolaroid">
+<meta property="og:locale" content="${world ? 'en_US' : 'en_IN'}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/gallery/about.jpg">
+<meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/project-frames/tsc.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -508,7 +507,7 @@ ${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></
       { '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${u}` })) },
     ],
   };
-  return { path, html: shell({ title: p.title, desc: p.desc, path, body, ld, wa: WEB_WA }) };
+  return { path, html: shell({ title: p.title, desc: p.desc, path, body, ld, wa: WEB_WA, world: p.area === 'world' || !!p.country }) };
 }
 
 function codingHubPage() {
@@ -539,7 +538,7 @@ function codingHubPage() {
       { '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Web design & development', '/coding'], ['Services', path]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${u}` })) },
     ],
   };
-  return { path, html: shell({ title, desc, path, body, ld, wa: WEB_WA }) };
+  return { path, html: shell({ title, desc, path, body, ld, wa: WEB_WA, world: true }) };
 }
 
 if (!existsSync(OUT)) throw new Error('dist/ missing — run vite build first');
