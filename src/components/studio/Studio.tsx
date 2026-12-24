@@ -40,9 +40,12 @@ export function StudioHeader() {
           Close
         </button>
         <Link to="/work" onClick={() => setOpen(false)} aria-current={pathname === '/work' ? 'page' : undefined}>
-          Work
+          Films
         </Link>
-        <a href="/services">Services</a>
+        <Link to="/coding/work" onClick={() => setOpen(false)}>
+          Websites
+        </Link>
+        <a href="/coding/services">Services</a>
         <button type="button" onClick={() => goHomeSection('about')}>
           About
         </button>
@@ -73,7 +76,7 @@ export function StudioCta() {
 export function StudioContact() {
   return (
     <footer id="contact" className="st-contact">
-      <p>Have a shoot, an edit or an AI film in mind? Send the date, place and what you need.</p>
+      <p>Need a website, a web app or a film? Tell me what it is for and when you need it.</p>
       <a className="mail" href={`mailto:${EMAIL}?subject=${encodeURIComponent('Project enquiry')}`}>
         {EMAIL}
       </a>
@@ -83,7 +86,8 @@ export function StudioContact() {
         <a href="https://www.youtube.com/@bluepolaroid05" target="_blank" rel="noreferrer">YouTube</a>
         <a href="https://www.linkedin.com/in/raghav-raj-sobti/" target="_blank" rel="noreferrer">LinkedIn</a>
         <a href="/resumes/raghav-videographer-resume.pdf" target="_blank" rel="noreferrer">Resume</a>
-        <Link to="/coding">Code portfolio</Link>
+        <a href="https://github.com/RaghavSobti37" target="_blank" rel="noreferrer">GitHub</a>
+        <Link to="/coding">Web portfolio</Link>
       </div>
       <small>Raghav Raj Sobti, BluePolaroid. Mumbai, India.</small>
     </footer>

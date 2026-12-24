@@ -8,7 +8,7 @@ type NavItem = { name: string; to: string; kind: 'route' | 'page' | 'home-sectio
 /** Five places, no overlap: Work holds films, reels and photos; Services are static SEO pages. */
 const navLinks: NavItem[] = [
   { name: 'Work', to: '/work', kind: 'route' },
-  { name: 'Services', to: '/services', kind: 'page' },
+  { name: 'Services', to: '/coding/services', kind: 'page' },
   { name: 'About', to: '#about', kind: 'home-section' },
   { name: 'Contact', to: '#contact', kind: 'section' },
 ];

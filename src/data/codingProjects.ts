@@ -185,13 +185,13 @@ export const codingProjects: CodingProject[] = [
   },
   {
     id: 'balaji',
-    title: 'Balaji Infra',
+    title: 'Kishor Bhamare Infrastructure',
     repo: 'balaji-infra',
     description:
       'Corporate site for a civil infrastructure contractor — services, lead-focused presentation.',
     tech: ['HTML', 'CSS', 'Vercel'],
     github: 'https://github.com/RaghavSobti37/balaji-infra',
-    website: 'https://balaji-infra.vercel.app',
+    website: 'https://www.kishorbhamareinfra.com',
     language: 'HTML',
     frame: '/project-frames/balaji.jpg',
     impact: 'Lead-focused corporate site for heavy civil infrastructure.',
@@ -257,7 +257,7 @@ export const codingProjects: CodingProject[] = [
   },
   {
     id: 'kalla',
-    title: 'House of Kalla',
+    title: 'House of Kalaa',
     repo: 'House-Of-Kalla',
     description: 'Brand / product web experience — crafted interface and visual presentation.',
     tech: ['HTML', 'CSS', 'Vercel'],
@@ -309,7 +309,6 @@ export const codingProjects: CodingProject[] = [
     description:
       'Food decision app — recommends what to eat from preferences, randomness and light interaction.',
     tech: ['JavaScript', 'Vercel', 'Web App'],
-    github: 'https://github.com/RaghavSobti37/woTeaT',
     website: 'https://woteat.vercel.app',
     language: 'JavaScript',
     frame: '/project-frames/woteat.jpg',
@@ -331,8 +330,8 @@ export const WORK_META: Record<string, Pick<CodingProject, 'kind' | 'client' | '
   tsc: { kind: 'client', client: 'The Shakti Collective', year: '2025 to now' },
   shrim: { kind: 'client', client: 'Shrim Exports' },
   destiny: { kind: 'client', client: 'Destiny Global' },
-  balaji: { kind: 'client', client: 'Balaji Infra' },
-  kalla: { kind: 'client', client: 'House of Kalla' },
+  balaji: { kind: 'client', client: 'Kishor Bhamare Infrastructure, Nashik' },
+  kalla: { kind: 'client', client: 'House of Kalaa' },
   coreknot: { kind: 'product', client: 'The Shakti Collective' },
   ekors: { kind: 'product', client: 'EKORS', year: '2025' },
   'auto-mailer': { kind: 'product' },
@@ -354,7 +353,7 @@ export const moreCodingProjects: CodingProject[] = [
       'Official English and Hindi website for Shri Kshetra Dattadham, Govardhan, Nashik, with a participation form and a private admin view of responses.',
     tech: ['HTML', 'CSS', 'JavaScript', 'Vercel Functions', 'Vercel Blob'],
     github: 'https://github.com/RaghavSobti37/Dattdham',
-    website: 'https://www.dattadham.in',
+    website: 'https://www.dattadhampeeth.com',
     language: 'HTML',
     highlights: [
       'Lead form saved to Vercel Blob, or Postgres when configured',
@@ -383,7 +382,7 @@ export const moreCodingProjects: CodingProject[] = [
       'Official website for Gau GanGa, a Dattadham initiative for compassionate gau-seva, soil health and community practice.',
     tech: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
     github: 'https://github.com/RaghavSobti37/GauGanGa',
-    website: 'https://gauganga.org',
+    website: 'https://gau-gan-ga.vercel.app',
     language: 'HTML',
     preview: {
       bg: '#0f2621',
@@ -474,7 +473,6 @@ export const moreCodingProjects: CodingProject[] = [
       'Timezone and schedule utility made so NYFA classmates could track class timings across locations.',
     tech: ['JavaScript', 'Vercel'],
     github: 'https://github.com/RaghavSobti37/cine_clock',
-    website: 'https://cine-clock.vercel.app',
     language: 'JavaScript',
     preview: {
       bg: '#101014',
@@ -572,7 +570,10 @@ export const moreCodingProjects: CodingProject[] = [
   },
 ];
 
-/** Every project, with its /coding/work grouping resolved. */
-export const allCodingProjects: (CodingProject & { kind: WorkKind })[] = [...codingProjects, ...moreCodingProjects].map(
-  (p) => ({ ...WORK_META[p.id], ...p, kind: p.kind ?? WORK_META[p.id]?.kind ?? 'experiment' }),
-);
+/** Small or early builds kept in the data but not shown on the site. */
+const HIDDEN = new Set(['cine-clock', 'raghav-ide', 'file-convertor', 'huff-puff', 'chess-ai']);
+
+/** Every project shown on /coding/work, with its grouping resolved. */
+export const allCodingProjects: (CodingProject & { kind: WorkKind })[] = [...codingProjects, ...moreCodingProjects]
+  .filter((p) => !HIDDEN.has(p.id))
+  .map((p) => ({ ...WORK_META[p.id], ...p, kind: p.kind ?? WORK_META[p.id]?.kind ?? 'experiment' }));

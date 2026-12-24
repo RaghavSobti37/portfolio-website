@@ -47,6 +47,76 @@
       "source": "/services/website-redesign-seo",
       "destination": "/coding/services/website-redesign-seo",
       "statusCode": 301
+    },
+    {
+      "source": "/services/freelance-video-editor",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/music-video-director-mumbai",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/event-concert-videographer-mumbai",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/ai-film-production",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/brand-films-reels",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/camera-crew-india",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/remote-video-editor-india",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/best-video-editor-india",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/youtube-video-editor",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/podcast-video-editor",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/short-form-video-editor",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/edit-my-video",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/color-grading-davinci-resolve",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/services",
+      "destination": "/coding/services",
+      "statusCode": 301
     }
   ],
   "rewrites": [
@@ -57,14 +127,6 @@
     {
       "source": "/work",
       "destination": "/work/index.html"
-    },
-    {
-      "source": "/services",
-      "destination": "/services/index.html"
-    },
-    {
-      "source": "/services/:slug",
-      "destination": "/services/:slug/index.html"
     },
     {
       "source": "/coding",

@@ -23,7 +23,6 @@ const FILTERS: { id: Filter; label: string }[] = [
   { id: 'all', label: 'All' },
   { id: 'client', label: 'Client websites' },
   { id: 'product', label: 'Web apps & tools' },
-  { id: 'experiment', label: 'Experiments' },
 ];
 
 /** Client websites first, then apps and tools, then experiments; live projects lead within each group. */
@@ -35,6 +34,8 @@ const SERVICE_LINKS = [
   { href: '/coding/services', label: 'Website design & development services' },
   { href: '/coding/services/website-designer-mumbai', label: 'Website designer in Mumbai' },
   { href: '/coding/services/best-website-designer-developer-india', label: 'Website designer & developer in India' },
+  { href: '/coding/services/hire-web-developer-india', label: 'Hire a remote web developer' },
+  { href: '/coding/services/full-stack-developer', label: 'Full-stack developer' },
 ];
 
 const btnBase = `inline-flex items-center justify-center gap-2 min-h-11 px-4 font-display text-sm font-medium active:translate-y-px transition-colors ${focusRing}`;
@@ -216,7 +217,7 @@ const CodingWork = () => {
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
       <Seo
         title="Website Design & Development Work | Raghav Raj Sobti, Web Designer India"
-        description="Client websites, web apps and tools designed and built by Raghav Raj Sobti: The Shakti Collective, Shrim Exports, Destiny Global, Balaji Infra, CoreKnot and more. Live sites and source code."
+        description="Client websites, web apps and tools designed and built by Raghav Raj Sobti: The Shakti Collective, Shrim Exports, Destiny Global, Kishor Bhamare Infrastructure, CoreKnot and more. Live sites and source code."
         path="/coding/work"
       />
       <CodingNavigation />
@@ -230,7 +231,7 @@ const CodingWork = () => {
               Websites &amp; web apps by Raghav Raj Sobti
             </h1>
             <p className="mt-5 max-w-xl font-body text-lg text-muted-foreground leading-relaxed">
-              Every site and product I have designed and built, client work first. Open any card for details, the live site and the code.
+              Sites and products I have designed and built, client work first. Open any card for details, the live site and the code.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={waLink(WA_WEBSITE_TEXT)} target="_blank" rel="noopener noreferrer" className={waBtn}>
@@ -241,7 +242,7 @@ const CodingWork = () => {
                 to="/coding/services"
                 className={`inline-flex items-center min-h-12 px-6 border border-border text-foreground font-display font-medium hover:border-foreground/60 active:translate-y-px transition-colors ${focusRing}`}
               >
-                Services &amp; pricing
+                See services
               </Link>
             </div>
           </div>

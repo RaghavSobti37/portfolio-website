@@ -19,10 +19,10 @@ export const CodingHero = () => (
       <div className="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-14 items-center">
         <div className="min-w-0">
           <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.05] [text-wrap:balance]">
-            I build the tools teams run on.
+            I design and build websites and web apps.
           </h1>
           <p className="mt-5 max-w-md font-body text-lg text-muted-foreground leading-relaxed">
-            Full-stack developer. Ops dashboards, client websites and automation, shipped to real users.
+            Website designer and full-stack developer in Mumbai, working worldwide. Client websites, dashboards and automation, front end and back end.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a

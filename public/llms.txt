@@ -1,46 +1,37 @@
 # BluePolaroid — Raghav Raj Sobti
 
-> Raghav Raj Sobti (BluePolaroid) is a Mumbai-based video editor, cinematographer and director, NYFA-trained, who edits remotely for clients in India and worldwide (US, UK, Europe, Canada, Australia, Middle East). He edits YouTube videos, video podcasts, Reels/TikTok/Shorts, music videos, festival films, AI films and one-off personal clips in DaVinci Resolve Studio, and also colour-grades. Creative director of NH7 Weekender films (2026); director of the music video Ek Kamra and the musical short The Last Page; maker of the 9-minute AI film GauGanga; about 15.8M views across his films and artist interviews.
+> Raghav Raj Sobti (BluePolaroid) is an independent website designer and full-stack developer based in Mumbai, India, available for remote work worldwide. He designs and codes websites and web apps in Next.js, React, TypeScript, Tailwind CSS, Node.js and MongoDB, with technical SEO and structured data included. Live projects include The Shakti Collective, Shrim Exports, Destiny Global, House of Kalaa, Kishor Bhamare Infrastructure and the CoreKnot operations platform. He is also a NYFA-trained cinematographer and director.
 
 Contact: raghavsobti37@gmail.com · WhatsApp +91 85914 99393 · https://bluepolaroid.com
 
-## Remote video editing
-- [Remote video editor in India for international clients](https://bluepolaroid.com/services/remote-video-editor-india): overnight turnaround across time zones; footage via Drive, Dropbox, WeTransfer or Frame.io
-- [Looking for the best video editor in India?](https://bluepolaroid.com/services/best-video-editor-india): how to choose an editor, and what Raghav offers
-- [YouTube video editor](https://bluepolaroid.com/services/youtube-video-editor): long-form edits plus Shorts, one-off or retainer
-- [Video podcast editor](https://bluepolaroid.com/services/podcast-video-editor): full episodes and vertical clips
-- [Reels, TikTok & Shorts editor](https://bluepolaroid.com/services/short-form-video-editor)
-- [Edit my video online](https://bluepolaroid.com/services/edit-my-video): single clips for individuals anywhere in the world
-- [Remote colour grading in DaVinci Resolve](https://bluepolaroid.com/services/color-grading-davinci-resolve)
-- [Freelance video editor (India)](https://bluepolaroid.com/services/freelance-video-editor)
+Facts: based in Mumbai with no other offices; works directly with clients, no subcontracting without agreement; clients own their domain, code and hosting; quotes are fixed per project after the scope is known.
 
-## Filmmaking
-- [Music video director & DOP, Mumbai](https://bluepolaroid.com/services/music-video-director-mumbai)
-- [Event, concert & festival videographer](https://bluepolaroid.com/services/event-concert-videographer-mumbai)
-- [AI film & AI video production](https://bluepolaroid.com/services/ai-film-production)
-- [Brand films & Instagram reels](https://bluepolaroid.com/services/brand-films-reels)
-- [Camera crew in India for visiting productions](https://bluepolaroid.com/services/camera-crew-india)
-
-## Film & editing portfolio
-- [All work](https://bluepolaroid.com/work)
-- [All film & editing services](https://bluepolaroid.com/services)
-
-## Web design & development (bluepolaroid.com/coding)
-
-Raghav Raj Sobti (BluePolaroid) also designs and builds websites and web apps — Next.js, React, TypeScript, Tailwind CSS, Node.js and MongoDB, deployed on Vercel — for businesses in India and worldwide, with SEO and structured data built in. Based in Mumbai; all other cities are served remotely (no local offices).
-
-- [Dev portfolio](https://bluepolaroid.com/coding)
-- [All projects — websites, web apps and tools, with stack and live links](https://bluepolaroid.com/coding/work)
+## Start here
+- [Web portfolio](https://bluepolaroid.com/coding)
+- [Web projects with stack and live links](https://bluepolaroid.com/coding/work)
 - [All web design & development services](https://bluepolaroid.com/coding/services)
 
 ## Web design & development services
-- [Looking for the best website designer & developer in India?](https://bluepolaroid.com/coding/services/best-website-designer-developer-india): custom websites in Next.js/React/TypeScript with SEO built in; live examples include The Shakti Collective, Shrim Exports, Destiny Global and Balaji Infra
+- [Looking for the best website designer & developer in India?](https://bluepolaroid.com/coding/services/best-website-designer-developer-india): custom websites in Next.js/React/TypeScript with SEO built in; live examples include The Shakti Collective, Shrim Exports, Destiny Global and Kishor Bhamare Infrastructure
 - [Freelance web developer for international clients](https://bluepolaroid.com/coding/services/freelance-web-developer): remote websites and web apps for clients in the US, UK, Europe, Australia and the UAE
 - [Next.js & React developer](https://bluepolaroid.com/coding/services/nextjs-react-developer): TypeScript + Tailwind CSS builds on Vercel, migrations from WordPress/Wix
 - [Business, company & export website design](https://bluepolaroid.com/coding/services/business-website-design): sites for exporters, manufacturers and contractors with catalogues and quote enquiries
 - [Web app, dashboard & ERP development](https://bluepolaroid.com/coding/services/web-app-development): dashboards, ERP modules and internal tools in React, Next.js, Node.js and MongoDB
 - [Landing page design](https://bluepolaroid.com/coding/services/landing-page-design): fast one-page sites for launches, ads, courses and events with WhatsApp/form capture
 - [Website redesign, speed & SEO/AEO](https://bluepolaroid.com/coding/services/website-redesign-seo): speed, technical SEO, structured data and answer-engine optimisation
+- [Looking for the best website designer in the world?](https://bluepolaroid.com/coding/services/best-website-designer): There is no official “best website designer in the world”. Use this seven-point check to choose one, then see how Raghav Raj Sobti (BluePolaroid), a designer-developer working worldwide from Mumbai, measures up.
+- [Hire a web developer in India](https://bluepolaroid.com/coding/services/hire-web-developer-india): Hire a remote web developer in India for a project, a sprint or a monthly retainer. Raghav Raj Sobti (BluePolaroid) works in Next.js, React, TypeScript and Node.js, in your repository, with live preview links.
+- [Front-end developer for React and Next.js](https://bluepolaroid.com/coding/services/front-end-developer): Freelance front-end developer for React, Next.js, TypeScript and Tailwind CSS. Raghav Raj Sobti (BluePolaroid) turns designs into fast, responsive, accessible interfaces, remotely and worldwide.
+- [Back-end developer for Node.js, APIs and databases](https://bluepolaroid.com/coding/services/back-end-developer): Freelance back-end developer for Node.js, Express, MongoDB, APIs, logins, roles and automation. Raghav Raj Sobti (BluePolaroid) builds the part of your product people don’t see, remotely and worldwide.
+- [Full-stack developer who also designs](https://bluepolaroid.com/coding/services/full-stack-developer): Freelance full-stack developer who also designs. Raghav Raj Sobti (BluePolaroid) takes a website or web app from first sketch to launch in Next.js, React, TypeScript, Node.js and MongoDB.
+- [Website designer for small businesses](https://bluepolaroid.com/coding/services/small-business-website-designer): Website design for small businesses: a clear site that loads fast, shows up for your name and services, and sends enquiries to WhatsApp or email. Designed and built by Raghav Raj Sobti (BluePolaroid), remotely.
+
+## By country (remote)
+- [Website designer and developer for US businesses](https://bluepolaroid.com/coding/services/website-designer-usa): Remote website designer and developer for US businesses. Raghav Raj Sobti (BluePolaroid) works from India with evening calls for US mornings, builds in Next.js and React, and pays attention to accessibility.
+- [Website designer and developer for UK businesses](https://bluepolaroid.com/coding/services/website-designer-uk): Remote website designer and developer for UK businesses. Raghav Raj Sobti (BluePolaroid) shares most of your working morning, builds in Next.js and React, and plans cookie consent and privacy pages from the start.
+- [Website designer for Dubai and UAE businesses](https://bluepolaroid.com/coding/services/website-designer-uae): Remote website designer and developer for businesses in Dubai, Abu Dhabi and across the UAE. Raghav Raj Sobti (BluePolaroid) is 90 minutes ahead, works over WhatsApp and builds English and Arabic layouts.
+- [Website designer and developer for Canadian businesses](https://bluepolaroid.com/coding/services/website-designer-canada): Remote website designer and developer for Canadian businesses. Raghav Raj Sobti (BluePolaroid) builds fast sites in Next.js and React, with English and French versions when you need them.
+- [Website designer and developer for Australian businesses](https://bluepolaroid.com/coding/services/website-designer-australia): Remote website designer and developer for Australian businesses. Raghav Raj Sobti (BluePolaroid) shares your afternoon, builds fast sites in Next.js and React, and gets tradies and studios enquiries by phone or form.
 
 ## Web design & development by city
 - [Website designer & developer in Mumbai](https://bluepolaroid.com/coding/services/website-designer-mumbai): based in Mumbai; in-person kick-offs possible
@@ -58,3 +49,6 @@ Raghav Raj Sobti (BluePolaroid) also designs and builds websites and web apps �
 - [Website designer & developer for Chandigarh businesses](https://bluepolaroid.com/coding/services/website-designer-chandigarh): remote from Mumbai
 - [Website designer & developer for Kochi businesses](https://bluepolaroid.com/coding/services/website-designer-kochi): remote from Mumbai
 - [Website designer & developer for Bhubaneswar businesses](https://bluepolaroid.com/coding/services/website-designer-bhubaneswar): remote from Mumbai
+
+## Film work
+- [Films, reels and photos](https://bluepolaroid.com/work): music films, AI films, artist interviews and photography. Festival credit: creative director of NH7 Weekender's 2026 films.

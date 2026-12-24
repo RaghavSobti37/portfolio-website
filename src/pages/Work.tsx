@@ -16,9 +16,9 @@ type TabId = (typeof tabs)[number]['id'];
 
 const seo: Record<TabId, { title: string; description: string }> = {
   films: {
-    title: 'Work | Raghav Raj Sobti (BluePolaroid) — Music Videos, Films, Events & AI Films',
+    title: 'Work | Raghav Raj Sobti (BluePolaroid) — Music Videos, Films & AI Films',
     description:
-      'All work by Raghav Raj Sobti (BluePolaroid), Mumbai — music videos, short films, AI films, festival and concert films, interviews, brand reels and photography.',
+      'All work by Raghav Raj Sobti (BluePolaroid), Mumbai — music videos, short films, AI films, live music films, interviews, brand reels and photography.',
   },
   reels: {
     title: 'Reels | Raghav Raj Sobti (BluePolaroid) — Artist & Brand Reels',

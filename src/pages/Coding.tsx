@@ -21,8 +21,8 @@ const Coding = () => {
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
       <Seo
-        title="Dev Portfolio | Raghav Raj Sobti — CoreKnot, TSC & Builds | BluePolaroid"
-        description="Software and digital products by Raghav Raj Sobti — CoreKnot, The Shakti Collective website, Auto Mailer, and more creative-tech builds."
+        title="Dev Portfolio | Raghav Raj Sobti — Website Designer & Full-stack Developer | BluePolaroid"
+        description="Raghav Raj Sobti (BluePolaroid) designs and builds websites, web apps and dashboards in Next.js, React, TypeScript and Node.js. Based in Mumbai, available worldwide."
         path="/coding"
       />
       <CodingNavigation />
