@@ -122,6 +122,16 @@
       "source": "/coding/services/small-business-website-design",
       "destination": "/coding/services/small-business-website-designer",
       "permanent": true
+    },
+    {
+      "source": "/dev",
+      "destination": "/coding",
+      "permanent": true
+    },
+    {
+      "source": "/dev/work",
+      "destination": "/coding/work",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -150,7 +160,15 @@
       "destination": "/coding/services/:slug/index.html"
     },
     {
-      "source": "/((?!api/|services|work$|coding$|coding/work$|coding/services|loops/|assets/|resumes/|sitemap\\.xml|robots\\.txt|llms\\.txt|manifest\\.json|favicon\\.jpg|project-frames/|gallery/|thumbnails/|hero/|reels/|signature/).*)",
+      "source": "/projects",
+      "destination": "/work/index.html"
+    },
+    {
+      "source": "/gallery",
+      "destination": "/work/index.html"
+    },
+    {
+      "source": "/callback",
       "destination": "/index.html"
     }
   ],

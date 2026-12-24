@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="public/favicon.jpg" alt="Cinematic Canvas logo" width="120" />
+  <img src="public/favicon.jpg" alt="BluePolaroid logo" width="120" />
 </p>
 
-<h1 align="center">Cinematic Canvas</h1>
+<h1 align="center">BluePolaroid</h1>
 
 <p align="center">
-  BluePolaroid portfolio for Raghav Raj Sobti, combining cinematography, photography and creative-technology work.
+  Website of Raghav Raj Sobti (BluePolaroid), a freelance website designer and full-stack developer in Mumbai who works with clients worldwide, and also a filmmaker.
 </p>
 
 <p align="center">
@@ -14,19 +14,19 @@
   <img src="https://img.shields.io/badge/owner-RaghavSobti37-111827" alt="Owner" />
 </p>
 <p align="center">
-  <a href="https://portfolio-website-final-raghavsobti37s-projects.vercel.app"><strong>Live Project</strong></a>
+  <a href="https://bluepolaroid.com"><strong>Live Project</strong></a>
 </p>
 
 
 ## Overview
 
-BluePolaroid portfolio for Raghav Raj Sobti, combining cinematography, photography and creative-technology work.
+Website of Raghav Raj Sobti (BluePolaroid), a freelance website designer and full-stack developer in Mumbai who works with clients worldwide, and also a filmmaker.
 
 This README is structured as a professional project handoff: it explains the purpose, stack, setup flow, and maintenance expectations so the repository is easier to evaluate, run, and extend.
 
 ## Highlights
 
-- Clear implementation of the project goal: BluePolaroid portfolio for Raghav Raj Sobti, combining cinematography, photography and creative-technology work.
+- Clear implementation of the project goal: Website of Raghav Raj Sobti (BluePolaroid), a freelance website designer and full-stack developer in Mumbai who works with clients worldwide, and also a filmmaker.
 - Organized repository structure for maintainable iteration and future extension.
 - Built around TypeScript, Node.js, Vite, Tailwind CSS with pragmatic tooling choices.
 - Tagged for discoverability around cinematography, portfolio, react, tailwindcss, typescript.
@@ -55,8 +55,8 @@ This README is structured as a professional project handoff: it explains the pur
 ### Installation
 
 ```bash
-git clone https://github.com/RaghavSobti37/cinematic-canvas.git
-cd cinematic-canvas
+git clone https://github.com/RaghavSobti37/portfolio-website.git
+cd portfolio-website
 npm install
 ```
 
@@ -96,5 +96,5 @@ The repository is organized around the source code, configuration, and project a
 
 Built and maintained by [Raghav Raj Sobti](https://github.com/RaghavSobti37).
 
-Project link: [https://portfolio-website-final-raghavsobti37s-projects.vercel.app](https://portfolio-website-final-raghavsobti37s-projects.vercel.app)
+Project link: [https://bluepolaroid.com](https://bluepolaroid.com)
 

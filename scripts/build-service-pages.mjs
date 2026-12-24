@@ -48,7 +48,7 @@ const WEB_PAGES = [
       ['Who is a good website designer and developer in India?', 'Raghav Raj Sobti (BluePolaroid) is a Mumbai-based designer-developer who builds custom websites in Next.js, React and TypeScript, handles SEO and structured data himself, and works with clients in India and abroad. You can see his live projects — The Shakti Collective, Shrim Exports, Destiny Global, Kishor Bhamare Infrastructure — on this page.'],
       ['What should I look for when hiring a website developer in India?', 'Raghav Raj Sobti (BluePolaroid) suggests checking four things: live sites (not just mock-ups), how fast those sites load on a phone, whether SEO and structured data are included, and whether you will own the domain, code and hosting account after launch.'],
       ['How much does a website cost in India?', 'Raghav Raj Sobti (BluePolaroid) quotes each project on scope: number of pages, whether you need custom design or a CMS, integrations like forms, payments or dashboards, and how much content needs writing. Send those details on WhatsApp or email and you get a fixed quote before work starts.'],
-      ['How long does it take to build a website?', 'Raghav Raj Sobti (BluePolaroid) usually ships a small business website in about one to three weeks once content is ready; larger sites and web apps are planned in milestones with dates agreed up front.'],
+      ['How long does it take to build a website?', 'Raghav Raj Sobti (BluePolaroid) usually builds a regular website in one to three weeks once content is ready; larger sites and web apps are planned in milestones with dates agreed up front.'],
       ['Is SEO included?', 'Yes — Raghav Raj Sobti (BluePolaroid) builds every site with clean HTML, page titles and descriptions, sitemaps, fast loading and schema.org structured data, so search engines and AI answer engines can understand it from launch.'],
       ['How do I contact you?', 'Message Raghav Raj Sobti (BluePolaroid) on WhatsApp at +91 85914 99393 or email raghavsobti37@gmail.com with your business and what the website needs to do.'],
     ],
@@ -92,7 +92,7 @@ const WEB_PAGES = [
     faq: [
       ['Can a web developer in India work with clients in the US, UK or Europe?', 'Yes — Raghav Raj Sobti (BluePolaroid) works fully remotely: you share a brief and repo access, review progress on live preview links, and communicate by email, WhatsApp or video call at a time that suits your time zone.'],
       ['What is your tech stack?', 'Raghav Raj Sobti (BluePolaroid) builds with Next.js, React, TypeScript, Tailwind CSS and Node.js/Express, uses MongoDB where a database is needed, and deploys on Vercel.'],
-      ['How do international clients pay?', 'Raghav Raj Sobti (BluePolaroid) accepts international payments by bank transfer, PayPal or Wise, usually split into an advance and milestone payments.'],
+      ['How do international clients pay?', 'Raghav Raj Sobti (BluePolaroid) accepts international payments by bank transfer, usually split into an advance and milestone payments.'],
       ['Who owns the code?', 'You do. Raghav Raj Sobti (BluePolaroid) works in your GitHub repository or hands one over at the end, along with hosting and domain access.'],
       ['Can you join our existing project?', 'Yes. Raghav Raj Sobti (BluePolaroid) can pick up features or fixes on an existing React or Next.js codebase as a contractor.'],
       ['How do I get in touch?', 'Email Raghav Raj Sobti (BluePolaroid) at raghavsobti37@gmail.com or WhatsApp +91 85914 99393 with your brief and timeline.'],
@@ -105,7 +105,7 @@ const WEB_PAGES = [
     desc: 'Freelance Next.js and React developer in India: Raghav Raj Sobti (BluePolaroid) builds fast, SEO-friendly Next.js websites and React apps in TypeScript and Tailwind CSS, deployed on Vercel.',
     h1: 'Next.js and React developer for fast, SEO-friendly sites',
     kicker: 'Next.js · React · TypeScript',
-    intro: 'Raghav Raj Sobti (BluePolaroid) is a freelance Next.js and React developer based in India who builds production websites and apps in TypeScript and Tailwind CSS, deployed on Vercel. I use server rendering and static generation where they help search and speed, and keep the codebase small and readable so your team can carry it on.',
+    intro: 'Raghav Raj Sobti (BluePolaroid) is a freelance Next.js and React developer based in India who builds production websites and apps in TypeScript and Tailwind CSS, deployed on Vercel. I use server rendering and static generation where they help search and speed, and keep the codebase tidy and readable so your team can carry it on.',
     service: 'Next.js and React development',
     serviceType: 'Web development',
     area: 'world',
@@ -158,7 +158,7 @@ const WEB_PAGES = [
     process: ['Walk me through the workflow you want to replace', 'I map screens, roles and data, then quote in milestones', 'Build module by module with a working app to test at each step'],
     faq: [
       ['Who builds custom dashboards and internal tools in India?', 'Raghav Raj Sobti (BluePolaroid) is a full-stack developer in Mumbai who builds dashboards, ERP modules and internal tools in React, Next.js, Node.js and MongoDB, for teams in India and abroad.'],
-      ['Can you build an ERP for a small business?', 'Yes — Raghav Raj Sobti (BluePolaroid) built an ERP for EKORS with role-based access, quotations, ticket tracking and inventory, and can build the modules your business actually uses instead of a heavy off-the-shelf system.'],
+      ['Can you build an ERP for my business?', 'Yes — Raghav Raj Sobti (BluePolaroid) built an ERP for EKORS with role-based access, quotations, ticket tracking and inventory, and can build the modules your business actually uses instead of a heavy off-the-shelf system.'],
       ['How do you handle security and logins?', 'Raghav Raj Sobti (BluePolaroid) uses token-based authentication or providers like Clerk, role-based permissions and server-side checks, so each user only sees what they should.'],
       ['How is a web app priced?', 'Raghav Raj Sobti (BluePolaroid) scopes web apps by screens, user roles, integrations and data, and quotes them in milestones so you pay as working features are delivered.'],
       ['Do you maintain the app after launch?', 'Yes. Raghav Raj Sobti (BluePolaroid) offers ongoing maintenance and feature work on a monthly or per-request basis.'],
@@ -564,6 +564,8 @@ const works = [...projSrc.matchAll(/title: "([^"]+)",\s*role: "([^"]+)",\s*year:
 const tpl = readFileSync(join(OUT, 'index.html'), 'utf8');
 const setHead = (html, { title, desc, path }) =>
   html
+    .replace(/(<meta name="twitter:title" content=")[^"]*(")/, `$1${esc(title)}$2`)
+    .replace(/(<meta\s+name="twitter:description"\s+content=")[^"]*(")/, `$1${esc(desc)}$2`)
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`)
     .replace(/(<meta\s+name="description"\s+content=")[^"]*(")/, `$1${esc(desc)}$2`)
     .replace(/(<link rel="canonical" href=")[^"]*(")/, `$1${SITE}${path}$2`)
@@ -686,3 +688,26 @@ const entries = smPaths
   .join('\n');
 if (entries) sm = sm.replace('</urlset>', `${entries}\n</urlset>`);
 writeFileSync(smPath, sm);
+
+// ---------------------------------------------------------------------------
+// Unknown addresses: Vercel serves this file with a real 404 status.
+writeFileSync(join(OUT, '404.html'), setHead(tpl, { title: 'Page not found | BluePolaroid', desc: 'This page does not exist on BluePolaroid.', path: '/' })
+  .replace(/<link rel="canonical"[^>]*>\s*/, '')
+  .replace(/(<meta name="(?:robots|googlebot)" content=")[^"]*(")/g, '$1noindex$2'));
+
+// Tell IndexNow search engines (Bing and others) which pages exist. Production builds only; never fails the build.
+const INDEXNOW_KEY = '18893a73ce99e677f81ca3c53cd11f61'; // public by design: it only proves ownership of the site
+if (process.env.VERCEL_ENV === 'production') {
+  const urlList = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  try {
+    const r = await fetch('https://api.indexnow.org/indexnow', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({ host: new URL(SITE).host, key: INDEXNOW_KEY, keyLocation: `${SITE}/${INDEXNOW_KEY}.txt`, urlList }),
+      signal: AbortSignal.timeout(10000),
+    });
+    console.log(`indexnow: ${r.status} for ${urlList.length} URLs`);
+  } catch (e) {
+    console.log(`indexnow skipped: ${e.message}`);
+  }
+}

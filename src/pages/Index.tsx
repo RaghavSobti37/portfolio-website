@@ -61,7 +61,7 @@ const CLIENTS: { name: string; logo?: string }[] = [
 
 const SERVICES = [
   ['Business websites', 'Company, export and contractor sites that turn visitors into enquiries.', 'business-website-design'],
-  ['Small business sites', 'A clear, fast site connected to WhatsApp and email, and yours to own.', 'small-business-website-designer'],
+  ['Your first website', 'A clear, fast site connected to WhatsApp and email, and yours to own.', 'small-business-website-designer'],
   ['Web apps and dashboards', 'Internal tools, ERPs and first versions of products.', 'web-app-development'],
   ['Front end', 'React, Next.js and TypeScript, from your design file or mine.', 'front-end-developer'],
   ['Back end', 'APIs, databases, logins and automation in Node.js.', 'back-end-developer'],

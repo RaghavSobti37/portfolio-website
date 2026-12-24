@@ -533,7 +533,7 @@ export const moreCodingProjects: CodingProject[] = [
     repo: 'huff-puff-website',
     kind: 'experiment',
     description:
-      'Brand website prototype with animated sections and a small Express server, built for quick web presentation experiments.',
+      'Brand website prototype with animated sections and an Express server, built for quick web presentation experiments.',
     tech: ['React', 'Vite', 'Framer Motion', 'Express'],
     github: 'https://github.com/RaghavSobti37/huff-puff-website',
     language: 'JavaScript',
