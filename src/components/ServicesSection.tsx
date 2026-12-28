@@ -23,7 +23,7 @@ const capabilities = [
     num: '03',
     title: 'BUILD A THING',
     items: 'Websites / Digital Products / Interactive Experiences',
-    cta: { label: 'SEE THE BUILDS →', href: '/coding', external: false, route: true },
+    cta: { label: 'SEE THE BUILDS →', href: '/', external: false, route: true },
   },
   {
     num: '04',
@@ -203,7 +203,7 @@ export const ServicesSection = () => {
                 Dark UI, blue grids, tools that ship. The other half of BluePolaroid.
               </p>
               <Link
-                to="/coding"
+                to="/"
                 className="font-display text-sm tracking-[0.15em] uppercase text-primary border border-primary px-5 py-3 inline-block hover:bg-primary hover:text-primary-foreground transition-colors"
               >
                 Enter the builds →

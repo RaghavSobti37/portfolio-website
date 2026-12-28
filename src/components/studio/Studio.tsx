@@ -20,8 +20,8 @@ export function StudioHeader() {
   }, [open]);
   const goHomeSection = (id: string) => {
     setOpen(false);
-    if (pathname === '/') document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
-    else navigate('/', { state: { scrollTo: `#${id}` } });
+    if (pathname === '/film') document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+    else navigate('/film', { state: { scrollTo: `#${id}` } });
   };
   const toContact = () => {
     setOpen(false);
@@ -29,7 +29,7 @@ export function StudioHeader() {
   };
   return (
     <header className={`st-head${open ? ' menu-open' : ''}`}>
-      <Link to="/" className="st-name" onClick={() => window.scrollTo(0, 0)}>
+      <Link to="/film" className="st-name" onClick={() => window.scrollTo(0, 0)}>
         Raghav Raj Sobti<small>BluePolaroid</small>
       </Link>
       <button type="button" className="st-menu-btn" aria-expanded={open} onClick={() => setOpen(true)}>
@@ -39,13 +39,24 @@ export function StudioHeader() {
         <button type="button" className="close" onClick={() => setOpen(false)}>
           Close
         </button>
-        <Link to="/work" onClick={() => setOpen(false)} aria-current={pathname === '/work' ? 'page' : undefined}>
-          Films
+        {/* The two portfolios, each going to its own home page. This header only appears on the film side. */}
+        <Link
+          to="/film"
+          className="st-pill on"
+          onClick={() => {
+            setOpen(false);
+            window.scrollTo(0, 0);
+          }}
+          aria-current={pathname === '/film' ? 'page' : undefined}
+        >
+          Film portfolio
         </Link>
-        <Link to="/coding/work" onClick={() => setOpen(false)}>
-          Websites
+        <Link to="/" className="st-pill" onClick={() => setOpen(false)}>
+          Website portfolio
         </Link>
-        <a href="/coding/services">Services</a>
+        <Link to="/work" className="opt" onClick={() => setOpen(false)} aria-current={pathname === '/work' ? 'page' : undefined}>
+          All films
+        </Link>
         <button type="button" onClick={() => goHomeSection('about')}>
           About
         </button>
@@ -76,7 +87,7 @@ export function StudioCta() {
 export function StudioContact() {
   return (
     <footer id="contact" className="st-contact">
-      <p>Need a website, a web app or a film? Tell me what it is for and when you need it.</p>
+      <p>Need a music film, a festival film or an AI film? Tell me what it is for and when you need it.</p>
       <a className="mail" href={`mailto:${EMAIL}?subject=${encodeURIComponent('Project enquiry')}`}>
         {EMAIL}
       </a>
@@ -87,7 +98,7 @@ export function StudioContact() {
         <a href="https://www.linkedin.com/in/raghav-raj-sobti/" target="_blank" rel="noreferrer">LinkedIn</a>
         <a href="/resumes/raghav-videographer-resume.pdf" target="_blank" rel="noreferrer">Resume</a>
         <a href="https://github.com/RaghavSobti37" target="_blank" rel="noreferrer">GitHub</a>
-        <Link to="/coding">Web portfolio</Link>
+        <Link to="/">Website portfolio</Link>
       </div>
       <small>Raghav Raj Sobti, BluePolaroid. Mumbai, India.</small>
     </footer>

@@ -1,4 +1,4 @@
-const stack = [
+export const stack = [
   { title: 'Web and backend', skills: ['React', 'Next.js', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS', 'JavaScript (ES6)', 'HTML and CSS'] },
   { title: 'Systems', skills: ['RESTful APIs', 'Token-based authentication', 'Role-based access control', 'Google Cloud', 'IoT'] },
   { title: 'Design and discovery', skills: ['Figma (UI/UX)', 'SEO and AEO', 'Microsoft Clarity'] },

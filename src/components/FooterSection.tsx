@@ -63,7 +63,7 @@ export const FooterSection = () => {
               {resumeLink.label} ↗
             </button>
             <Link
-              to="/coding"
+              to="/"
               className="font-mono-meta text-accent hover:text-accent/80 transition-colors md:ml-auto w-fit shrink-0"
             >
               GO TO DEV <span className="whitespace-nowrap">PORTFOLIO ↗</span>

@@ -74,7 +74,7 @@ const layout = (offset: number) => {
 };
 
 /** Coloured, softly rounded mat with the exact-16:9 screenshot inside it. */
-const Frame = ({ site, glow }: { site: Site; glow?: boolean }) => (
+const Frame = ({ site, glow, load, priority }: { site: Site; glow?: boolean; load: boolean; priority?: boolean }) => (
   <span
     className="block h-full w-full rounded-xl p-[2.5%]"
     style={{
@@ -82,24 +82,44 @@ const Frame = ({ site, glow }: { site: Site; glow?: boolean }) => (
       boxShadow: glow ? `0 24px 60px -18px ${site.to}99, 0 10px 30px -12px ${site.from}cc` : undefined,
     }}
   >
+    {/* Off-screen cards get no src until they are about to be shown, so the first paint only
+        downloads the three visible screenshots. The 16:9 box keeps the layout stable meanwhile. */}
     <img
-      src={site.shot}
+      src={load ? site.shot : undefined}
       alt={`${site.title} website hero`}
       draggable={false}
-      loading="eager"
+      decoding="async"
+      {...(priority ? { fetchpriority: 'high' } : {})}
       width={1280}
       height={720}
-      className="block aspect-video h-auto w-full rounded-md object-cover shadow-lg shadow-black/30"
+      className="block aspect-video h-auto w-full rounded-md bg-black/20 object-cover shadow-lg shadow-black/30"
     />
   </span>
 );
 
-export const SiteCarousel = () => {
+/** Colours for the caption, dots and arrows: dark for rags.dev, light for the film side. */
+const TONES = {
+  dark: { '--sc-fg': 'hsl(var(--foreground))', '--sc-muted': 'hsl(var(--muted-foreground))', '--sc-line': 'hsl(var(--border))', '--sc-accent': 'hsl(var(--primary))' },
+  light: { '--sc-fg': '#131c33', '--sc-muted': '#6d6253', '--sc-line': '#d2c8b4', '--sc-accent': '#2445d4' },
+} as const;
+
+export const SiteCarousel = ({ tone = 'dark' }: { tone?: keyof typeof TONES }) => {
   const n = sites.length;
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
   const reduceMotion = useReducedMotion();
   const dragged = useRef(false);
+  // Indexes whose screenshot may load: the visible three, then two ahead of the active card as it moves.
+  const [ready, setReady] = useState<Set<number>>(() => new Set([0, 1 % n, (n - 1) % n]));
+  useEffect(() => {
+    const want = [-2, -1, 0, 1, 2].map((d) => (active + d + n) % n);
+    // Delay the look-ahead so it never competes with the first paint.
+    const t = window.setTimeout(
+      () => setReady((prevSet) => (want.every((i) => prevSet.has(i)) ? prevSet : new Set([...prevSet, ...want]))),
+      1200,
+    );
+    return () => window.clearTimeout(t);
+  }, [active, n]);
 
   // Advancing = bring the left (next) card into the centre: motion runs left → right.
   const next = useCallback(() => setActive((a) => (a + 1) % n), [n]);
@@ -140,6 +160,7 @@ export const SiteCarousel = () => {
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
       onKeyDown={onKeyDown}
+      style={TONES[tone] as React.CSSProperties}
       role="region"
       aria-roledescription="carousel"
       aria-label="Websites I have built"
@@ -180,48 +201,27 @@ export const SiteCarousel = () => {
                   rel="noopener noreferrer"
                   draggable={false}
                   onClick={(e) => dragged.current && e.preventDefault()}
-                  className="block rounded-xl transition-transform duration-300 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+                  className="block rounded-xl transition-transform duration-300 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--sc-accent)]"
                   aria-label={`Open ${site.title} (${site.host}) in a new tab`}
+                  title={`${site.title} — open ${site.host}`}
                 >
-                  <Frame site={site} glow />
+                  <Frame site={site} glow load={ready.has(i)} priority={i === 0} />
                 </a>
               ) : (
                 <button
                   type="button"
                   tabIndex={visible ? 0 : -1}
                   onClick={() => setActive(i)}
-                  className="block w-full rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+                  className="block w-full rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--sc-accent)]"
                   aria-label={`Show ${site.title}`}
                 >
-                  <Frame site={site} />
+                  <Frame site={site} load={ready.has(i)} />
                 </button>
               )}
             </motion.div>
           );
         })}
       </div>
-
-      {/* Caption sits under the card so it never covers the design. */}
-      <a
-        href={current.url}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="mx-auto mt-3 flex w-[66%] min-w-[16rem] items-center justify-between gap-3 rounded-lg border border-border px-4 py-2.5 transition-colors hover:border-foreground/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-        tabIndex={-1}
-        aria-hidden
-      >
-        <span className="flex min-w-0 items-center gap-3">
-          <span
-            className="h-3 w-3 shrink-0 rounded-full"
-            style={{ background: `linear-gradient(135deg, ${current.from}, ${current.to})` }}
-          />
-          <span className="min-w-0">
-            <span className="block truncate font-display text-sm font-semibold text-foreground">{current.title}</span>
-            <span className="block truncate font-body text-xs text-muted-foreground">{current.host}</span>
-          </span>
-        </span>
-        <span className="shrink-0 font-display text-xs font-medium text-primary">Visit ↗</span>
-      </a>
 
       <div className="mt-4 flex items-center justify-center gap-4">
         <ArrowButton label="Next site" onClick={next} dir="left" />
@@ -234,7 +234,7 @@ export const SiteCarousel = () => {
               aria-label={`Show ${s.title}`}
               aria-current={i === active}
               className={`h-1.5 rounded-full transition-all duration-300 ${
-                i === active ? 'w-6 bg-primary' : 'w-1.5 bg-foreground/25 hover:bg-foreground/50'
+                i === active ? 'w-6 bg-[color:var(--sc-accent)]' : 'w-1.5 bg-[color:var(--sc-muted)] opacity-40 hover:opacity-80'
               }`}
             />
           ))}
@@ -254,7 +254,7 @@ const ArrowButton = ({ label, onClick, dir }: { label: string; onClick: () => vo
     type="button"
     onClick={onClick}
     aria-label={label}
-    className="grid h-9 w-9 place-items-center rounded-full border border-border text-foreground/80 transition-colors hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+    className="grid h-9 w-9 place-items-center rounded-full border border-[color:var(--sc-line)] text-[color:var(--sc-fg)] transition-colors hover:border-[color:var(--sc-accent)] hover:text-[color:var(--sc-accent)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--sc-accent)]"
   >
     {dir === 'left' ? '←' : '→'}
   </button>

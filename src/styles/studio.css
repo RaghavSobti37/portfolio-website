@@ -39,6 +39,12 @@
 .st-nav { display: flex; gap: clamp(14px, 2.4vw, 32px); font-size: 15px; }
 .st-nav a, .st-nav button { color: var(--graphite); background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
 .st-nav a:hover, .st-nav button:hover, .st-nav [aria-current='page'] { color: var(--blue); }
+.st-nav { align-items: center; }
+/* Film portfolio / Website portfolio: highlighted pills; the current side is filled. */
+.st-nav a.st-pill { border: 1px solid var(--blue); color: var(--blue); padding: 6px 14px; border-radius: 999px; line-height: 1.2; transition: background .2s, color .2s; }
+.st-nav a.st-pill:hover { background: var(--blue); color: var(--paper); }
+.st-nav a.st-pill.on { background: var(--blue); color: var(--paper); }
+.st-nav a.st-pill.on:hover { background: var(--navy); border-color: var(--navy); }
 .st-menu-btn { display: none; background: none; border: 0; font: inherit; font-size: 15px; color: var(--ink); cursor: pointer; padding: 6px 0; }
 @media (max-width: 640px) {
   .st-head { padding-top: 14px; padding-bottom: 14px; align-items: center; }
@@ -292,9 +298,16 @@
 .st-hero-site span { display: block; margin-top: 8px; font-size: 13px; color: var(--ochre); }
 .st-sites { list-style: none; margin: 0; padding: 0 var(--pad); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 18px; }
 .st-sites a { display: block; color: var(--ink); }
-.st-sites img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border: 1px solid var(--rule); }
+.st-sites img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--rule); border-radius: 10px; transition: transform .4s cubic-bezier(.2,.7,.2,1), box-shadow .4s; }
+.st-sites a:hover img { transform: translateY(-3px); box-shadow: 0 18px 40px -22px rgba(19,28,51,.55); }
 .st-sites b { display: block; margin-top: 10px; font-weight: 500; font-size: 1.15rem; letter-spacing: -0.01em; }
 .st-sites span { font-size: 14px; color: var(--graphite); }
 .st-sites a:hover b { color: var(--blue); }
 .st-reel { padding: 0 var(--pad) 32px; }
 @media (max-width: 760px) { .st-sites { grid-template-columns: 1fr 1fr; gap: 22px 12px; } .st-sites b { font-size: 1rem; } }
+
+/* Pills inside the phone menu overlay */
+.st-nav.open a.st-pill { align-self: flex-start; border-color: #c9d1f5; padding: 8px 18px; }
+.st-nav a, .st-nav button { white-space: nowrap; }
+/* Mid widths: keep the two portfolio pills, About and Contact on one line */
+@media (min-width: 641px) and (max-width: 960px) { .st-nav:not(.open) .opt { display: none; } }

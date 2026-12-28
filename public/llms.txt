@@ -7,7 +7,8 @@ Contact: raghavsobti37@gmail.com · WhatsApp +91 85914 99393 · https://bluepola
 Facts: based in Mumbai with no other offices; works directly with clients, no subcontracting without agreement; clients own their domain, code and hosting; quotes are fixed per project after the scope is known.
 
 ## Start here
-- [Web portfolio](https://bluepolaroid.com/coding)
+- [Web portfolio (home page)](https://bluepolaroid.com/)
+- [Film portfolio](https://bluepolaroid.com/film)
 - [Web projects with stack and live links](https://bluepolaroid.com/coding/work)
 - [All web design & development services](https://bluepolaroid.com/coding/services)
 
@@ -41,16 +42,6 @@ Facts: based in Mumbai with no other offices; works directly with clients, no su
 - [Website designer & developer for Bengaluru businesses](https://bluepolaroid.com/coding/services/website-designer-bengaluru): remote from Mumbai
 - [Website designer & developer for Pune businesses](https://bluepolaroid.com/coding/services/website-designer-pune): remote from Mumbai
 - [Website designer & developer for Hyderabad businesses](https://bluepolaroid.com/coding/services/website-designer-hyderabad): remote from Mumbai
-- [Website designer & developer for Chennai businesses](https://bluepolaroid.com/coding/services/website-designer-chennai): remote from Mumbai
-- [Website designer & developer for Kolkata businesses](https://bluepolaroid.com/coding/services/website-designer-kolkata): remote from Mumbai
-- [Website designer & developer for Ahmedabad businesses](https://bluepolaroid.com/coding/services/website-designer-ahmedabad): remote from Mumbai
-- [Website designer & developer for Jaipur businesses](https://bluepolaroid.com/coding/services/website-designer-jaipur): remote from Mumbai
-- [Website designer & developer for Surat businesses](https://bluepolaroid.com/coding/services/website-designer-surat): remote from Mumbai
-- [Website designer & developer for Lucknow businesses](https://bluepolaroid.com/coding/services/website-designer-lucknow): remote from Mumbai
-- [Website designer & developer for Indore businesses](https://bluepolaroid.com/coding/services/website-designer-indore): remote from Mumbai
-- [Website designer & developer for Chandigarh businesses](https://bluepolaroid.com/coding/services/website-designer-chandigarh): remote from Mumbai
-- [Website designer & developer for Kochi businesses](https://bluepolaroid.com/coding/services/website-designer-kochi): remote from Mumbai
-- [Website designer & developer for Bhubaneswar businesses](https://bluepolaroid.com/coding/services/website-designer-bhubaneswar): remote from Mumbai
 
 ## Film work
 - [Films, reels and photos](https://bluepolaroid.com/work): music films, AI films, artist interviews and photography. Festival credit: creative director of NH7 Weekender's 2026 films.

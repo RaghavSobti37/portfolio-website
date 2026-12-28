@@ -9,6 +9,31 @@
   },
   "redirects": [
     {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coding",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/dev",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/dev/work",
+      "destination": "/coding/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/coding/services/website-designer-:city(chennai|kolkata|ahmedabad|jaipur|surat|lucknow|indore|chandigarh|kochi|bhubaneswar)",
+      "destination": "/coding/services/best-website-designer-developer-india",
+      "statusCode": 301
+    },
+    {
       "source": "/services/best-website-designer-developer-india",
       "destination": "/coding/services/best-website-designer-developer-india",
       "statusCode": 301
@@ -122,16 +147,6 @@
       "source": "/coding/services/small-business-website-design",
       "destination": "/coding/services/small-business-website-designer",
       "permanent": true
-    },
-    {
-      "source": "/dev",
-      "destination": "/coding",
-      "permanent": true
-    },
-    {
-      "source": "/dev/work",
-      "destination": "/coding/work",
-      "permanent": true
     }
   ],
   "rewrites": [
@@ -144,8 +159,8 @@
       "destination": "/work/index.html"
     },
     {
-      "source": "/coding",
-      "destination": "/coding/index.html"
+      "source": "/film",
+      "destination": "/film/index.html"
     },
     {
       "source": "/coding/work",

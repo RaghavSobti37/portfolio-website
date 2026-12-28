@@ -12,7 +12,7 @@ export const isDevPath = (pathname: string) => /^\/(coding|dev)(\/|$)/.test(path
 
 /* Offsets: studio pages have a 66px sticky enquiry bar on phones (studio.css .st-cta);
    every other route has the NowPlayingDisc (72px / 80px md) bottom-right, so sit above it. */
-const STUDIO = ['/', '/work', '/projects', '/gallery'];
+const STUDIO = ['/film', '/work', '/projects', '/gallery'];
 const SAFE_RIGHT = 'right-[calc(1rem+env(safe-area-inset-right))] md:right-[calc(1.5rem+env(safe-area-inset-right))]';
 const STUDIO_POS =
   'bottom-[calc(5rem+env(safe-area-inset-bottom))] min-[641px]:bottom-[calc(1.5rem+env(safe-area-inset-bottom))]';

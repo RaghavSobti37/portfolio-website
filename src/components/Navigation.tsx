@@ -69,7 +69,7 @@ export const Navigation = () => {
             ))}
             <li>
               <Link
-                to="/coding"
+                to="/"
                 onClick={() => window.scrollTo(0, 0)}
                 className="font-display text-sm tracking-widest uppercase text-primary hover:text-accent transition-colors"
               >
@@ -111,7 +111,7 @@ export const Navigation = () => {
                 </motion.button>
               ))}
               <Link
-                to="/coding"
+                to="/"
                 onClick={() => {
                   setIsMobileMenuOpen(false);
                   window.scrollTo(0, 0);

@@ -39,7 +39,7 @@ export const CodingFooter = () => (
         <a href="https://github.com/RaghavSobti37" target="_blank" rel="noreferrer" className={linkClass}>GitHub</a>
         <a href="https://www.linkedin.com/in/raghav-raj-sobti/" target="_blank" rel="noreferrer" className={linkClass}>LinkedIn</a>
         <a href="/resumes/raghav-creative-technologist-resume.pdf" target="_blank" rel="noreferrer" className={linkClass}>Résumé (PDF)</a>
-        <Link to="/" className={linkClass}>Film portfolio</Link>
+        <Link to="/film" className={linkClass}>Film portfolio</Link>
       </div>
       <p className="mt-16 font-body text-sm text-muted-foreground">© {new Date().getFullYear()} Raghav Raj Sobti</p>
     </div>

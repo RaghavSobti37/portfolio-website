@@ -1,4 +1,4 @@
-const timeline = [
+export const timeline = [
   {
     date: 'Mar 2025 to now',
     title: 'Creative Technologist, The Shakti Collective',
@@ -26,7 +26,7 @@ const timeline = [
   },
 ];
 
-const certifications = [
+export const certifications = [
   { title: 'Google Cloud Computing Foundations', org: 'Google', date: 'Jan 2026' },
   { title: 'UI/UX Design Principles', org: 'Online course', date: 'Dec 2025' },
 ];
