@@ -1,6 +1,7 @@
 import { codingProjects } from '@/data/codingProjects';
 import { waLink, WA_WEBSITE_TEXT } from '@/lib/whatsapp';
 import { WhatsAppGlyph } from '@/components/WhatsAppButton';
+import { SiteCarousel } from '@/components/coding/SiteCarousel';
 
 export const focusRing =
   'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary';
@@ -14,7 +15,7 @@ const facts = [
 ];
 
 export const CodingHero = () => (
-  <section className="pt-28 md:pt-32 pb-16 md:pb-20">
+  <section className="pt-28 md:pt-32 pb-16 md:pb-20 overflow-x-clip">
     <div className="max-w-6xl mx-auto px-6">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-14 items-center">
         <div className="min-w-0">
@@ -52,14 +53,9 @@ export const CodingHero = () => (
         </div>
 
         <figure className="min-w-0 m-0">
-          <img
-            src="/project-frames/tsc.jpg"
-            alt="The Shakti Collective website home page"
-            {...{ fetchpriority: "high" }}
-            className="w-full aspect-[16/9] object-cover object-top border border-border"
-          />
-          <figcaption className="mt-3 font-body text-sm text-muted-foreground">
-            The Shakti Collective website, which I build and run as their Creative Technologist.
+          <SiteCarousel />
+          <figcaption className="mt-3 text-center font-body text-sm text-muted-foreground">
+            Sites I've designed and built. Click the middle one to visit it, or drag to browse.
           </figcaption>
         </figure>
       </div>
