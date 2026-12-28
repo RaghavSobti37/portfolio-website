@@ -342,7 +342,11 @@ const CITIES = [
 ];
 
 const citySlug = (city) => `website-designer-${city.toLowerCase()}`;
-const CITY_PAGES = CITIES.map((c) => {
+// Only these cities get their own page. The others shared ~87% of their text, which search engines
+// treat as doorway pages; their URLs 301 to the India page (vercel.json) and their data stays above
+// so a city can come back once it has real local content (a client there, local work, a local FAQ).
+const LIVE_CITIES = new Set(['Delhi', 'Bengaluru', 'Pune', 'Hyderabad']);
+const CITY_PAGES = CITIES.filter((c) => LIVE_CITIES.has(c.city)).map((c) => {
   const { city } = c;
   const also = c.alt ? ` (${c.alt})` : '';
   const faq = [
@@ -386,7 +390,9 @@ a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--blu
 .wrap{padding:0 var(--pad)}
 nav{display:flex;justify-content:space-between;align-items:baseline;padding:18px var(--pad)}
 nav .logo{font-weight:600;color:var(--blue)}nav .logo span{font-weight:400;color:var(--graphite);margin-left:10px;font-size:15px}
-nav .links{display:flex;gap:clamp(14px,2.4vw,32px);font-size:15px;color:var(--graphite)}nav .links a:hover{color:var(--ink)}
+nav .links{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:clamp(10px,2.4vw,32px);font-size:15px;color:var(--graphite)}nav .links a:hover{color:var(--ink)}
+nav .links a.pill{border:1px solid var(--blue);color:var(--blue);padding:6px 14px;border-radius:999px;line-height:1.2}nav .links a.pill:hover{background:var(--blue);color:var(--paper)}
+nav .links a.pill.on{background:var(--blue);color:var(--paper)}nav .links a.pill.on:hover{background:var(--navy);border-color:var(--navy)}
 .kicker{font-size:15px;color:var(--ochre);margin:clamp(48px,8vw,120px) 0 14px}
 h1{font-weight:500;font-size:clamp(2.4rem,6vw,6rem);line-height:.95;letter-spacing:-.045em;margin:0 0 28px;max-width:15ch}
 h2{font-size:15px;font-weight:600;color:var(--moss);margin:72px 0 0;padding-bottom:14px;border-bottom:1px solid var(--rule)}
@@ -421,7 +427,7 @@ ul.cities a{display:block;padding:12px 0;border-bottom:1px solid var(--rule)}ul.
 const WA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg>';
 const waFloat = (text) => `<a class="wa-float" href="https://wa.me/${WA}?text=${encodeURIComponent(text)}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">${WA_SVG}</a>`;
 
-const NAV = `<nav class="wrap"><a class="logo" href="/coding">Raghav Raj Sobti<span>BluePolaroid · Web</span></a><div class="links"><a href="/coding/work">Projects</a><a href="/coding/services">Services</a><a class="opt" href="/work">Films</a><a href="mailto:${EMAIL}">Contact</a></div></nav>`;
+const NAV = `<nav class="wrap"><a class="logo" href="/">Raghav Raj Sobti<span>BluePolaroid · Web</span></a><div class="links"><a class="pill on" href="/">Website portfolio</a><a class="pill" href="/film">Film portfolio</a><a class="opt" href="/coding/work">Projects</a><a class="opt" href="/coding/services">Services</a><a href="mailto:${EMAIL}">Contact</a></div></nav>`;
 const ROLE = 'Website designer &amp; full-stack developer · Mumbai, India · remote across India and worldwide';
 const SOCIAL = '<a href="https://github.com/RaghavSobti37">GitHub</a> · <a href="https://www.linkedin.com/in/raghav-raj-sobti/">LinkedIn</a> · <a href="/coding/work">Projects</a>';
 const BASE = '/coding/services';
@@ -520,7 +526,7 @@ ${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></
 <p class="lead">Tell me what the site is for, the pages you need and your deadline, and I’ll come back with a quote.</p>
 <div class="cta"><a class="btn p" href="${wa}">WhatsApp ${PHONE}</a><a class="btn" href="${mail}">${EMAIL}</a></div>`;
   const areaServed = p.areaServed || (p.area === 'world' ? worldArea : area);
-  const crumbs = [['Home', '/'], ['Web design & development', '/coding'], ['Services', '/coding/services'], [p.service, path]];
+  const crumbs = [['Home', '/'], ['Services', '/coding/services'], [p.service, path]];
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -557,7 +563,7 @@ function codingHubPage() {
     '@graph': [
       { ...codingOrg, areaServed: worldArea,
         hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Web design and development services', itemListElement: CODING_PAGES.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: p.service, url: `${SITE}/coding/services/${p.slug}` } })) } },
-      { '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Web design & development', '/coding'], ['Services', path]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${u}` })) },
+      { '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Services', path]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${u}` })) },
     ],
   };
   return { path, html: shell({ title, desc, path, body, ld, wa: WEB_WA, world: true }) };
@@ -670,40 +676,39 @@ writeRoute('coding/work', withLd(setHead(tpl, { title: cwTitle, desc: cwDesc, pa
   '@graph': [
     { '@type': 'CollectionPage', '@id': `${SITE}/coding/work#page`, name: cwTitle, url: `${SITE}/coding/work`, description: cwDesc, about: coder,
       mainEntity: { '@type': 'ItemList', numberOfItems: projects.length, itemListElement: projects.map(projectLd) } },
-    { '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Web design & development', '/coding'], ['Projects', '/coding/work']].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${u}` })) },
+    { '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Projects', '/coding/work']].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${u}` })) },
   ],
 }).replace('<div id="root"></div>', fallback(`<h1>Projects — websites and web apps by Raghav Raj Sobti</h1>
 <p>${esc(cwDesc)} Need one? <a href="/coding/services">Web design &amp; development services</a> · <a href="https://wa.me/${WA}?text=${encodeURIComponent(WEB_WA)}">WhatsApp ${PHONE}</a> · <a href="mailto:${EMAIL}">${EMAIL}</a></p>
 ${projList}`)));
 
-const cTitle = 'Dev Portfolio | Raghav Raj Sobti — Website Designer & Full-stack Developer | BluePolaroid';
+const cTitle = 'Raghav Raj Sobti | Website Designer & Developer in Mumbai, Working Worldwide · BluePolaroid';
 const cDesc = 'Raghav Raj Sobti (BluePolaroid) designs and builds websites, web apps and dashboards in Next.js, React, TypeScript and Node.js — based in Mumbai, available worldwide.';
-writeRoute('coding', withLd(setHead(tpl, { title: cTitle, desc: cDesc, path: '/coding' }), {
+const homeHtml = withLd(setHead(tpl, { title: cTitle, desc: cDesc, path: '/' }), {
   '@context': 'https://schema.org',
-  '@graph': [{ '@type': 'ProfilePage', '@id': `${SITE}/coding#webpage`, url: `${SITE}/coding`, name: cTitle, description: cDesc, mainEntity: coder }, codingOrg],
+  '@graph': [{ '@type': 'ProfilePage', '@id': `${SITE}/#webpage`, url: `${SITE}/`, name: cTitle, description: cDesc, mainEntity: coder }, codingOrg],
 }).replace('<div id="root"></div>', fallback(`<h1>Raghav Raj Sobti — website designer &amp; full-stack developer</h1>
 <p>${esc(cDesc)}</p>
 <h2>Services</h2>${codingSvcList}
 <h2>Projects</h2>${projList}
-<p><a href="/coding/work">All projects</a> · <a href="https://github.com/RaghavSobti37">GitHub</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="https://wa.me/${WA}?text=${encodeURIComponent(WEB_WA)}">WhatsApp ${PHONE}</a></p>`)));
-console.log(`seo fallbacks: coding + coding/work (${projects.length} projects)`);
+<p><a href="/coding/work">All projects</a> · <a href="/film">Film portfolio</a> · <a href="https://github.com/RaghavSobti37">GitHub</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="https://wa.me/${WA}?text=${encodeURIComponent(WEB_WA)}">WhatsApp ${PHONE}</a></p>`));
+writeFileSync(join(OUT, 'index.html'), homeHtml);
+console.log(`seo fallbacks: home (web) + coding/work (${projects.length} projects)`);
 
-// --- Home fallback (needs the project list, so it is written last).
-const homeInner = `<h1>Website designer and developer in Mumbai, working worldwide</h1>
-<p>Raghav Raj Sobti (BluePolaroid) designs and builds websites and web apps in Next.js, React, TypeScript and Node.js and is available worldwide. He is also a NYFA-trained cinematographer and director of music films and AI films.</p>
-<h2>Web design and development</h2>${svcList}
-<p><a href="/coding/services">All web services and locations</a></p>
-<h2>Websites and web apps</h2>${projList}
+// --- Film portfolio fallback at /film (the home page is the web portfolio).
+const fTitle = 'Film Portfolio | Raghav Raj Sobti — Cinematographer, Director & AI Filmmaker | BluePolaroid';
+const fDesc = 'Raghav Raj Sobti (BluePolaroid) — Mumbai cinematographer, music video director and AI filmmaker. Music films, festival films, artist interviews and AI films.';
+writeRoute('film', setHead(tpl, { title: fTitle, desc: fDesc, path: '/film' }).replace('<div id="root"></div>', fallback(`<h1>Film portfolio — Raghav Raj Sobti</h1>
+<p>${esc(fDesc)}</p>
 <h2>Selected films</h2>${workList(works.slice(0, 12))}
-<p><a href="/coding/work">All web projects</a> · <a href="/work">All films, reels and photos</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="https://wa.me/${WA}">WhatsApp ${PHONE}</a></p>`;
-writeFileSync(join(OUT, 'index.html'), tpl.replace('<div id="root"></div>', fallback(homeInner)));
+<p><a href="/work">All films, reels and photos</a> · <a href="/">Website portfolio</a> · <a href="mailto:${EMAIL}">${EMAIL}</a> · <a href="https://wa.me/${WA}">WhatsApp ${PHONE}</a></p>`)));
 
 // ---------------------------------------------------------------------------
 // Sitemap: add every generated page and React route not already listed.
 const smPath = join(OUT, 'sitemap.xml');
 let sm = readFileSync(smPath, 'utf8');
 const today = new Date().toISOString().slice(0, 10);
-const smPaths = [...pages.map((p) => p.path), '/coding', '/coding/work'];
+const smPaths = [...pages.map((p) => p.path), '/film', '/coding/work'];
 const entries = smPaths
   .filter((path) => !sm.includes(`<loc>${SITE}${path}</loc>`))
   .map((path) => `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${['/coding/services', '/coding/work'].includes(path) ? '0.9' : '0.8'}</priority>\n  </url>`)

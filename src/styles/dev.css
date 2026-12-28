@@ -1,0 +1,93 @@
+/* rags.dev — the studio (film side) layout in rags.dev colours.
+   Same spacing, type scale and sections as studio.css; only the palette and type family change.
+   Night background, cream ink, rags.dev blue leads, orange marks headings and dates. */
+.st.st-dev {
+  --paper: #0c0c0e;    /* rags.dev background */
+  --sand: #141417;     /* raised panels */
+  --ink: #f2f0eb;      /* cream text */
+  --graphite: #a19f97; /* secondary text */
+  --rule: #26262a;
+  --blue: #3b7be0;     /* rags.dev blue, lightened for dark */
+  --navy: #0f1a33;     /* contact block */
+  --ochre: #f65d08;    /* rags.dev orange */
+  --moss: #f65d08;
+  font-family: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  font-variation-settings: normal;
+  padding-top: 64px; /* fixed header */
+}
+.st-dev ::selection { background: var(--ochre); color: #0c0c0e; }
+
+/* hero */
+.st-dev .st-hero { align-items: center; padding-top: clamp(40px, 7vw, 112px); }
+.st-dev .st-hero h1 { font-weight: 600; letter-spacing: -0.05em; max-width: 12ch; }
+.st-dev .st-hero h1 em { font-style: normal; color: var(--ochre); }
+.st-dev .st-hero-cta a { border-radius: 999px; border-color: var(--rule); color: var(--ink); }
+.st-dev .st-hero-cta a.p { background: var(--blue); border-color: var(--blue); color: #fff; }
+.st-dev .st-hero-cta a:hover { background: var(--sand); border-color: var(--graphite); color: var(--ink); }
+.st-dev .st-hero-cta a.p:hover { background: #2f68c4; border-color: #2f68c4; color: #fff; }
+.st-dev .st-facts b { display: block; font-size: clamp(1.6rem, 2.6vw, 2.4rem); line-height: 1; color: var(--ink); font-weight: 600; letter-spacing: -0.03em; margin-bottom: 6px; }
+.st-dev .st-facts > span { min-width: 9rem; }
+.st-dev .st-facts a { color: var(--ochre); align-self: end; }
+
+/* builds index: big rows with a screenshot peek, like the film index */
+.st-dev .st-row .t { font-weight: 600; }
+.st-dev .st-row .y { color: var(--ochre); }
+.st-dev .st-index:hover .st-row { color: var(--graphite); }
+.st-dev .st-index:hover .st-row:hover { color: var(--ink); }
+.st-dev .st-row:hover .t em { color: var(--ochre); }
+.st-dev .st-peek .shot { aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: var(--sand); border: 1px solid var(--rule); }
+.st-dev .st-peek .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.st-dev .st-peek .shot.empty { display: grid; place-items: center; color: var(--graphite); font-size: 14px; }
+.st-dev .st-peek p { margin: 12px 0 0; font-size: 15px; color: var(--graphite); }
+.st-dev .st-films { grid-template-columns: minmax(0, 1fr) clamp(280px, 32vw, 520px); }
+@media (max-width: 760px) {
+  .st-dev .st-films { grid-template-columns: 1fr; padding-right: 0; }
+  .st-dev .st-peek { display: none; }
+  .st-dev .st-row { grid-template-columns: 1fr auto; }
+  .st-dev .st-row .t { grid-column: 1 / -1; }
+  .st-dev .st-row .r { grid-column: 1; }
+  .st-dev .st-row .y { grid-column: 2; }
+}
+
+/* services band in rags.dev blue */
+.st-dev .st-blue { background: #1b3f86; color: #f2f0eb; }
+.st-dev .st-blue .st-h2 { color: #b9cdf3; }
+.st-dev .st-blue .st-h2 h2 { color: #ffb489; }
+.st-dev .st-blue .st-list span { color: #c4d3f2; }
+.st-dev .st-blue .st-list a:hover { background: #224c9e; }
+.st-dev .st-blue .st-list a:hover b { color: #ffb489; }
+
+/* stack as a credits roll */
+.st-dev .st-credits { color: var(--ink); max-width: 46ch; }
+.st-dev .st-credits p { margin: 0 0 0.55em; }
+.st-dev .st-credits span { color: var(--ochre); }
+
+/* experience timeline */
+.st-xp { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.st-xp li { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: 24px; padding: 22px var(--pad); border-bottom: 1px solid var(--rule); }
+.st-xp time { color: var(--ochre); font-size: 15px; font-variant-numeric: tabular-nums; }
+.st-xp b { display: block; font-weight: 600; font-size: clamp(1.2rem, 2vw, 1.6rem); letter-spacing: -0.02em; }
+.st-xp p { margin: 6px 0 0; color: var(--graphite); max-width: 62ch; }
+@media (max-width: 760px) { .st-xp li { grid-template-columns: 1fr; gap: 4px; } }
+
+/* commit chart */
+.st-chart { display: block; margin: 0 var(--pad); padding: clamp(16px, 2.4vw, 32px); background: var(--sand); border: 1px solid var(--rule); border-radius: 14px; overflow-x: auto; }
+.st-chart img { display: block; min-width: 640px; width: 100%; height: auto; }
+
+/* contact */
+.st-dev .st-contact { background: var(--navy); }
+.st-dev .st-contact p { color: #ffb489; }
+.st-dev .st-contact .mail { border-color: #2c3f6e; }
+.st-dev .st-contact .mail:hover { border-color: var(--ochre); }
+.st-dev .st-contact .links a { color: #b9cdf3; }
+.st-dev .st-contact .links a:hover { color: #fff; }
+.st-dev .st-contact small { color: #7d88ad; }
+
+/* phone enquiry bar */
+.st-dev .st-cta a { border-radius: 999px; }
+.st-dev .st-cta a.p { background: #25D366; border-color: #25D366; color: #fff; }
+
+/* Build names are longer than film titles: one line each, smaller type */
+.st-dev .st-row .t { font-size: clamp(1.35rem, 2.6vw, 2.25rem); line-height: 1.1; }
+.st-dev .st-row .t em { font-size: 0.5em; letter-spacing: 0; }
+.st-dev .st-row { padding-top: 16px; padding-bottom: 16px; }

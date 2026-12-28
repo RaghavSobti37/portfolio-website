@@ -313,7 +313,7 @@ const CodingWork = () => {
                 </li>
               ))}
               <li className="border-b border-border">
-                <Link to="/coding" className={`group flex items-center justify-between gap-4 min-h-14 py-3 font-display text-lg hover:text-accent transition-colors ${focusRing}`}>
+                <Link to="/" className={`group flex items-center justify-between gap-4 min-h-14 py-3 font-display text-lg hover:text-accent transition-colors ${focusRing}`}>
                   Dev portfolio and experience
                   <ArrowUpRight size={18} aria-hidden="true" className="shrink-0" />
                 </Link>

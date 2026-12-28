@@ -65,13 +65,14 @@ The same film pages are the ones Google's AI features quote.
       see a result that is clearly about the person.
 
 ### Phase 2 — needs your decision
-- [ ] **Film pages:** bring back the 5–6 film pages that ranked (music video director Mumbai, freelance
-      video editor, AI film production, camera crew India, event/concert videographer) under their old
-      URLs, linked from `/work` and not from the web-design nav. That keeps "web-design first" while keeping
-      the traffic and AI citations you already earned. *Recommended.*
-- [ ] **City pages:** either (a) give each city real, unique content (a local client, local business
-      types, travel/meeting notes, a local FAQ) or (b) keep the 5 strongest cities plus country pages,
-      301 the rest to `/coding/services/website-designer-mumbai` or the India page.
+- [x] **Film pages — decided 28 Dec 2026: keep archived.** The film service pages stay 301'd to `/work`
+      so the site stays web-design first. Expect their Google and AI-feature traffic to fade over the
+      coming weeks; growth has to come from the `/coding` pages and the off-site work in Phase 3.
+- [x] **City pages — done 28 Dec 2026.** Kept Delhi, Bengaluru, Pune and Hyderabad (plus Mumbai and the
+      country pages). Chennai, Kolkata, Ahmedabad, Jaipur, Surat, Lucknow, Indore, Chandigarh, Kochi and
+      Bhubaneswar now 301 to `/coding/services/best-website-designer-developer-india`, and are out of the
+      sitemap, footer and llms.txt. Their data stays in `scripts/build-service-pages.mjs`; add a city back to
+      `LIVE_CITIES` once it has real local content.
 
 ### Phase 3 — off-site (you, in your accounts)
 - [ ] **Bing Webmaster Tools:** add the site with "Import from Google Search Console" (one click), then
@@ -87,8 +88,13 @@ The same film pages are the ones Google's AI features quote.
       built, a number. These are what AI answers quote.
 
 ### Phase 4 — speed (next)
-- [ ] LCP 2.6 s → under 2.5 s: preload the hero image on `/coding`, lazy-load the carousel's off-screen
-      images, check font loading.
+- [x] Carousel loads only the three visible screenshots first (high priority on the centre one), then
+      looks two ahead after 1.2 s, instead of all nine (~1 MB) at once.
+- [ ] Re-check LCP in Clarity after a week; if still over 2.5 s, look at font loading next.
+
+### Navigation (done 28 Dec 2026)
+- [x] "Film portfolio" and "Website portfolio" are highlighted pills in every nav (film side, `/coding`,
+      and the static service pages), each going to its home page: `/` and `/coding`.
 
 ## How to check progress
 - Search Console → Performance, filter Page contains `/coding`: impressions should start appearing
@@ -96,3 +102,10 @@ The same film pages are the ones Google's AI features quote.
 - Search Console → Performance → Generative AI features: watch which pages get quoted.
 - GA4 → Reports → Acquisition → Traffic acquisition, and Clarity → Dashboard → Referrers.
 - Re-run the Bing searches above monthly.
+
+## Site structure change (28 Dec 2026)
+
+- bluepolaroid.com `/` is now the website portfolio (rags.dev design). The film portfolio moved to `/film`.
+- `/coding` and `/dev` 301 to `/`; `/dev/work` 301s to `/coding/work`. `/coding/work` and `/coding/services/*` keep their addresses.
+- Sitemap lists `/film` instead of `/coding`. The static home fallback carries the web content; `/film` has its own fallback.
+- After deploy: in Search Console, inspect `/` and `/film` and request indexing.

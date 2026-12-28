@@ -4,8 +4,6 @@ import { Seo } from '@/components/Seo';
 import { StudioHeader, StudioContact, StudioCta } from '@/components/studio/Studio';
 import { LoopMedia, sourceUrl } from '@/components/studio/LoopMedia';
 import { projects } from '@/data/projects';
-import { allCodingProjects } from '@/data/codingProjects';
-import { waLink, WA_WEBSITE_TEXT } from '@/lib/whatsapp';
 
 /** The films that open the site, in this order. Looked up by title so the data stays in one place. */
 const SELECTED: { title: string; name?: string; with?: string; role: string; loop?: string }[] = [
@@ -59,20 +57,6 @@ const CLIENTS: { name: string; logo?: string }[] = [
   { name: 'Shri Kshetra Dattadham' },
 ];
 
-const SERVICES = [
-  ['Business websites', 'Company, export and contractor sites that turn visitors into enquiries.', 'business-website-design'],
-  ['Your first website', 'A clear, fast site connected to WhatsApp and email, and yours to own.', 'small-business-website-designer'],
-  ['Web apps and dashboards', 'Internal tools, ERPs and first versions of products.', 'web-app-development'],
-  ['Front end', 'React, Next.js and TypeScript, from your design file or mine.', 'front-end-developer'],
-  ['Back end', 'APIs, databases, logins and automation in Node.js.', 'back-end-developer'],
-  ['Redesign, speed and SEO', 'Fix a slow or dated site while protecting its search traffic.', 'website-redesign-seo'],
-] as const;
-
-/** Live websites shown on the home page. Looked up by id so names and links stay in one place. */
-const SITES = ['tsc', 'coreknot', 'shrim', 'kalla', 'destiny', 'balaji', 'photo-cleaner']
-  .map((id) => allCodingProjects.find((p) => p.id === id))
-  .filter((p): p is (typeof allCodingProjects)[number] => Boolean(p));
-
 const Index = () => {
   const location = useLocation();
   const [hover, setHover] = useState<number | null>(null);
@@ -91,9 +75,9 @@ const Index = () => {
   return (
     <div className="st">
       <Seo
-        title="Website Designer & Developer in Mumbai, Working Worldwide | Raghav Raj Sobti, BluePolaroid"
-        description="Raghav Raj Sobti (BluePolaroid) is a website designer and full-stack developer in Mumbai, available worldwide. Fast, search-ready websites and web apps in Next.js and React. Also a filmmaker."
-        path="/"
+        title="Raghav Raj Sobti | Cinematographer, Video Editor & AI Filmmaker in Mumbai | BluePolaroid"
+        description="Raghav Raj Sobti (BluePolaroid) — Mumbai cinematographer, music video director, freelance video editor and AI filmmaker. Music videos, festival and concert films, brand reels and AI films across India."
+        path="/film"
         type="profile"
       />
       <StudioHeader />
@@ -101,75 +85,28 @@ const Index = () => {
       <main>
         <section className="st-hero">
           <div>
-            <h1>I design and build websites.</h1>
-            <p className="st-sub">
-              Websites and web apps, designed and coded by Raghav Raj Sobti. Based in Mumbai, working worldwide.
-            </p>
-            <div className="st-hero-cta">
-              <a className="p" href={waLink(WA_WEBSITE_TEXT)} target="_blank" rel="noreferrer">
-                Get a website quote
-              </a>
-              <a href="/coding/services">What I build</a>
-            </div>
+            <h1>Music films, festivals, AI films.</h1>
+            <p className="st-sub">Directed, shot and cut by Raghav Raj Sobti. Mumbai, working across India.</p>
           </div>
-          <a className="st-hero-site" href={SITES[0].website} target="_blank" rel="noreferrer">
-            <img src={SITES[0].frame} alt="The Shakti Collective website home page" width="1200" height="675" />
-            <span>The Shakti Collective, live site</span>
-          </a>
+          <div className="st-strip">
+            {HERO.map((h) => (
+              <a key={h.label} href={h.url} target="_blank" rel="noreferrer" aria-label={`${h.label} on Instagram`}>
+                <LoopMedia url={h.url} image={h.loop.replace('.mp4', '.jpg')} loop={h.loop} alt={h.label} />
+                <span>{h.label}</span>
+              </a>
+            ))}
+          </div>
         </section>
         <div className="st-facts">
-          <span>Design, front end and back end</span>
-          <span>Next.js, React, TypeScript, Node.js</span>
-          <span>You own the domain and the code</span>
+          <span>NYFA-trained cinematographer</span>
+          <span>15.8M views across films and interviews</span>
+          <span>Own camera kit, edits in DaVinci Resolve</span>
           <a href="#contact">Available for projects</a>
         </div>
 
         <div className="st-h2">
-          <h2>Live websites and web apps</h2>
-          <Link to="/coding/work">All web projects</Link>
-        </div>
-        <ul className="st-sites">
-          {SITES.slice(1).map((p) => (
-            <li key={p.id}>
-              <a href={p.website} target="_blank" rel="noreferrer">
-                <img src={p.frame} alt={`${p.title} website`} loading="lazy" width="800" height="500" />
-                <b>{p.title}</b>
-                <span>{p.tech.slice(0, 3).join(', ')}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-
-        <section className="st-blue">
-          <div className="st-h2">
-            <h2>What I can build for you</h2>
-            <a href="/coding/services">All services and locations</a>
-          </div>
-          <ul className="st-list">
-            {SERVICES.map(([name, line, slug]) => (
-              <li key={slug}>
-                <a href={`/coding/services/${slug}`}>
-                  <b>{name}</b>
-                  <span>{line}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <div className="st-h2">
-          <h2>I also make films</h2>
+          <h2>Selected films</h2>
           <Link to="/work">All work, reels and photos</Link>
-        </div>
-        <div className="st-reel">
-          <div className="st-strip">
-              {HERO.map((h) => (
-                <a key={h.label} href={h.url} target="_blank" rel="noreferrer" aria-label={`${h.label} on Instagram`}>
-                  <LoopMedia url={h.url} image={h.loop.replace('.mp4', '.jpg')} loop={h.loop} alt={h.label} />
-                  <span>{h.label}</span>
-                </a>
-              ))}
-            </div>
         </div>
         <div className="st-films" onMouseLeave={() => setHover(null)}>
           <ul className="st-index">
@@ -232,7 +169,8 @@ const Index = () => {
           <img src="/gallery/about-bts.jpg" alt="Raghav directing on location" loading="lazy" />
           <div>
             <p className="lead">
-              I’m Raghav. I design and build websites and web apps from Mumbai, and I also direct and shoot music films.
+              I’m Raghav, a cinematographer and director from Mumbai. I make music films, festival stories and short
+              artist portraits, and lately AI films too.
             </p>
             <p>
               I started on set as an assistant director on music films for EBC Originals and ArtisteFirst, then picked
@@ -241,8 +179,8 @@ const Index = () => {
               film.
             </p>
             <p>
-              I have a B.Tech in computer science, and I build and run the web side of The Shakti Collective. Working
-              with one person from first idea to launch keeps things fast and personal.
+              I also design and build websites; that work is on my{' '}
+              <Link to="/">website portfolio</Link>. One person from idea to final cut keeps things fast and personal.
             </p>
             <dl>
               <dt>Now</dt>
@@ -254,7 +192,7 @@ const Index = () => {
               <dt>2023–24</dt>
               <dd>Assistant director, Rooh, Khwaab, Aabruu, Dhamaal.</dd>
               <dt>Tools</dt>
-              <dd>Next.js, React, TypeScript, Node.js. Own camera kit, DaVinci Resolve.</dd>
+              <dd>Own camera and lighting kit. DaVinci Resolve.</dd>
             </dl>
           </div>
         </section>
