@@ -436,6 +436,24 @@ const footerHtml = () => {
 <p>Where: ${list(CODING_PAGES.filter((p) => p.city || p.country))}</p></footer>`;
 };
 
+// GA4 + Microsoft Clarity for these static pages (the React app loads Clarity itself).
+// Production host only, injected after load so they don't delay first paint.
+const GA_ID = 'G-2F58657NRP';
+const CLARITY_ID = process.env.VITE_CLARITY_PROJECT_ID?.trim() || 'ycnzdu1nm7';
+const ANALYTICS = `<script>
+if (/(^|\\.)bluepolaroid\\.com$/.test(location.hostname)) {
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date()); gtag('config', '${GA_ID}');
+  (function(c,l,a,r,i){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};c[a]('set','route',location.pathname);c[a]('set','site','bluepolaroid');})(window,document,'clarity');
+  addEventListener('load', function () {
+    [['https://www.googletagmanager.com/gtag/js?id=${GA_ID}'], ['https://www.clarity.ms/tag/${CLARITY_ID}']].forEach(function (u) {
+      var s = document.createElement('script'); s.async = true; s.src = u[0]; document.head.appendChild(s);
+    });
+  });
+}
+</script>`;
+
 function shell({ title, desc, path, body, ld, wa = WEB_WA, world = false }) {
   const url = `${SITE}${path}`;
   return `<!doctype html>
@@ -458,6 +476,7 @@ ${world ? '' : '<meta name="geo.region" content="IN-MH"><meta name="geo.placenam
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
+${ANALYTICS}
 </head>
 <body class="code">${NAV}<main class="wrap">${body}</main>${footerHtml()}${waFloat(wa)}</body>
 </html>`;

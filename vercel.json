@@ -9,6 +9,11 @@
   },
   "redirects": [
     {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/services/best-website-designer-developer-india",
       "destination": "/coding/services/best-website-designer-developer-india",
       "statusCode": 301
